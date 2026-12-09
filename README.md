@@ -27,9 +27,18 @@
 
 ## 下载与使用
 
-**普通用户（推荐）**：在 [Releases](../../releases) 下载 `WuWa-Voice-Manager-win32-x64.zip`（已内置语音素材，约 400MB），解压后双击 `WuWa Voice Manager.exe` 即可。
+在 [Releases](../../releases) 页面下载两个文件：
 
-**从仓库获取**：本仓库已包含 `voices/` 语音目录（约 143MB，4000+ 个文件），克隆或下载源码后运行：
+1. `WuWa-Voice-Manager-win32-x64.zip` —— 程序本体（免安装，Windows 10/11 x64）
+2. `voices.zip` —— 中文语音素材（约 143MB）
+
+使用步骤：
+
+1. 解压程序压缩包，得到 `WuWa Voice Manager-win32-x64` 文件夹
+2. 将 `voices.zip` 解压到该文件夹内（解压后 `voices` 与 exe 同级）
+3. 双击 `WuWa Voice Manager.exe` 启动
+
+**从源码运行**：本仓库已包含 `voices/` 语音目录，克隆或下载源码后运行：
 
 ```powershell
 npm install
@@ -80,13 +89,15 @@ npm run pack   # 打包到 dist/WuWa Voice Manager-win32-x64
 
 打包产物不包含语音素材，请将 `voices` 文件夹放到 exe 同级目录后再运行。
 
-维护者生成发布包（把语音一起打包）：
+维护者生成发布包（程序与语音分开）：
 
 ```powershell
 npm run pack
 New-Item -ItemType Directory -Force release | Out-Null
-Copy-Item voices "dist/WuWa Voice Manager-win32-x64/voices" -Recurse -Force
-Compress-Archive -Path "dist/WuWa Voice Manager-win32-x64/*" -DestinationPath release/WuWa-Voice-Manager-win32-x64.zip -Force
+Copy-Item README.md,NOTICE.md,LICENSE,THIRD_PARTY_NOTICES.md "dist/WuWa Voice Manager-win32-x64/" -Force
+Copy-Item licenses "dist/WuWa Voice Manager-win32-x64/licenses" -Recurse -Force
+Compress-Archive -Path "dist/WuWa Voice Manager-win32-x64" -DestinationPath release/WuWa-Voice-Manager-win32-x64.zip -Force
+Compress-Archive -Path voices -DestinationPath release/voices.zip -Force
 ```
 
 ## 语音素材说明

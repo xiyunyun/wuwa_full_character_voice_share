@@ -49,6 +49,8 @@
     winMin: $('btn-win-min'),
     winMax: $('btn-win-max'),
     winClose: $('btn-win-close'),
+    noticeWrap: $('notice-wrap'),
+    btnNotice: $('btn-notice'),
     toast: $('toast'),
     audio: $('audio'),
     selectionBar: $('selection-bar'),
@@ -1004,6 +1006,18 @@
       window.voiceApp.onWindowState((maximized) => setMaximizedIcon(!!maximized));
     }
 
+    els.btnNotice.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = els.noticeWrap.classList.toggle('open');
+      els.btnNotice.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', (e) => {
+      if (!els.noticeWrap.contains(e.target)) {
+        els.noticeWrap.classList.remove('open');
+        els.btnNotice.setAttribute('aria-expanded', 'false');
+      }
+    });
+
     canvas.addEventListener('pointerdown', (e) => {
       if (state.trackIndex < 0) return;
       const rect = canvas.getBoundingClientRect();
@@ -1075,6 +1089,10 @@
     els.btnExportConfirm.addEventListener('click', doExport);
 
     window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        els.noticeWrap.classList.remove('open');
+        els.btnNotice.setAttribute('aria-expanded', 'false');
+      }
       if (e.key === 'Escape' && !els.exportModal.hidden) {
         e.preventDefault();
         closeExportModal();
