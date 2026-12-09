@@ -1,0 +1,599 @@
+{
+  "id": "kanteleila",
+  "name": "坎特蕾拉",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "7a312fef7df2",
+  "updatedAt": "2026-12-09T07:52:04.411Z",
+  "counts": {
+    "daily": 31,
+    "battle": 34
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 12.478,
+      "event": "play_favor_word_kanteleila_sys_toplayer01",
+      "text": "要来壶紫绒丝花汁吗？可以舒缓疲惫，安抚你紧绷的神经……别总是那么操劳，帮助别人的同时，也要照顾好自己哦。",
+      "source": "zh/kanteleila_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 23.471,
+      "event": "play_favor_word_kanteleila_sys_toplayer02",
+      "text": "游动的水母们很美吧？别眨眼哦，再好好感受一下，试着去触碰……去抚摸……啊，别怕，我怎么舍得伤害你呢。小水母们只是想摆动柔软的触手，带你进入甜美的梦乡罢了。",
+      "source": "zh/kanteleila_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 28.59,
+      "event": "play_favor_word_kanteleila_sys_toplayer03",
+      "text": "有人在梦中看到布满疮疤的过去，有人在梦中看到黯淡无光的未来……也有人困于现实的囚笼，只能在梦中追寻片刻自由……你又在梦中看见了什么呢？还是……什么都没看到？呵呵，你睡得沉沉的，很踏实呢。",
+      "source": "zh/kanteleila_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 28.337,
+      "event": "play_favor_word_kanteleila_sys_toplayer04",
+      "text": "幻觉催生的梦境往往能折射出人们的焦躁和欲望。有那么一些软弱之辈，终日沉沦在幻影之海中，直到化为一缕轻飘飘的虚无。但我知道，你不会。所以「毒药」对你而言，只不过是滋润口舌、舒缓疲惫的甜花汁。",
+      "source": "zh/kanteleila_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 20.448,
+      "event": "play_favor_word_kanteleila_sys_toplayer05",
+      "text": "我喜欢你凝视我的样子。原本深邃的幽海倒映在你澄澈的眼眸中，也变得清澈见底、一览无余。和你在一起的时候，我不再是「毒药」，而是我自己。",
+      "source": "zh/kanteleila_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 坎特蕾拉的喜好.ogg",
+      "category": "日常语音",
+      "title": "坎特蕾拉的喜好",
+      "duration": 20.928,
+      "event": "play_favor_word_kanteleila_sys_taste",
+      "text": "花园里那些可爱的小东西们，由我亲手采摘、筛选、调配……酿成一壶壶甜蜜的汁液。剧毒的花朵们互相倾轧，汁液互相交融，毒性随着噩梦瓦解，温柔的香气唤来美梦。",
+      "source": "zh/kanteleila_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 坎特蕾拉的烦恼.ogg",
+      "category": "日常语音",
+      "title": "坎特蕾拉的烦恼",
+      "duration": 9.551,
+      "event": "play_favor_word_kanteleila_sys_worry",
+      "text": "待在幽海里太久了，有时候，也想稍微呼吸一下海面上的新鲜空气呢。",
+      "source": "zh/kanteleila_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 7.851,
+      "event": "play_favor_word_kanteleila_sys_foodlike",
+      "text": "没有加太多“调料”的食物。我几乎已经快忘记食物本来的味道了。",
+      "source": "zh/kanteleila_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 11.709,
+      "event": "play_favor_word_kanteleila_sys_foodhate",
+      "text": "被毒药腌渍过头的、甜到发腻的苹果。亮晶晶的糖壳包裹不住枯萎腐烂的味道。",
+      "source": "zh/kanteleila_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 14.854,
+      "event": "play_favor_word_kanteleila_sys_dream",
+      "text": "用自己的灵魂熬制一锅独一无二的秘药，让那些深埋海底的幻想从过去的时光里飞出来，在现实中自由翱翔，欢快歌唱。",
+      "source": "zh/kanteleila_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 21.857,
+      "event": "play_favor_word_kanteleila_sys_story_obj",
+      "text": "你觉得，翡萨烈家的「秘药」是由什么制成的？花园里秘不外传的毒草、宅邸中被低语煮沸的灵魂……再加上，少女们如初生羊羔一般纯洁的血肉？呵呵呵——",
+      "source": "zh/kanteleila_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 19.926,
+      "event": "play_favor_word_kanteleila_sys_story_exp",
+      "text": "或许你听说过一种制毒的法子？把很多剧毒之物封在罐子里，让它们互相缠斗、互相啃食……最后存活下来的那个，便是由不同毒液浇灌而成的，最毒的毒药。",
+      "source": "zh/kanteleila_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于珂莱塔.ogg",
+      "category": "日常语音",
+      "title": "关于珂莱塔",
+      "duration": 22.699,
+      "event": "play_favor_word_kanteleila_sys_about_kelaita",
+      "text": "戴着镣铐，依然能从心而舞——一个无比标准的莫塔里，却又不仅仅是「莫塔里」。她的选择会将「家族」引向何方？呵呵，不免有些期待，今后的她又会以何种姿态……站在我的面前呢？",
+      "source": "zh/kanteleila_sys_about_kelaita.ogg"
+    },
+    {
+      "file": "日常语音/14 关于珈德妮娅&罗斯玛丽.ogg",
+      "category": "日常语音",
+      "title": "关于珈德妮娅&罗斯玛丽",
+      "duration": 13.396,
+      "event": "play_favor_word_kanteleila_sys_about_jdnylsml",
+      "text": "一个是活泼的海星，一个是柔软的海兔。啊，要说哪个是哪个，嗯……我也分不太清呢。",
+      "source": "zh/kanteleila_sys_about_jdnylsml.ogg"
+    },
+    {
+      "file": "日常语音/15 关于洛可可.ogg",
+      "category": "日常语音",
+      "title": "关于洛可可",
+      "duration": 14.416,
+      "event": "play_favor_word_kanteleila_sys_about_luokeke",
+      "text": "拎个大箱子，还会放烟花的那个小姑娘？很有趣哦，要是能把她接过来，宅子里也会热闹一些吧？呵呵，开玩笑的。",
+      "source": "zh/kanteleila_sys_about_luokeke.ogg"
+    },
+    {
+      "file": "日常语音/16 关于卡提希娅.ogg",
+      "category": "日常语音",
+      "title": "关于卡提希娅",
+      "duration": 14.65,
+      "event": "play_favor_word_kanteleila_sys_about_katixiya",
+      "text": "原来「人」的灵魂，真的可以冲破「神」的躯壳……当狂欢的花瓣再次洒落拉古那的街巷，「圣女」也终能做回她自己。",
+      "source": "zh/kanteleila_sys_about_katixiya.ogg"
+    },
+    {
+      "file": "日常语音/17 关于漂泊者.ogg",
+      "category": "日常语音",
+      "title": "关于漂泊者",
+      "duration": 35.013,
+      "event": "play_favor_word_kanteleila_sys_about_piaobozhe",
+      "text": "很难形容呢，一定要说的话，大概是灯塔水母吧？小小的灯塔水母，孤独地漂泊在漫无边际的时光中，一点一点摸索着驱散黑暗……{TA}散发出的光芒细密绵长，温柔地照拂着世间万物，自始至终。",
+      "source": "zh/kanteleila_sys_about_piaobozhe.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 35.182,
+      "event": "play_favor_word_kanteleila_sys_birthcele",
+      "text": "黑珍珠磨成粉、淋上紫合欢汁、撒上荆棘海星花冠，封进以你为名的琉璃瓶中，用我们共同经历的时光缓慢发酵……到了今天，成色刚刚好。打开这瓶生日秘药，轻轻倒上一滴……看到了吗，荡漾在你漫长生命中特殊一刻的，独属于我们二人的旖旎之海。",
+      "source": "zh/kanteleila_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 17.693,
+      "event": "play_favor_word_kanteleila_idle_idle01",
+      "text": "（语气词）",
+      "source": "zh/kanteleila_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 9.172,
+      "event": "play_favor_word_kanteleila_idle_idle02",
+      "text": "嗯……味道还不错。",
+      "source": "zh/kanteleila_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 16.838,
+      "event": "play_favor_word_kanteleila_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/kanteleila_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 21.076,
+      "event": "play_favor_word_kanteleila_sys_introduction",
+      "text": "翡萨烈现任家主，「毒药」坎特蕾拉。是「毒」，还是「药」，取决于你的用法哦……嘘，不用说出口，当你进入我的海域，周身浮现的波纹，已经将一切都告诉了我。",
+      "source": "zh/kanteleila_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 11.982,
+      "event": "play_favor_word_kanteleila_sys_gacha",
+      "text": "大海是一面镜子，在它无尽展开的波涛里，折射着自己的灵魂。",
+      "source": "zh/kanteleila_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.464,
+      "event": "play_favor_word_kanteleila_sys_jointeam_01",
+      "text": "去哪逛逛呢？",
+      "source": "zh/kanteleila_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 3.881,
+      "event": "play_favor_word_kanteleila_sys_jointeam_02",
+      "text": "和你一起？可以哦。",
+      "source": "zh/kanteleila_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 4.027,
+      "event": "play_favor_word_kanteleila_sys_jointeam_03",
+      "text": "游啊游~",
+      "source": "zh/kanteleila_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 7.34,
+      "event": "play_favor_word_kanteleila_sys_rankup01",
+      "text": "很温暖哦，我感受到了……抚摸着平静海面的细碎阳光。",
+      "source": "zh/kanteleila_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 8.389,
+      "event": "play_favor_word_kanteleila_sys_rankup02",
+      "text": "很畅快呢……就像暴雨洒进沉寂已久的海面，激起波涛万丈。",
+      "source": "zh/kanteleila_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 9.117,
+      "event": "play_favor_word_kanteleila_sys_rankup03",
+      "text": "嗯~一股汹涌的力量搅动着漩涡，让整个大海为之荡漾。",
+      "source": "zh/kanteleila_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 21.813,
+      "event": "play_favor_word_kanteleila_sys_rankup04",
+      "text": "无人可以探求深渊的底部，无人可以知晓大海的心意……而勇敢的人涉过暗潮，深海则会给予最温柔、最本真的回应——献出所有的珍宝，共享最深的秘密。",
+      "source": "zh/kanteleila_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 30.635,
+      "event": "play_favor_word_kanteleila_sys_rankup05",
+      "text": "游过倒悬的天与海，穿过交叠的过去与未来，你终于触碰到了最深的海底。即便海面之下毒液弥漫，也总会有这么一块纯净之地为你而留。这里的海水流淌得很慢，我想和你一起，慢慢遨游。",
+      "source": "zh/kanteleila_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.494,
+      "event": "play_favor_word_kanteleila_atk_heavyatk01_01",
+      "text": "沉沦幻海。",
+      "source": "zh/kanteleila_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.209,
+      "event": "play_favor_word_kanteleila_atk_heavyatk01_02",
+      "text": "游曳深渊。",
+      "source": "zh/kanteleila_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.044,
+      "event": "play_favor_word_kanteleila_skill_skill01_01",
+      "text": "别眨眼哦。",
+      "source": "zh/kanteleila_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 2.217,
+      "event": "play_favor_word_kanteleila_skill_skill01_02",
+      "text": "嘘……安静些。",
+      "source": "zh/kanteleila_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 2.153,
+      "event": "play_favor_word_kanteleila_skill_skill01_03",
+      "text": "一起遨游吧。",
+      "source": "zh/kanteleila_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.094,
+      "event": "play_favor_word_kanteleila_skill_skill02_01",
+      "text": "沉溺吧。",
+      "source": "zh/kanteleila_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.549,
+      "event": "play_favor_word_kanteleila_skill_skill02_02",
+      "text": "海的爱抚。",
+      "source": "zh/kanteleila_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.539,
+      "event": "play_favor_word_kanteleila_skill_skill03_01",
+      "text": "暗潮汹涌。",
+      "source": "zh/kanteleila_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 1.551,
+      "event": "play_favor_word_kanteleila_skill_skill03_02",
+      "text": "满溢而出……",
+      "source": "zh/kanteleila_skill_skill03_02.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 1.606,
+      "event": "play_favor_word_kanteleila_skill_skill03_03",
+      "text": "深渊之底。",
+      "source": "zh/kanteleila_skill_skill03_03.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣回路·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·一",
+      "duration": 0.908,
+      "event": "play_favor_word_kanteleila_skill_skill04_01",
+      "text": "窒息吧。",
+      "source": "zh/kanteleila_skill_skill04_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣回路·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·二",
+      "duration": 1.115,
+      "event": "play_favor_word_kanteleila_skill_skill04_02",
+      "text": "挣扎吧。",
+      "source": "zh/kanteleila_skill_skill04_02.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣回路·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·三",
+      "duration": 0.986,
+      "event": "play_favor_word_kanteleila_skill_skill04_03",
+      "text": "呜咽吧。",
+      "source": "zh/kanteleila_skill_skill04_03.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.493,
+      "event": "play_favor_word_kanteleila_burst_burst01_01",
+      "text": "沉入，无边幽海~",
+      "source": "zh/kanteleila_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.493,
+      "event": "play_favor_word_kanteleila_burst_burst01_02",
+      "text": "毒液，吞没深渊~",
+      "source": "zh/kanteleila_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.493,
+      "event": "play_favor_word_kanteleila_burst_burst01_03",
+      "text": "请收下吧，海的呢喃……",
+      "source": "zh/kanteleila_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/17 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.968,
+      "event": "play_favor_word_kanteleila_skill_qte_01",
+      "text": "放轻松，有我呢。",
+      "source": "zh/kanteleila_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/18 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1.292,
+      "event": "play_favor_word_kanteleila_skill_qte_02",
+      "text": "就陪你会儿吧。",
+      "source": "zh/kanteleila_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/19 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.016,
+      "event": "play_favor_word_kanteleila_com_behitfly_01",
+      "text": "呀，真失礼。",
+      "source": "zh/kanteleila_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.335,
+      "event": "play_favor_word_kanteleila_com_behitfly_02",
+      "text": "胆子不小嘛。",
+      "source": "zh/kanteleila_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.194,
+      "event": "play_favor_word_kanteleila_com_hpdown01",
+      "text": "有点痒呢……",
+      "source": "zh/kanteleila_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/22 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.314,
+      "event": "play_favor_word_kanteleila_com_hpdown02",
+      "text": "哦？水准不错。",
+      "source": "zh/kanteleila_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/23 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 3.157,
+      "event": "play_favor_word_kanteleila_com_hpdown03",
+      "text": "熟悉的感觉……",
+      "source": "zh/kanteleila_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/24 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.866,
+      "event": "play_favor_word_kanteleila_com_die_01",
+      "text": "从水中来，在水中去。",
+      "source": "zh/kanteleila_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.574,
+      "event": "play_favor_word_kanteleila_com_die_02",
+      "text": "随着浮沫飘散吧……",
+      "source": "zh/kanteleila_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.627,
+      "event": "play_favor_word_kanteleila_skill_hxsummon",
+      "text": "出来吧，小东西。",
+      "source": "zh/kanteleila_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/27 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.954,
+      "event": "play_favor_word_kanteleila_skill_hxchange",
+      "text": "嗯~还挺有趣。",
+      "source": "zh/kanteleila_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/28 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.962,
+      "event": "play_favor_word_kanteleila_com_engage",
+      "text": "又有谁，想沉入海中呢？",
+      "source": "zh/kanteleila_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/29 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.617,
+      "event": "play_favor_word_kanteleila_com_fly_01",
+      "text": "吹风的感觉不错。",
+      "source": "zh/kanteleila_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/30 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.229,
+      "event": "play_favor_word_kanteleila_com_scan",
+      "text": "哦？有好东西呢。",
+      "source": "zh/kanteleila_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/31 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.901,
+      "event": "play_favor_word_kanteleila_com_dash_01",
+      "text": "别急嘛。",
+      "source": "zh/kanteleila_com_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.768,
+      "event": "play_favor_word_kanteleila_com_openbox_01",
+      "text": "所想即所得。",
+      "source": "zh/kanteleila_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 3.722,
+      "event": "play_favor_word_kanteleila_com_openbox_02",
+      "text": "想要的东西，总会在不经意间冒出来呢。",
+      "source": "zh/kanteleila_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/34 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.113,
+      "event": "play_favor_word_kanteleila_com_openbox_03",
+      "text": "运气不错哦。",
+      "source": "zh/kanteleila_com_openbox_03.ogg"
+    }
+  ]
+}

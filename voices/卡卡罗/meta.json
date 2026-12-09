@@ -1,0 +1,635 @@
+{
+  "id": "kakaluo",
+  "name": "卡卡罗",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "fa55e898ef72",
+  "updatedAt": "2026-12-09T07:52:01.759Z",
+  "counts": {
+    "daily": 31,
+    "battle": 38
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 38.558,
+      "event": "play_favor_word_kakaluo_to_player01",
+      "text": "大部分人都对我们存在一些误解，暴力对我们而言永远只是一种手段。大部分情况下，我们都会寻求正规合作……但背叛，却是博弈中再常见不过的另一种策略。所以，有些手段，是不可或缺的。保证合作顺利的必要条件，就是让对方觉得，背叛我们毫无利益可言——带剑的契约，往往更具效力。",
+      "source": "zh/kakaluo_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 34.667,
+      "event": "play_favor_word_kakaluo_to_player02",
+      "text": "你的实力不错，但孤身一人在这个世界上很难存活下去。想想吧，一条猎犬或许并不可怕，但如果，你遇到的是一群猎犬……在那一刻，你所恐惧的是进退路穷，是腹背受敌。无论面对哪个方向，你的背后总会暴露出来……爪牙成群，骨肉在望。",
+      "source": "zh/kakaluo_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 35.088,
+      "event": "play_favor_word_kakaluo_to_player03",
+      "text": "成为领袖，意味着你要学会欺骗，学会佯装镇定，学会伪造希望……你的每一个抉择都有可能改变无数人的轨迹。若有一天，你可以操控他人乃至整个世界，那时的你，会做出何种选择？是担负起他人的命运，还是让自己的意志凌驾于他人之上……",
+      "source": "zh/kakaluo_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 39.514,
+      "event": "play_favor_word_kakaluo_to_player04",
+      "text": "你已经知晓了我们的底细。不错，没有我们不敢接受的委托，也没有我们不能接受的委托……一切只取决于报酬高低。只要混乱与战争存在，幽灵猎犬就会存在，我们屹立于此，总有人趋之若鹜。依你之见，该如何评价我们？我们从不在乎外界的声音……但你的想法，我会听。",
+      "source": "zh/kakaluo_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 27.668,
+      "event": "play_favor_word_kakaluo_to_player05",
+      "text": "他日，我或许也会需要你的帮助。也许我会带领佣兵团步入黑暗，走上一条万劫不复的道路。到时，记得来纠正，或是了结我的过错……在此之前，还是先享受我们当下的合作关系吧。",
+      "source": "zh/kakaluo_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 卡卡罗的喜好.ogg",
+      "category": "日常语音",
+      "title": "卡卡罗的喜好",
+      "duration": 21.541,
+      "event": "play_favor_word_kakaluo_taste",
+      "text": "搜救、运输、侦查、集群作战……无论从哪种角度来看，狗都是非常忠诚善战的生物……我？我不养狗，我的身边……太危险了。",
+      "source": "zh/kakaluo_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 卡卡罗的烦恼.ogg",
+      "category": "日常语音",
+      "title": "卡卡罗的烦恼",
+      "duration": 5.695,
+      "event": "play_favor_word_kakaluo_worry",
+      "text": "我不在的时候……佣兵团的孩子们没闯什么祸吧。",
+      "source": "zh/kakaluo_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 6.63,
+      "event": "play_favor_word_kakaluo_food_favor",
+      "text": "瑝珑生产的应急罐头，比其他地方生产的要好吃一些。",
+      "source": "zh/kakaluo_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 6.163,
+      "event": "play_favor_word_kakaluo_food_hate",
+      "text": "……在野外，一切只分为能吃和不能吃两种。",
+      "source": "zh/kakaluo_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 20.309,
+      "event": "play_favor_word_kakaluo_dream",
+      "text": "人也好，残象也罢，无论是谁，只要威胁到了佣兵团……我都会将他们全部斩断。保护好佣兵团，为他们寻得片刻安宁之所，是我现在唯一要做的事情。",
+      "source": "zh/kakaluo_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 30.37,
+      "event": "play_favor_word_kakaluo_story_obj",
+      "text": "像我们这种人，就算某天突然消失了也丝毫不奇怪，这反而更像是我们的宿命……就像一粒沙，飘散在风中。佣兵团的成员们，会用徽记来铭记彼此……这个徽记，记录了我们的身份与过去，是我们曾经活过的证明。",
+      "source": "zh/kakaluo_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 32.487,
+      "event": "play_favor_word_kakaluo_story_exp",
+      "text": "小鱼必须成为大鱼，否则连虾米都吃不上；大鱼必须吞并小鱼，否则就会被瓜分蚕食……这就是“地下世界”运转的底层逻辑。弱肉强食的世界，我们必须要站到最顶端，才能不被他人利用，不被他人左右。",
+      "source": "zh/kakaluo_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 20.232,
+      "event": "play_favor_word_kakaluo_about_jiyan",
+      "text": "出色的领袖。他曾向我推荐瑝珑古时流传下来的兵法，若能早点接触，我也不需要走那么多弯路了。至于我和他的交易……不过是各取所需罢了。",
+      "source": "zh/kakaluo_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/14 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 26.608,
+      "event": "play_favor_word_kakaluo_about_motefei",
+      "text": "讲究，做作，目中无人……很符合我对新联邦富家子弟们的刻板印象。但我也必须承认，在设计黑石武器这方面，他的确有足够的实力。若是他有这方面的意愿，我可以把他介绍给与我们合作的军火商。",
+      "source": "zh/kakaluo_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/15 关于秋水.ogg",
+      "category": "日常语音",
+      "title": "关于秋水",
+      "duration": 8.414,
+      "event": "play_favor_word_kakaluo_about_qiushui",
+      "text": "想找秋水？这是他的联络方式……报我的名字，可以打八折。",
+      "source": "zh/kakaluo_about_qiushui.ogg"
+    },
+    {
+      "file": "日常语音/16 关于吟霖.ogg",
+      "category": "日常语音",
+      "title": "关于吟霖",
+      "duration": 13.226,
+      "event": "play_favor_word_kakaluo_about_yinlin",
+      "text": "你说的，是那位卧底吧……呵，放心吧，我并没有为难她。各为其主的道理，我还是明白的。",
+      "source": "zh/kakaluo_about_yinlin.ogg"
+    },
+    {
+      "file": "日常语音/17 关于维里奈.ogg",
+      "category": "日常语音",
+      "title": "关于维里奈",
+      "duration": 9.722,
+      "event": "play_favor_word_kakaluo_about_weilinai",
+      "text": "一面之缘。小小年纪，却精通养花之道……心性难得。",
+      "source": "zh/kakaluo_about_weilinai.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 11.296,
+      "event": "play_favor_word_kakaluo_birthcele",
+      "text": "特殊的日子……生日快乐。有什么烦心的人或事吗？今天我都可以以优惠价，帮你……“解决\"。",
+      "source": "zh/kakaluo_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 3.75,
+      "event": "play_favor_word_kakaluo_idle01",
+      "text": "时刻保持獠牙的锋锐。",
+      "source": "zh/kakaluo_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 2.325,
+      "event": "play_favor_word_kakaluo_idle02",
+      "text": "（语气词）",
+      "source": "zh/kakaluo_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 1.676,
+      "event": "play_favor_word_kakaluo_idle03",
+      "text": "……我看见我的路。",
+      "source": "zh/kakaluo_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 17.488,
+      "event": "play_favor_word_kakaluo_introduction",
+      "text": "“幽灵猎犬”佣兵团团长，卡卡罗。听说过我们所做的那些生意？不用害怕。在委托完成之前，我会保证雇主的安全。",
+      "source": "zh/kakaluo_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 4.04,
+      "event": "play_favor_word_kakaluo_get_card",
+      "text": "你的委托，我一人足够。",
+      "source": "zh/kakaluo_get_card.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.585,
+      "event": "play_favor_word_kakaluo_join_team_01",
+      "text": "你应该已经准备好了相应的酬劳。",
+      "source": "zh/kakaluo_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.201,
+      "event": "play_favor_word_kakaluo_join_team_02",
+      "text": "竟然要我亲自出马……",
+      "source": "zh/kakaluo_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 3.02,
+      "event": "play_favor_word_kakaluo_join_team_03",
+      "text": "希望回报能与风险相称。",
+      "source": "zh/kakaluo_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 6.263,
+      "event": "play_favor_word_kakaluo_rankup01",
+      "text": "给我力量……？你一直都是这么容易信任别人的吗？",
+      "source": "zh/kakaluo_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 5.464,
+      "event": "play_favor_word_kakaluo_rankup02",
+      "text": "……受人恩惠，自当效力。",
+      "source": "zh/kakaluo_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 13.233,
+      "event": "play_favor_word_kakaluo_rankup03",
+      "text": "守好规矩，同仇敌忾。只要我还活着，“幽灵猎犬”的名号，便足以允许你横行大陆。",
+      "source": "zh/kakaluo_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 16.733,
+      "event": "play_favor_word_kakaluo_rankup04",
+      "text": "呵呵……好，你的野心，比我想象中还要庞大。你给出了令我无法拒绝的筹码……那么，我也会回报给你，绝对的忠诚。",
+      "source": "zh/kakaluo_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 23.419,
+      "event": "play_favor_word_kakaluo_rankup05",
+      "text": "这可不是一份容易还清的价码。佣兵团有着属于自己的立场，我无权替其他成员定夺。但我愿意以个人的名义，接受这份……“契约”。只要你开口，我会无条件地，为你完成任何委托。",
+      "source": "zh/kakaluo_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.544,
+      "event": "play_favor_word_kakaluo_skill_01",
+      "text": "斩。",
+      "source": "zh/kakaluo_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.657,
+      "event": "play_favor_word_kakaluo_skill_02",
+      "text": "闪。",
+      "source": "zh/kakaluo_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.947,
+      "event": "play_favor_word_kakaluo_skill_03",
+      "text": "破。",
+      "source": "zh/kakaluo_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2,
+      "event": "play_favor_word_kakaluo_burst_skill_01",
+      "text": "放下怜悯。",
+      "source": "zh/kakaluo_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.351,
+      "event": "play_favor_word_kakaluo_burst_skill_02",
+      "text": "苦痛，如影随形。",
+      "source": "zh/kakaluo_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.498,
+      "event": "play_favor_word_kakaluo_burst_skill_03",
+      "text": "雷鸣，獠牙尽显。",
+      "source": "zh/kakaluo_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣解放·变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·变奏技能",
+      "duration": 2.102,
+      "event": "play_favor_word_kakaluo_qte_sp",
+      "text": "歼灭执行。",
+      "source": "zh/kakaluo_qte_sp.ogg"
+    },
+    {
+      "file": "战斗语音/08 成功闪避.ogg",
+      "category": "战斗语音",
+      "title": "成功闪避",
+      "duration": 0.943,
+      "event": "play_favor_word_kakaluo_evasion_success",
+      "text": "看穿了。",
+      "source": "zh/kakaluo_evasion_success.ogg"
+    },
+    {
+      "file": "战斗语音/09 逆势反击·一.ogg",
+      "category": "战斗语音",
+      "title": "逆势反击·一",
+      "duration": 2.097,
+      "event": "play_favor_word_kakaluo_parry_success_01",
+      "text": "孱弱无力。",
+      "source": "zh/kakaluo_parry_success_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 逆势反击·二.ogg",
+      "category": "战斗语音",
+      "title": "逆势反击·二",
+      "duration": 2.019,
+      "event": "play_favor_word_kakaluo_parry_success_02",
+      "text": "再试试。",
+      "source": "zh/kakaluo_parry_success_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 逆势反击·三.ogg",
+      "category": "战斗语音",
+      "title": "逆势反击·三",
+      "duration": 0.941,
+      "event": "play_favor_word_kakaluo_parry_success_03",
+      "text": "无谓的挣扎。",
+      "source": "zh/kakaluo_parry_success_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 闪避反击·一.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·一",
+      "duration": 0.764,
+      "event": "play_favor_word_kakaluo_evasion_parry_attack_01",
+      "text": "抓住了。",
+      "source": "zh/kakaluo_evasion_parry_attack_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 闪避反击·二.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·二",
+      "duration": 0.882,
+      "event": "play_favor_word_kakaluo_evasion_parry_attack_02",
+      "text": "太慢了。",
+      "source": "zh/kakaluo_evasion_parry_attack_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 闪避反击·三.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·三",
+      "duration": 0.705,
+      "event": "play_favor_word_kakaluo_evasion_parry_attack_03",
+      "text": "就是现在。",
+      "source": "zh/kakaluo_evasion_parry_attack_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 闪避反击·四.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·四",
+      "duration": 0.939,
+      "event": "play_favor_word_kakaluo_evasion_parry_burst_attack_01",
+      "text": "绞杀。",
+      "source": "zh/kakaluo_evasion_parry_burst_attack_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 闪避反击·五.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·五",
+      "duration": 0.944,
+      "event": "play_favor_word_kakaluo_evasion_parry_burst_attack_02",
+      "text": "撕裂吧。",
+      "source": "zh/kakaluo_evasion_parry_burst_attack_02.ogg"
+    },
+    {
+      "file": "战斗语音/17 闪避反击·六.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·六",
+      "duration": 1.059,
+      "event": "play_favor_word_kakaluo_evasion_parry_burst_attack_03",
+      "text": "无处可逃。",
+      "source": "zh/kakaluo_evasion_parry_burst_attack_03.ogg"
+    },
+    {
+      "file": "战斗语音/18 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.563,
+      "event": "play_favor_word_kakaluo_behit_fly_01",
+      "text": "切忌愚鲁。",
+      "source": "zh/kakaluo_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.47,
+      "event": "play_favor_word_kakaluo_behit_fly_02",
+      "text": "小心行事。",
+      "source": "zh/kakaluo_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.537,
+      "event": "play_favor_word_kakaluo_behit_fly_03",
+      "text": "（语气词）",
+      "source": "zh/kakaluo_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.561,
+      "event": "play_favor_word_kakaluo_hp70",
+      "text": "保持冷静。",
+      "source": "zh/kakaluo_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/22 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.465,
+      "event": "play_favor_word_kakaluo_hp50",
+      "text": "骰子已然掷出。",
+      "source": "zh/kakaluo_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/23 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.327,
+      "event": "play_favor_word_kakaluo_hp30",
+      "text": "其他人，撤退。",
+      "source": "zh/kakaluo_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/24 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.267,
+      "event": "play_favor_word_kakaluo_die_01",
+      "text": "活下去……",
+      "source": "zh/kakaluo_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.409,
+      "event": "play_favor_word_kakaluo_die_02",
+      "text": "这天……终会到来……",
+      "source": "zh/kakaluo_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.478,
+      "event": "play_favor_word_kakaluo_die_03",
+      "text": "我听见了……呼唤……",
+      "source": "zh/kakaluo_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/27 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.074,
+      "event": "play_favor_word_kakaluo_hx_summon",
+      "text": "为我所用。",
+      "source": "zh/kakaluo_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/28 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.718,
+      "event": "play_favor_word_kakaluo_hx_change",
+      "text": "兵不厌诈。",
+      "source": "zh/kakaluo_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/29 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.163,
+      "event": "play_favor_word_kakaluo_qte",
+      "text": "目标已确认。",
+      "source": "zh/kakaluo_qte.ogg"
+    },
+    {
+      "file": "战斗语音/30 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.833,
+      "event": "play_favor_word_kakaluo_enter_battle",
+      "text": "现在……谁是猎物？",
+      "source": "zh/kakaluo_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/31 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.423,
+      "event": "play_favor_word_kakaluo_fly",
+      "text": "注意周围。",
+      "source": "zh/kakaluo_fly.ogg"
+    },
+    {
+      "file": "战斗语音/32 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.38,
+      "event": "play_favor_word_kakaluo_hook",
+      "text": "（语气词）",
+      "source": "zh/kakaluo_hook.ogg"
+    },
+    {
+      "file": "战斗语音/33 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.626,
+      "event": "play_favor_word_kakaluo_scan",
+      "text": "无所遁形。",
+      "source": "zh/kakaluo_scan.ogg"
+    },
+    {
+      "file": "战斗语音/34 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.796,
+      "event": "play_favor_word_kakaluo_dash",
+      "text": "（语气词）",
+      "source": "zh/kakaluo_dash.ogg"
+    },
+    {
+      "file": "战斗语音/35 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 0.635,
+      "event": "play_favor_word_kakaluo_fast_run",
+      "text": "（语气词）",
+      "source": "zh/kakaluo_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/36 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3.304,
+      "event": "play_favor_word_kakaluo_chest_01",
+      "text": "酬劳之外的收获，归你。",
+      "source": "zh/kakaluo_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.438,
+      "event": "play_favor_word_kakaluo_chest_02",
+      "text": "物尽其用。",
+      "source": "zh/kakaluo_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/38 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.823,
+      "event": "play_favor_word_kakaluo_chest_03",
+      "text": "有机会派上用场。",
+      "source": "zh/kakaluo_chest_03.ogg"
+    }
+  ]
+}

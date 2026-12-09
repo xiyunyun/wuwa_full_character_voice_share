@@ -1,0 +1,590 @@
+{
+  "id": "qiushui",
+  "name": "秋水",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "32a579dd7e64",
+  "updatedAt": "2026-12-09T07:52:02.655Z",
+  "counts": {
+    "daily": 34,
+    "battle": 30
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 22.5,
+      "event": "play_favor_word_qiushui_to_player01",
+      "text": "对于我这样的商人来说，广结善缘才能维持稳定的客源。这位客人，我看你对这个世界还有许多疑惑，不如和我交个朋友，以后要是有什么想打听的，一定给你友情价。",
+      "source": "zh/qiushui_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 30,
+      "event": "play_favor_word_qiushui_to_player02",
+      "text": "看在朋友的份上，告诉你一些情报技巧吧。瑝珑有句话叫“彼之蜜糖，汝之砒霜”，用来形容情报最好不过，同样的事情，对不同客户来说价值不同。所以，一条情报只要用点技巧稍加包装，就能卖出高价。嗯？你说这是欺骗？这应该叫合理洞察客户需求。",
+      "source": "zh/qiushui_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 20.303,
+      "event": "play_favor_word_qiushui_to_player03",
+      "text": "“万事通”这个称呼带来的不止是财源，还有一些小麻烦，偶尔也会遇上不讲道理的客户，强买强卖，缠人得很。好在对付这种“客户”，还算容易。哎，要是个个客户都像你一样好沟通，那就万事大吉了。",
+      "source": "zh/qiushui_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 24.903,
+      "event": "play_favor_word_qiushui_to_player04",
+      "text": "情报商说的话就像一团雾气，不能轻信，也不可不信。只有拨开虚虚实实的迷雾，才能窥见话语里暗藏的真实。当然，我除外，毕竟我对你这位朋友向来坦诚相待噢。",
+      "source": "zh/qiushui_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 26.97,
+      "event": "play_favor_word_qiushui_to_player05",
+      "text": "总有人说，在我眼中没有真朋友，只有利益相关的客户，此话不假，纯粹的交易关系才能保证判断的准确性。不过，你是特例，无论是朋友还是客户，你的存在本身就能影响我的判断。",
+      "source": "zh/qiushui_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 秋水的喜好.ogg",
+      "category": "日常语音",
+      "title": "秋水的喜好",
+      "duration": 18.337,
+      "event": "play_favor_word_qiushui_taste",
+      "text": "做我们这行的，与人太过交心容易暴露弱点，嗯……如果是你的话，倒是可以放心聊聊。其实我没什么特别的爱好，只是喜欢用雾气变变魔术，博大家一笑。",
+      "source": "zh/qiushui_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 秋水的烦恼.ogg",
+      "category": "日常语音",
+      "title": "秋水的烦恼",
+      "duration": 16.5,
+      "event": "play_favor_word_qiushui_worry",
+      "text": "世事无常，何必用烦恼困住自己，要是不开心的话，随时来找我，保准让你心情好起来，放心，这不是交易，不收费。",
+      "source": "zh/qiushui_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 26,
+      "event": "play_favor_word_qiushui_food_favor",
+      "text": "安可烹饪的珊瑚钙饭卖相奇特，口感却十分不错。入口即化，余味醇香，有机会的话，你也试试。嗯？你的眼神不会是在怀疑吧？放心放心，食材只是长得像珊瑚而已，绝对无害。",
+      "source": "zh/qiushui_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 17.5,
+      "event": "play_favor_word_qiushui_food_hate",
+      "text": "人们总喜欢给事物冠以某种意义，好让自己的行为合理化，就像我家那位醉鬼老爹喜欢用消愁的说辞来逃避现实。麻痹自我的东西，还是少碰吧。",
+      "source": "zh/qiushui_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 6.033,
+      "event": "play_favor_word_qiushui_dream",
+      "text": "像雾一样自由自在，及时行乐，挺好的不是吗？",
+      "source": "zh/qiushui_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 14,
+      "event": "play_favor_word_qiushui_story_obj",
+      "text": "哦？你很好奇这个？不是骨笛，是录音机。一些不足挂齿的伪装道具，总是能在关键时刻派上用场。要不下次，也给你准备点什么道具吧。",
+      "source": "zh/qiushui_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 21.618,
+      "event": "play_favor_word_qiushui_story_exp",
+      "text": "说起来你可能不信，小时候因为老爹好赌的缘故，经常有讨债人上门，为了和他们周旋费了不少功夫，那种受制于人的生活可真是过得提心吊胆啊。看在我生活这么曲折的份上，为我多介绍点客户如何？",
+      "source": "zh/qiushui_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于安可.ogg",
+      "category": "日常语音",
+      "title": "关于安可",
+      "duration": 19.5,
+      "event": "play_favor_word_qiushui_about_anke",
+      "text": "有时候，就连我都搞不清楚，安可的精力究竟来自哪里。每次到达目的地后，她都能很快和当地的小孩成为朋友，兴致勃勃地把一路见闻编织成自己的故事。有好几次，我的情报也是安可结识的朋友提供的。",
+      "source": "zh/qiushui_about_anke.ogg"
+    },
+    {
+      "file": "日常语音/14 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 19.5,
+      "event": "play_favor_word_qiushui_about_jiyan",
+      "text": "今州的镇戍将军不是常人能胜任的，纵观全局的视野，敏锐细腻的洞察，当机立断的果决，缺一不可。只要和忌炎有过接触，就会发现他全都做到了。",
+      "source": "zh/qiushui_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/15 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 16.351,
+      "event": "play_favor_word_qiushui_about_chixia",
+      "text": "啊哈哈，炽霞啊，我和她也算是不打不相识吧。之前在今州城行商，她一度认为我是江湖骗子，想要把我抓去巡宁所，还闹了点误会。",
+      "source": "zh/qiushui_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/16 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 15.318,
+      "event": "play_favor_word_qiushui_about_yangyang",
+      "text": "秧秧？我们接触不多，但我一直都想和她谈点合作，感知流息中的信息对我们情报商来说，十分重要。说不定还能邀请她成为我的线人。",
+      "source": "zh/qiushui_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/17 关于白芷.ogg",
+      "category": "日常语音",
+      "title": "关于白芷",
+      "duration": 10.619,
+      "event": "play_favor_word_qiushui_about_baizhi",
+      "text": "嗯……她应该不会成为我的客户，在她眼中，经他人之手获得的情报，远不如亲自验证得出的结论可靠。",
+      "source": "zh/qiushui_about_baizhi.ogg"
+    },
+    {
+      "file": "日常语音/18 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 13.293,
+      "event": "play_favor_word_qiushui_about_motefei",
+      "text": "那位红头发的外籍研究员？听说他有一套对付古怪甲方的方法，其实……有时候挺想拜托他帮我打发下那种难缠的客户。",
+      "source": "zh/qiushui_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/19 关于卡卡罗.ogg",
+      "category": "日常语音",
+      "title": "关于卡卡罗",
+      "duration": 8.5,
+      "event": "play_favor_word_qiushui_about_kakaluo",
+      "text": "我喜欢和幽灵猎犬打交道。讲规矩，够爽快，能节省不少时间。",
+      "source": "zh/qiushui_about_kakaluo.ogg"
+    },
+    {
+      "file": "日常语音/20 关于维里奈.ogg",
+      "category": "日常语音",
+      "title": "关于维里奈",
+      "duration": 39,
+      "event": "play_favor_word_qiushui_about_weilinai",
+      "text": "里格斯小队的那个小女孩儿？我还在新联邦的时候曾见过她。她送了我一朵星星花，想打听母亲的消息。不过，这笔交易没谈成，因为她给不到我想要的报酬。你问什么报酬？嗯……一株永不凋零的真花。她说，植物有自己的生命规律，凋零也是生命的一部分。当时我好像告诉她，人也一样。",
+      "source": "zh/qiushui_about_weilinai.ogg"
+    },
+    {
+      "file": "日常语音/21 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 27.433,
+      "event": "play_favor_word_qiushui_birthcele",
+      "text": "嘿，最特殊的客人，生日快乐！送你特制的造雾小道具，别看它其貌不扬，只要这样一扭就能变出各种形状的雾气，瞧，一只调皮小猫。要是遇上烦心事，就打开它，把烦恼变成雾气消散吧。",
+      "source": "zh/qiushui_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 4,
+      "event": "play_favor_word_qiushui_idle01",
+      "text": "诚信为本，顾客至上，多多惠顾哦。",
+      "source": "zh/qiushui_idle01.ogg"
+    },
+    {
+      "file": "日常语音/23 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 4.499,
+      "event": "play_favor_word_qiushui_idle02",
+      "text": "在我手上可没有亏本买卖。",
+      "source": "zh/qiushui_idle02.ogg"
+    },
+    {
+      "file": "日常语音/24 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 4.5,
+      "event": "play_favor_word_qiushui_idle03",
+      "text": "给你变个魔术吧。",
+      "source": "zh/qiushui_idle03.ogg"
+    },
+    {
+      "file": "日常语音/25 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 20.5,
+      "event": "play_favor_word_qiushui_introduction",
+      "text": "哟——我是情报商人秋水，各种情报应有尽有，明码标价，童叟无欺。出门在外，掌握各地情报就是掌握先机，怎么样？要买一份吗？",
+      "source": "zh/qiushui_introduction.ogg"
+    },
+    {
+      "file": "日常语音/26 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 5.195,
+      "event": "play_favor_word_qiushui_get_card",
+      "text": "哟，老顾客，今天想打听什么？",
+      "source": "zh/qiushui_get_card.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.5,
+      "event": "play_favor_word_qiushui_join_team_01",
+      "text": "沿途的任何细节，都有可能成为情报。",
+      "source": "zh/qiushui_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/28 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4.288,
+      "event": "play_favor_word_qiushui_join_team_02",
+      "text": "眼光不错，和我交易不会吃亏。",
+      "source": "zh/qiushui_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/29 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 3.69,
+      "event": "play_favor_word_qiushui_join_team_03",
+      "text": "出发吧，雾会为你护航。",
+      "source": "zh/qiushui_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 6.808,
+      "event": "play_favor_word_qiushui_rankup01",
+      "text": "呼——造雾变得更容易了。作为交换，送你一份情报如何？",
+      "source": "zh/qiushui_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 12,
+      "event": "play_favor_word_qiushui_rankup02",
+      "text": "嗯？你总能给我惊喜，雾气的覆盖范围越来越广了，谢啦！再送你一条价值连城的情报吧。",
+      "source": "zh/qiushui_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 10.5,
+      "event": "play_favor_word_qiushui_rankup03",
+      "text": "浓雾薄雾变换自如，真是帮大忙啦！这次想知道什么尽管问，我一定知无不言。",
+      "source": "zh/qiushui_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/33 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 14.5,
+      "event": "play_favor_word_qiushui_rankup04",
+      "text": "哇，诚意十足，放心，我也不会让你吃亏的。今后雾会一直在你身边，把周围交给我吧。",
+      "source": "zh/qiushui_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/34 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 22.5,
+      "event": "play_favor_word_qiushui_rankup05",
+      "text": "老顾客，之前的情报账单也该一次性付清了吧，让我想想……从你需要的情报中我也收获了不少，那就算扯平了，之后的生意还需你多多照顾哟。",
+      "source": "zh/qiushui_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.824,
+      "event": "play_favor_word_qiushui_skill_01",
+      "text": "嘿，是这边！",
+      "source": "zh/qiushui_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 2.5,
+      "event": "play_favor_word_qiushui_skill_02",
+      "text": "这次是……金蝉脱壳！",
+      "source": "zh/qiushui_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.493,
+      "event": "play_favor_word_qiushui_skill_03",
+      "text": "喜欢我的魔术吗？",
+      "source": "zh/qiushui_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣回路·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·一",
+      "duration": 1.619,
+      "event": "play_favor_word_qiushui_hold_dash_01",
+      "text": "打不着我。",
+      "source": "zh/qiushui_hold_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣回路·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·二",
+      "duration": 1,
+      "event": "play_favor_word_qiushui_hold_dash_02",
+      "text": "再快一点儿。",
+      "source": "zh/qiushui_hold_dash_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣回路·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·三",
+      "duration": 1.946,
+      "event": "play_favor_word_qiushui_hold_dash_end_01",
+      "text": "完美谢幕。",
+      "source": "zh/qiushui_hold_dash_end_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.637,
+      "event": "play_favor_word_qiushui_burst_skill_01",
+      "text": "让子弹飞一会儿。",
+      "source": "zh/qiushui_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.187,
+      "event": "play_favor_word_qiushui_burst_skill_02",
+      "text": "嘣！完美交易。",
+      "source": "zh/qiushui_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.094,
+      "event": "play_favor_word_qiushui_burst_skill_03",
+      "text": "雾里看花。",
+      "source": "zh/qiushui_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.5,
+      "event": "play_favor_word_qiushui_behit_fly_01",
+      "text": "有话好说，别动粗。",
+      "source": "zh/qiushui_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.5,
+      "event": "play_favor_word_qiushui_behit_fly_02",
+      "text": "哎，和气生财嘛。",
+      "source": "zh/qiushui_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 2.697,
+      "event": "play_favor_word_qiushui_behit_fly_03",
+      "text": "哇，来真的？",
+      "source": "zh/qiushui_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.706,
+      "event": "play_favor_word_qiushui_hp70",
+      "text": "小伤小伤。",
+      "source": "zh/qiushui_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/14 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.5,
+      "event": "play_favor_word_qiushui_hp50",
+      "text": "雾变薄了。",
+      "source": "zh/qiushui_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/15 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.804,
+      "event": "play_favor_word_qiushui_hp30",
+      "text": "该认真了。",
+      "source": "zh/qiushui_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/16 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.354,
+      "event": "play_favor_word_qiushui_die_01",
+      "text": "雾，不会消散……",
+      "source": "zh/qiushui_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.198,
+      "event": "play_favor_word_qiushui_die_02",
+      "text": "别担心，障眼法而已。",
+      "source": "zh/qiushui_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.975,
+      "event": "play_favor_word_qiushui_die_03",
+      "text": "先保存实力。",
+      "source": "zh/qiushui_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.341,
+      "event": "play_favor_word_qiushui_hx_summon",
+      "text": "借我用用。",
+      "source": "zh/qiushui_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/20 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.5,
+      "event": "play_favor_word_qiushui_hx_change",
+      "text": "藏起来避避风头。",
+      "source": "zh/qiushui_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1,
+      "event": "play_favor_word_qiushui_qte",
+      "text": "算我一个！",
+      "source": "zh/qiushui_qte.ogg"
+    },
+    {
+      "file": "战斗语音/22 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.5,
+      "event": "play_favor_word_qiushui_enter_battle",
+      "text": "来“客人”了。",
+      "source": "zh/qiushui_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/23 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.708,
+      "event": "play_favor_word_qiushui_fly",
+      "text": "呼——换个角度。",
+      "source": "zh/qiushui_fly.ogg"
+    },
+    {
+      "file": "战斗语音/24 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.8,
+      "event": "play_favor_word_qiushui_hook",
+      "text": "（语气词）",
+      "source": "zh/qiushui_hook.ogg"
+    },
+    {
+      "file": "战斗语音/25 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2,
+      "event": "play_favor_word_qiushui_scan",
+      "text": "又是新的情报。",
+      "source": "zh/qiushui_scan.ogg"
+    },
+    {
+      "file": "战斗语音/26 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.245,
+      "event": "play_favor_word_qiushui_dash",
+      "text": "（语气词）",
+      "source": "zh/qiushui_dash.ogg"
+    },
+    {
+      "file": "战斗语音/27 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 0.339,
+      "event": "play_favor_word_qiushui_fast_run",
+      "text": "（语气词）",
+      "source": "zh/qiushui_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 5,
+      "event": "play_favor_word_qiushui_chest_01",
+      "text": "意外之财，不错不错。",
+      "source": "zh/qiushui_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.403,
+      "event": "play_favor_word_qiushui_chest_02",
+      "text": "又一笔稳赚不赔的买卖。",
+      "source": "zh/qiushui_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3.556,
+      "event": "play_favor_word_qiushui_chest_03",
+      "text": "让我猜猜里面有什么好东西。",
+      "source": "zh/qiushui_chest_03.ogg"
+    }
+  ]
+}

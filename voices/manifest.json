@@ -1,0 +1,478 @@
+{
+  "generatedAt": "2026-12-09T07:57:44.848Z",
+  "source": "https://wuwa.anteisuba.com/",
+  "characters": [
+    {
+      "id": "sanhua",
+      "name": "散华",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 29
+    },
+    {
+      "id": "bailian",
+      "name": "白芷",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 30
+    },
+    {
+      "id": "lingyang",
+      "name": "凌阳",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 35,
+      "battle": 46
+    },
+    {
+      "id": "zhezhi",
+      "name": "折枝",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 25
+    },
+    {
+      "id": "youhu",
+      "name": "釉瑚",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 28
+    },
+    {
+      "id": "kmola",
+      "name": "珂莱塔",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 39
+    },
+    {
+      "id": "taidaonv",
+      "name": "绯雪",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 32,
+      "battle": 47
+    },
+    {
+      "id": "luosela",
+      "name": "洛瑟菈",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 37
+    },
+    {
+      "id": "suisui",
+      "name": "穗穗",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 32,
+      "battle": 46
+    },
+    {
+      "id": "maxiaofang",
+      "name": "炽霞",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 40
+    },
+    {
+      "id": "anke",
+      "name": "安可",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 32,
+      "battle": 34
+    },
+    {
+      "id": "baer",
+      "name": "莫特斐",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 30
+    },
+    {
+      "id": "changli",
+      "name": "长离",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 34
+    },
+    {
+      "id": "bulante",
+      "name": "布兰特",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 32
+    },
+    {
+      "id": "lupa",
+      "name": "露帕",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 39
+    },
+    {
+      "id": "jiabeilina",
+      "name": "嘉贝莉娜",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 40
+    },
+    {
+      "id": "mone",
+      "name": "莫宁",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 41
+    },
+    {
+      "id": "aimisi",
+      "name": "爱弥斯",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 85
+    },
+    {
+      "id": "daniya",
+      "name": "达妮娅",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 62
+    },
+    {
+      "id": "jingran",
+      "name": "景燃",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 32,
+      "battle": 42
+    },
+    {
+      "id": "kakaluo",
+      "name": "卡卡罗",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 38
+    },
+    {
+      "id": "yinlin",
+      "name": "吟霖",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 28,
+      "battle": 37
+    },
+    {
+      "id": "yuanwu",
+      "name": "渊武",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 30
+    },
+    {
+      "id": "jinxi",
+      "name": "今汐",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 44
+    },
+    {
+      "id": "xiangliyao",
+      "name": "相里要",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 26
+    },
+    {
+      "id": "aogusita",
+      "name": "奥古斯塔",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 37
+    },
+    {
+      "id": "buling",
+      "name": "卜灵",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 32,
+      "battle": 42
+    },
+    {
+      "id": "rebecca",
+      "name": "丽贝卡",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 38
+    },
+    {
+      "id": "xinyuehu",
+      "name": "心",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 34,
+      "battle": 41
+    },
+    {
+      "id": "suoming",
+      "name": "锁暝",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 41
+    },
+    {
+      "id": "yangyang",
+      "name": "秧秧",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 27
+    },
+    {
+      "id": "qiushui",
+      "name": "秋水",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 34,
+      "battle": 30
+    },
+    {
+      "id": "jiyan",
+      "name": "忌炎",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 34,
+      "battle": 28
+    },
+    {
+      "id": "jianxin",
+      "name": "鉴心",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 28,
+      "battle": 29
+    },
+    {
+      "id": "xiakong",
+      "name": "夏空",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 27
+    },
+    {
+      "id": "katixiya",
+      "name": "卡提希娅",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 68
+    },
+    {
+      "id": "younuo",
+      "name": "尤诺",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 49
+    },
+    {
+      "id": "qiuyuan",
+      "name": "仇远",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 42
+    },
+    {
+      "id": "xigelika",
+      "name": "西格莉卡",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 42
+    },
+    {
+      "id": "qingxiao",
+      "name": "清宵",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 33,
+      "battle": 52
+    },
+    {
+      "id": "nanzhu",
+      "name": "漂泊者·衍射 ♂",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 11,
+      "battle": 41
+    },
+    {
+      "id": "nvzhu",
+      "name": "漂泊者·衍射 ♀",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 11,
+      "battle": 41
+    },
+    {
+      "id": "jueyuan",
+      "name": "维里奈",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 32,
+      "battle": 28
+    },
+    {
+      "id": "dengdeng",
+      "name": "灯灯",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 19
+    },
+    {
+      "id": "shouanren",
+      "name": "守岸人",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 29
+    },
+    {
+      "id": "feibi",
+      "name": "菲比",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 30
+    },
+    {
+      "id": "zanni",
+      "name": "赞妮",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 41
+    },
+    {
+      "id": "qianxia",
+      "name": "千咲",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 38
+    },
+    {
+      "id": "linnai",
+      "name": "琳奈",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 33
+    },
+    {
+      "id": "luhesi",
+      "name": "陆·赫斯",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 46
+    },
+    {
+      "id": "lucy",
+      "name": "露西",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 35,
+      "battle": 61
+    },
+    {
+      "id": "lili",
+      "name": "莉莉",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 43
+    },
+    {
+      "id": "taohua",
+      "name": "桃祈",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 33
+    },
+    {
+      "id": "micai",
+      "name": "丹瑾",
+      "quality": 4,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 30
+    },
+    {
+      "id": "chun",
+      "name": "椿",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 31
+    },
+    {
+      "id": "luokeke",
+      "name": "洛可可",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 27
+    },
+    {
+      "id": "kanteleila",
+      "name": "坎特蕾拉",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 31,
+      "battle": 34
+    },
+    {
+      "id": "fuluoluo",
+      "name": "弗洛洛",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 30,
+      "battle": 40
+    },
+    {
+      "id": "xuanling",
+      "name": "秧秧·玄翎",
+      "quality": 5,
+      "avatar": "头像.png",
+      "daily": 33,
+      "battle": 45
+    }
+  ]
+}

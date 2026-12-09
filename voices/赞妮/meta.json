@@ -1,0 +1,662 @@
+{
+  "id": "zanni",
+  "name": "赞妮",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "392eab37df70",
+  "updatedAt": "2026-12-09T07:52:03.854Z",
+  "counts": {
+    "daily": 31,
+    "battle": 41
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 25.473,
+      "event": "play_favor_word_zanni_sys_toplayer01",
+      "text": "对了，{PlayerName}。关于狂欢节前夕的那个委托，你对我的接待工作还算满意吗？哦，为什么突然问这个？哦，收集客户的诉求和反馈也是我的工作之一。作为莫塔里家族最重要的贵客，你的意见对我而言，自然具有独一无二的参考价值。",
+      "source": "zh/zanni_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 16.77,
+      "event": "play_favor_word_zanni_sys_toplayer02",
+      "text": "对于莫塔里家族的雇员而言，就算工作再忙，也要将自己的外在打理得一丝不苟。“保持恰当的礼仪和整洁的仪表有利于在谈判中获得压倒性的优势”这句话，可是明确写在员工手册里的。",
+      "source": "zh/zanni_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 22.608,
+      "event": "play_favor_word_zanni_sys_toplayer03",
+      "text": "我其实并不讨厌工作和加班，前提是这二者都必须要有意义才行。如果只是呆坐在办公桌前，无所事事地在工位上发呆，或者用一些无关紧要的小事情浪费我的休息时间，那我拿到手的就不再是工资了，而是——精神损失费。",
+      "source": "zh/zanni_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 20.703,
+      "event": "play_favor_word_zanni_sys_toplayer04",
+      "text": "你看起来有点累啊，{PlayerName}。我知道，你肯定背负着一些很沉重的责任，但该休息的时候还是该好好休息——毕竟只要肯加班，就有加不完的班，拯救世界什么的应该也差不多吧。可不要像我这样养成坏习惯哦。",
+      "source": "zh/zanni_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 29.018,
+      "event": "play_favor_word_zanni_sys_toplayer05",
+      "text": "对我而言，生活就意味着得过且过和毫无意义的琐事，在一成不变的循环中，最后剩下的那点乐趣终究也会消耗殆尽。就在我即将沉沦于这种所谓的日常生活时，你突然出现在我面前——像狂欢节一样，为我的生活带来了色彩和乐趣。",
+      "source": "zh/zanni_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 赞妮的喜好.ogg",
+      "category": "日常语音",
+      "title": "赞妮的喜好",
+      "duration": 12.762,
+      "event": "play_favor_word_zanni_sys_taste",
+      "text": "我最喜欢工作了。真的。你看我像是在开玩笑吗？对吧，一点都不好笑。",
+      "source": "zh/zanni_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 赞妮的烦恼.ogg",
+      "category": "日常语音",
+      "title": "赞妮的烦恼",
+      "duration": 24.716,
+      "event": "play_favor_word_zanni_sys_worry",
+      "text": "工作最重要的是效率至上，以抓住关键，一针见血地解决问题为首要目标，但是有些人根本不懂这个道理，而是将大量时间浪费在无关紧要的琐事和徒有其表的形式上……遗憾的是，这解决不了问题，只会让问题变得更加复杂。",
+      "source": "zh/zanni_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 14.426,
+      "event": "play_favor_word_zanni_sys_foodlike",
+      "text": "玛格烈特餐馆永远是工作之余的最佳选择。再没有什么东西会比玛格烈特小姐亲手制作的热腾腾的披萨，更能抚慰加班后空空如也的心灵和胃了。",
+      "source": "zh/zanni_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 15.133,
+      "event": "play_favor_word_zanni_sys_foodhate",
+      "text": "不加糖和奶的浓缩咖啡有着很好的提神效果，在莫塔里雇员中很受欢迎。但我倒是觉得，工作已经够苦的了……比起继续难为自己，还是吃点甜的吧。",
+      "source": "zh/zanni_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 36.167,
+      "event": "play_favor_word_zanni_sys_dream",
+      "text": "我自小在拉古那长大，这座城市的每一个角落我都熟记于心。迎面而来的海风，广场上的人潮，橱窗里的新商品，从玛格烈特餐馆传来的香气——我希望这种平静的生活能够继续下去，每个人都能各得其所。对我来说，这就足够了。",
+      "source": "zh/zanni_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 20.196,
+      "event": "play_favor_word_zanni_sys_story_obj",
+      "text": "嗯？为什么这个怀表这么大？哈，这其实不是怀表，而是闹钟。刚加入莫塔里家族的时候，我因为迟到险些造成过严重的损失。从那天之后，我就随身带着这个闹钟，也再也没迟到过。",
+      "source": "zh/zanni_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 19.172,
+      "event": "play_favor_word_zanni_sys_story_exp",
+      "text": "嗯？过去的事吗？也没什么值得讲的。无非就是上班，下班，上班，下班——偶尔收拾几个坏蛋。毕竟，“打工人拯救世界”这种事，也只有漫画和电影里才能看得到了。",
+      "source": "zh/zanni_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于珂莱塔.ogg",
+      "category": "日常语音",
+      "title": "关于珂莱塔",
+      "duration": 21.503,
+      "event": "play_favor_word_zanni_sys_about_kelaita",
+      "text": "珂莱塔小姐？她的眼光从不局限于拉古那，或是黎那汐塔，而是位于大海之外的整个世界。我不知道她在那里究竟看到了什么样的未来……但我仍会协助她，直到她眼中的未来变为现实的那一天。",
+      "source": "zh/zanni_sys_about_kelaita.ogg"
+    },
+    {
+      "file": "日常语音/14 关于菲比.ogg",
+      "category": "日常语音",
+      "title": "关于菲比",
+      "duration": 22.505,
+      "event": "play_favor_word_zanni_sys_about_feibi",
+      "text": "对我而言，拉古那的命运取决于每个拉古那人的意志，而不是岁主。许多教士都否认这个想法，认为这是毋庸置疑的异端言论。而菲比和他们完全不同：她不会因为坚持自己的信仰，而去试图否定他人的信念和努力。",
+      "source": "zh/zanni_sys_about_feibi.ogg"
+    },
+    {
+      "file": "日常语音/15 关于坎特蕾拉.ogg",
+      "category": "日常语音",
+      "title": "关于坎特蕾拉",
+      "duration": 23.202,
+      "event": "play_favor_word_zanni_sys_about_kanteleila",
+      "text": "翡萨烈家族一向主张维持拉古那的现状，固执地拒绝改变。不过，他们的家主坎特蕾拉女士似乎并不像大家想象中那么守旧。作为雇员，我并不能决定莫塔里家族和他们打交道的方式……但以我个人而言，我并不介意与坎特蕾拉女士展开合作。",
+      "source": "zh/zanni_sys_about_kanteleila.ogg"
+    },
+    {
+      "file": "日常语音/16 关于布兰特.ogg",
+      "category": "日常语音",
+      "title": "关于布兰特",
+      "duration": 31.009,
+      "event": "play_favor_word_zanni_sys_about_bulante",
+      "text": "布兰特是一名身手不错的演员，一位受人尊敬的船长，一个为了正义和真相甘愿付出一切的斗士——更让人羡慕的是，他从来不会被堆积如山的文档束缚在办公桌前面。要不是我演技太差，我都想干脆辞职加入愚人剧团，享受真正无拘无束的生活算了……好吧，开玩笑的。",
+      "source": "zh/zanni_sys_about_bulante.ogg"
+    },
+    {
+      "file": "日常语音/17 关于夏空.ogg",
+      "category": "日常语音",
+      "title": "关于夏空",
+      "duration": 30.116,
+      "event": "play_favor_word_zanni_sys_about_xiakong",
+      "text": "我曾经在城外见过夏空几次，也听过她所唱的那些诗篇和歌谣，它们似乎都是黎那汐塔古老传说的余响。我问过她，诗篇中那个属于英雄的时代是否已经落幕，英雄是否已经从历史中退场，而她回答说，只要还有人身处苦难之中，就一定会有人挺身而出，成为新的英雄。",
+      "source": "zh/zanni_sys_about_xiakong.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 18.86,
+      "event": "play_favor_word_zanni_sys_birthcele",
+      "text": "今天是你的生日吧，{PlayerName}？按照拉古那人的传统，生日这天一定要抛下工作，叫来所有的朋友一起举办一场热闹的聚会，狂欢到凌晨！放心吧，我早就在亚格罗塔宫安排好了，一定会让你尽兴而归。",
+      "source": "zh/zanni_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 4.293,
+      "event": "play_favor_word_zanni_idle_idle01",
+      "text": "好了，接下来要去哪？",
+      "source": "zh/zanni_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 11.144,
+      "event": "play_favor_word_zanni_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/zanni_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 16.022,
+      "event": "play_favor_word_zanni_idle_idle03",
+      "text": "该回去工作了。",
+      "source": "zh/zanni_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 19.231,
+      "event": "play_favor_word_zanni_sys_introduction",
+      "text": "我是赞妮，莫塔里家族的雇员。嗯？这可不是眼影哦。这是我努力的证明，是恪尽职守换来的勋章——哈，再这么说几次，说不定我自己就信了。",
+      "source": "zh/zanni_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 14.727,
+      "event": "play_favor_word_zanni_sys_gacha",
+      "text": "好了，开始今天的工作吧。",
+      "source": "zh/zanni_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 0.643,
+      "event": "play_favor_word_zanni_sys_jointeam_01",
+      "text": "交给我吧。",
+      "source": "zh/zanni_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.064,
+      "event": "play_favor_word_zanni_sys_jointeam_02",
+      "text": "放心，我随时都在。",
+      "source": "zh/zanni_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 5.295,
+      "event": "play_favor_word_zanni_sys_jointeam_03",
+      "text": "闹钟响了……？好吧，工作时间到。",
+      "source": "zh/zanni_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 10.613,
+      "event": "play_favor_word_zanni_sys_rankup01",
+      "text": "就像家族的俗语说的那样，“匕首只有时常磨砺才不会变钝”。就算只是为了工作考虑，锻炼也是必不可少的。",
+      "source": "zh/zanni_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 7.214,
+      "event": "play_favor_word_zanni_sys_rankup02",
+      "text": "嗯……？工作效率好像变高了。这样下去可就没法摸鱼了啊……",
+      "source": "zh/zanni_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 7.596,
+      "event": "play_favor_word_zanni_sys_rankup03",
+      "text": "眼前的光如此炽烈，希望它能照亮每一处阴影，让黑暗无所遁形。",
+      "source": "zh/zanni_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 11.085,
+      "event": "play_favor_word_zanni_sys_rankup04",
+      "text": "啊，如此强大的力量……很好，这样就能保护更多的人了。",
+      "source": "zh/zanni_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 14.159,
+      "event": "play_favor_word_zanni_sys_rankup05",
+      "text": "单纯靠言语可没办法回报你为我所做的一切。现在，该轮到我为你而战了——你需要无坚不摧的利剑，还是坚不可摧的盾牌？",
+      "source": "zh/zanni_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 1.241,
+      "event": "play_favor_word_zanni_atk_atk03_02",
+      "text": "就这？",
+      "source": "zh/zanni_atk_atk03_02.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 2.737,
+      "event": "play_favor_word_zanni_atk_atk03_03",
+      "text": "呵，热身而已。",
+      "source": "zh/zanni_atk_atk03_03.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.425,
+      "event": "play_favor_word_zanni_atk_heavyatk01_01",
+      "text": "我还没用力呢。",
+      "source": "zh/zanni_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.831,
+      "event": "play_favor_word_zanni_atk_heavyatk01_02",
+      "text": "太弱了。",
+      "source": "zh/zanni_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 2.443,
+      "event": "play_favor_word_zanni_atk_heavyatk01_03",
+      "text": "呵，热身而已。",
+      "source": "zh/zanni_atk_heavyatk01_03.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.372,
+      "event": "play_favor_word_zanni_skill_skill01_pro_04",
+      "text": "来！",
+      "source": "zh/zanni_skill_skill01_pro_04.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.995,
+      "event": "play_favor_word_zanni_skill_skill02_01",
+      "text": "放马过来。",
+      "source": "zh/zanni_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.102,
+      "event": "play_favor_word_zanni_skill_skill02_02",
+      "text": "软弱无力。",
+      "source": "zh/zanni_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.478,
+      "event": "play_favor_word_zanni_skill_skill02_03",
+      "text": "还不够！",
+      "source": "zh/zanni_skill_skill02_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 2.36,
+      "event": "play_favor_word_zanni_skill_skill01_sp_01",
+      "text": "呼，赶上了。",
+      "source": "zh/zanni_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.984,
+      "event": "play_favor_word_zanni_skill_skill01_sp_02",
+      "text": "试试这个！",
+      "source": "zh/zanni_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 1.537,
+      "event": "play_favor_word_zanni_skill_skill01_sp_03",
+      "text": "哼，自讨苦吃。",
+      "source": "zh/zanni_skill_skill01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 1.244,
+      "event": "play_favor_word_zanni_skill_skillex03_02",
+      "text": "别挡——我的路！",
+      "source": "zh/zanni_skill_skillex03_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 1.416,
+      "event": "play_favor_word_zanni_skill_skillex03_03",
+      "text": "化为尘埃！",
+      "source": "zh/zanni_skill_skillex03_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.857,
+      "event": "play_favor_word_zanni_burst_burst01_01",
+      "text": "我可不打算在这耗一整天。",
+      "source": "zh/zanni_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.934,
+      "event": "play_favor_word_zanni_burst_burst01_02",
+      "text": "就稍微陪你们玩玩吧。",
+      "source": "zh/zanni_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.216,
+      "event": "play_favor_word_zanni_burst_burst01_03",
+      "text": "一起上吧，别耽误我下班。",
+      "source": "zh/zanni_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 1.726,
+      "event": "play_favor_word_zanni_burst_burst02_01",
+      "text": "得写份工作报告了。",
+      "source": "zh/zanni_burst_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 1.976,
+      "event": "play_favor_word_zanni_burst_burst02_02",
+      "text": "搞定，下班！",
+      "source": "zh/zanni_burst_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 2.163,
+      "event": "play_favor_word_zanni_burst_burst02_03",
+      "text": "简直是浪费时间……",
+      "source": "zh/zanni_burst_burst02_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.337,
+      "event": "play_favor_word_zanni_atk_heavyatk02_01",
+      "text": "不堪一击。",
+      "source": "zh/zanni_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1.301,
+      "event": "play_favor_word_zanni_atk_heavyatk02_02",
+      "text": "四分五裂！",
+      "source": "zh/zanni_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 变奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·三",
+      "duration": 3.399,
+      "event": "play_favor_word_zanni_skill_qte",
+      "text": "还要加班……？",
+      "source": "zh/zanni_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/24 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.63,
+      "event": "play_favor_word_zanni_com_behitfly_01",
+      "text": "呃，大意了。",
+      "source": "zh/zanni_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.847,
+      "event": "play_favor_word_zanni_com_behitfly_02",
+      "text": "没挡住吗……",
+      "source": "zh/zanni_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.206,
+      "event": "play_favor_word_zanni_com_behitfly_03",
+      "text": "我会全数奉还。",
+      "source": "zh/zanni_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/27 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.662,
+      "event": "play_favor_word_zanni_com_hpdown01",
+      "text": "我的盾牌可没那么脆弱。",
+      "source": "zh/zanni_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.216,
+      "event": "play_favor_word_zanni_com_hpdown02",
+      "text": "只是……擦伤而已。",
+      "source": "zh/zanni_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.258,
+      "event": "play_favor_word_zanni_com_hpdown03",
+      "text": "……得稍微认真点了。",
+      "source": "zh/zanni_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.929,
+      "event": "play_favor_word_zanni_com_die_01",
+      "text": "真是的……工作还没搞定呢……",
+      "source": "zh/zanni_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.492,
+      "event": "play_favor_word_zanni_com_die_02",
+      "text": "怎么可能……",
+      "source": "zh/zanni_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.493,
+      "event": "play_favor_word_zanni_com_die_03",
+      "text": "正义……终会昭彰……",
+      "source": "zh/zanni_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/33 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.702,
+      "event": "play_favor_word_zanni_skill_hxsummon",
+      "text": "交给你了。",
+      "source": "zh/zanni_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.955,
+      "event": "play_favor_word_zanni_skill_hxchange",
+      "text": "帮我替下班。",
+      "source": "zh/zanni_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/35 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.492,
+      "event": "play_favor_word_zanni_com_engage",
+      "text": "行吧，这也是工作之一。",
+      "source": "zh/zanni_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/36 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.716,
+      "event": "play_favor_word_zanni_com_fly_01",
+      "text": "不错的风。",
+      "source": "zh/zanni_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.73,
+      "event": "play_favor_word_zanni_com_scan",
+      "text": "嗯？找到了。",
+      "source": "zh/zanni_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/38 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.882,
+      "event": "play_favor_word_zanni_com_dash_01",
+      "text": "效率至上。",
+      "source": "zh/zanni_com_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.548,
+      "event": "play_favor_word_zanni_com_openbox_01",
+      "text": "一笔外快？还算不错。",
+      "source": "zh/zanni_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.129,
+      "event": "play_favor_word_zanni_com_openbox_02",
+      "text": "收入颇丰。",
+      "source": "zh/zanni_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.475,
+      "event": "play_favor_word_zanni_com_openbox_03",
+      "text": "就当成加班费吧。",
+      "source": "zh/zanni_com_openbox_03.ogg"
+    }
+  ]
+}

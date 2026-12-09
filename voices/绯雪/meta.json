@@ -1,0 +1,725 @@
+{
+  "id": "taidaonv",
+  "name": "绯雪",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "4b30cff19eea",
+  "updatedAt": "2026-12-09T07:52:01.050Z",
+  "counts": {
+    "daily": 32,
+    "battle": 47
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 20.578,
+      "event": "play_favor_word_feixue_sys_toplayer01",
+      "text": "阿列夫一虽然暂时被击退，但仍留有些许残余，拉海洛，还有些不适合研究者出面的事务用得上我。等到这边的事情彻底结束，我准备回去看看，虽然苇原已经……或许，到时我们还能再见。",
+      "source": "zh/feixue_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 32.349,
+      "event": "play_favor_word_feixue_sys_toplayer02",
+      "text": "关于残星会……你还记得，我可以透过“铃”预取自身未来吧？那铃向我展示的未来中，其中一条便是成为鸣式的共鸣者，这代表我可以承受鸣式的力量，也让我被许多势力警戒着。残星会也是因为这个，才屡次找到我。不过，无需再担心，我已在你面前预取尽了那份未来，与他们划清了界限。",
+      "source": "zh/feixue_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 28.675,
+      "event": "play_favor_word_feixue_sys_toplayer03",
+      "text": "我从很多地方听说过你的事，各地称颂的传说故事、深空联合的调查报告、甚至敌人对你的恶意诽谤……但，那些终归只是他人对你的评价。直到真正与你见面，我才理解他们为什么会那样记录你。如果我们能再早些见面，我的道路是否也能有所不同呢？",
+      "source": "zh/feixue_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 34.541,
+      "event": "play_favor_word_feixue_sys_toplayer04",
+      "text": "我有些话……必须向你坦诚，嗯 ，必须。即便在与你相互了解过后，我心中仍留一丝杂念——事到如今，我似乎仍对你有“嫉妒”的心情，若是我能有你这样的力量，我是否也能……抱歉，说出来好受多了，要是让你有任何不快……嗯，任凭你责罚吧。",
+      "source": "zh/feixue_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 39.592,
+      "event": "play_favor_word_feixue_sys_toplayer05",
+      "text": "过去，我始终抱着要将刀刃挥至断裂的心在挥刀，一直期盼着春日来时，雪消融殆尽的一刻。期盼着……解脱。但当我望向你时，才发觉自认为只能永远独行的我，仍旧能抓住些什么。我不是你，也无法成为你，我们的路，或许也只是短暂交汇。但因为知道了你也正在这条路上前行……我不再觉得孤独。",
+      "source": "zh/feixue_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 绯雪的喜好.ogg",
+      "category": "日常语音",
+      "title": "绯雪的喜好",
+      "duration": 25.542,
+      "event": "play_favor_word_feixue_sys_taste",
+      "text": "闲时，我会尝试做各种雕偶，雕刻时尽是些繁杂的流程工序，反倒能迫使人专注，令心神安定。而且，不论各类材质或样式的雕偶都能找到教学与参考的说明，按部就班地执行就能得到相应的结果，只要肯下功夫就能得到回报，现如今这样的事可不多了。",
+      "source": "zh/feixue_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 绯雪的烦恼.ogg",
+      "category": "日常语音",
+      "title": "绯雪的烦恼",
+      "duration": 15.787,
+      "event": "play_favor_word_feixue_sys_worry",
+      "text": "苇原……不过，这也算不得什么烦恼，既然事情已经发生，无非是如何处理的问题。即便它已在地图上消失，总该留有些痕迹。",
+      "source": "zh/feixue_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 15.774,
+      "event": "play_favor_word_feixue_sys_foodlike",
+      "text": "茶，以苇原特产的玉露茶最优。年幼时悄悄喝过大人杯中的茶，那时只觉得苦涩，等到能品出其中清香时，倒找寻起最初那口苦涩了。",
+      "source": "zh/feixue_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 18.852,
+      "event": "play_favor_word_feixue_sys_foodhate",
+      "text": "甜食吧……倒不是因为我偏好口味清淡，只是每次吃甜食时，总会想起些苦涩的回忆。曾体会过的东西越是甜蜜，失去时便越是酸涩。",
+      "source": "zh/feixue_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 18.593,
+      "event": "play_favor_word_feixue_sys_dream",
+      "text": "我的愿望吗……我希望，不会再有下一位灼樱巫女，不会再有下一段与鸣式纠缠的宿命——或许，我们所求的，不过是每一人都有资格作为“凡人”活下去的世界。",
+      "source": "zh/feixue_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 36.946,
+      "event": "play_favor_word_feixue_sys_storyobj",
+      "text": "我手腕处的铃铛，在苇原被称为“颂物”，对灼樱巫女而言，它是代代相传的秘宝，承载着苇原众生的愿望。这铃铛也是我“预求身”力量的来源，据说其本源来自苇原的岁主，你与岁主关系紧密，如果你感兴趣，也可以摘下来给你看看……这铃上的系绳，是年幼时玉露姐为我编的发绳，它才是独属于我的宝物。",
+      "source": "zh/feixue_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 15.422,
+      "event": "play_favor_word_feixue_sys_storyexp",
+      "text": "我的过去……感兴趣的话，苇原相关的资料里应该有不少能查阅的。真由我自己说出口倒显得无趣，毕竟，对我来说，只是在不停地挥刀而已。",
+      "source": "zh/feixue_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于琳奈.ogg",
+      "category": "日常语音",
+      "title": "关于琳奈",
+      "duration": 24.58,
+      "event": "play_favor_word_feixue_sys_about_linnai",
+      "text": "是个有精神的好孩子，我多少知道一些她的秘密。从某种角度来说，我们或许都是被往日所困的人。她还有未来，她值得拥有更明媚的未来，也正走在那样多彩的道路上。只是，她该减少使用共鸣能力悄悄摸进教室的次数。",
+      "source": "zh/feixue_sys_about_linnai.ogg"
+    },
+    {
+      "file": "日常语音/14 关于千咲.ogg",
+      "category": "日常语音",
+      "title": "关于千咲",
+      "duration": 30.057,
+      "event": "play_favor_word_feixue_sys_about_qianxiao",
+      "text": "千咲同学也是从苇原来，我刻意避开了与她过分接触，毕竟，巫女总是在情况恶劣时出现，总觉得像什么不祥之物——就像时下流行的侦探漫画读物里那样。而且，教材上的人突然出现在面前，总会感到困惑吧？对了，暂时不要向她提起苇原的事，不论如何，那不是她该担忧的。",
+      "source": "zh/feixue_sys_about_qianxiao.ogg"
+    },
+    {
+      "file": "日常语音/15 关于爱弥斯.ogg",
+      "category": "日常语音",
+      "title": "关于爱弥斯",
+      "duration": 28.552,
+      "event": "play_favor_word_feixue_sys_about_aimisi",
+      "text": "坚强的好孩子，她一定受了很多苦，才得以再次回到这里。她在模拟舱内离奇消失时，我正忙于外勤，调查小组给我讲过一些关于她的事，听说她在志愿表上写过“拯救世界”……嗯，我多少有些好奇，是怎样的成长环境，才会让她立下那样的志愿？",
+      "source": "zh/feixue_sys_about_aimisi.ogg"
+    },
+    {
+      "file": "日常语音/16 关于西格莉卡.ogg",
+      "category": "日常语音",
+      "title": "关于西格莉卡",
+      "duration": 23.179,
+      "event": "play_favor_word_feixue_sys_about_xigelika",
+      "text": "对她的年龄而言，这孩子的心思有些过重了。她想要背负起众人寄托在“昭日者”上的愿望，但那些远不是她现在该思考的事。她常会注意到我放出的白鸟，嗯，我临走前，是不是该折一只送她？",
+      "source": "zh/feixue_sys_about_xigelika.ogg"
+    },
+    {
+      "file": "日常语音/17 关于达妮娅.ogg",
+      "category": "日常语音",
+      "title": "关于达妮娅",
+      "duration": 26.766,
+      "event": "play_favor_word_feixue_sys_about_daniya",
+      "text": "我……多少有些对不起那孩子，如果我能对残星会的阴谋察觉得更早些，她或许就不必受苦。当时的那一刀，是借用你的力量，才勉强让她恢复清醒，希望没有伤到她。听说她的状况好转些了，有机会再见的话，该向她说声抱歉。",
+      "source": "zh/feixue_sys_about_daniya.ogg"
+    },
+    {
+      "file": "日常语音/18 关于洛瑟菈.ogg",
+      "category": "日常语音",
+      "title": "关于洛瑟菈",
+      "duration": 28.148,
+      "event": "play_favor_word_feixue_sys_about_luosela",
+      "text": "即便她多次和我强调过，我们只是“雇佣”关系，但我心里清楚，没有洛瑟菈上下打点照顾，我没办法留在深空联合，更没办法取得那把刀。她平日看起来轻松，身上背负的压力却不少，常来我这里叫嚷着“不干了”之类的话来排解压力……在返回苇原之前，至少得陪她处理完眼下的麻烦。",
+      "source": "zh/feixue_sys_about_luosela.ogg"
+    },
+    {
+      "file": "日常语音/19 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 33.389,
+      "event": "play_favor_word_feixue_sys_birthcele",
+      "text": "生日快乐。人的生日，代表着一切的开始，是你脚下道路的起点。回望时，能望得到来处，才能更好地迈出下一步。本该为你再准备些贺礼，但思来想去，还不如这一张白纸。来吧，写下你的愿望，不必顾虑，不论是何种愿望，都定能为你实现。",
+      "source": "zh/feixue_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 26.024,
+      "event": "play_favor_word_feixue_idle_idle01",
+      "text": "（语气词）",
+      "source": "zh/feixue_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 12.499,
+      "event": "play_favor_word_feixue_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/feixue_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 18.031,
+      "event": "play_favor_word_feixue_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/feixue_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/23 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 10.343,
+      "event": "play_favor_word_feixue_sys_introduction",
+      "text": "绯雪，最后的灼樱巫女，若是为了讨伐鸣式，我与手中的刀，便都可为你所用。",
+      "source": "zh/feixue_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/24 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 1.577,
+      "event": "play_favor_word_feixue_sys_gacha",
+      "text": "……花有落尽时。",
+      "source": "zh/feixue_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.232,
+      "event": "play_favor_word_feixue_sys_jointeam_01",
+      "text": "就将你的愿望托付与我。",
+      "source": "zh/feixue_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 1.341,
+      "event": "play_favor_word_feixue_sys_jointeam_02",
+      "text": "嗯，我在。",
+      "source": "zh/feixue_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.633,
+      "event": "play_favor_word_feixue_sys_jointeam_03",
+      "text": "好，听你的。",
+      "source": "zh/feixue_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 4.796,
+      "event": "play_favor_word_feixue_sys_rankup01",
+      "text": "嗯，我能感受到，手中的刀刃变得更锋利了。",
+      "source": "zh/feixue_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 5.8,
+      "event": "play_favor_word_feixue_sys_rankup02",
+      "text": "对自身的磨砺从无尽头，或许，我们还能变得更强。",
+      "source": "zh/feixue_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 3.239,
+      "event": "play_favor_word_feixue_sys_rankup03",
+      "text": "这份力量，定能守护下更多愿望。",
+      "source": "zh/feixue_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 9.555,
+      "event": "play_favor_word_feixue_sys_rankup04",
+      "text": "我能感受到，自身未来的道路仍在不断延伸，那些寄与我身的祈求，或许真能……",
+      "source": "zh/feixue_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 9.151,
+      "event": "play_favor_word_feixue_sys_rankup05",
+      "text": "你也能听到我手中刀刃的鸣响吧？如果你需要，不论何种愿望，我都会为你达成。",
+      "source": "zh/feixue_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.502,
+      "event": "play_favor_word_feixue_atk_atk03_sp_01",
+      "text": "退下吧。",
+      "source": "zh/feixue_atk_atk03_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.501,
+      "event": "play_favor_word_feixue_atk_atk03_sp_02",
+      "text": "飘零。",
+      "source": "zh/feixue_atk_atk03_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 0.605,
+      "event": "play_favor_word_feixue_atk_atk05_sp_01",
+      "text": "睡下吧。",
+      "source": "zh/feixue_atk_atk05_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.691,
+      "event": "play_favor_word_feixue_atk_atk05_sp_02",
+      "text": "该结束了。",
+      "source": "zh/feixue_atk_atk05_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.617,
+      "event": "play_favor_word_feixue_atk_heavyatk01_pro_01",
+      "text": "现在想逃，太迟了。",
+      "source": "zh/feixue_atk_heavyatk01_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.949,
+      "event": "play_favor_word_feixue_atk_heavyatk01_pro_03",
+      "text": "你早该逃的。",
+      "source": "zh/feixue_atk_heavyatk01_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.904,
+      "event": "play_favor_word_feixue_atk_heavyatk02_start_03",
+      "text": "时机未到。",
+      "source": "zh/feixue_atk_heavyatk02_start_03.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 1.136,
+      "event": "play_favor_word_feixue_atk_heavyatk02_pro_03",
+      "text": "这就是你的反抗？",
+      "source": "zh/feixue_atk_heavyatk02_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 0.633,
+      "event": "play_favor_word_feixue_atk_heavyatk02_pro_01",
+      "text": "等不及了？",
+      "source": "zh/feixue_atk_heavyatk02_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 0.43,
+      "event": "play_favor_word_feixue_atk_heavyatk02_pro_02",
+      "text": "聒噪。",
+      "source": "zh/feixue_atk_heavyatk02_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·七.ogg",
+      "category": "战斗语音",
+      "title": "重击·七",
+      "duration": 2.139,
+      "event": "play_favor_word_feixue_atk_heavyatk03_01",
+      "text": "你的眼睛，在看哪里？",
+      "source": "zh/feixue_atk_heavyatk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 重击·八.ogg",
+      "category": "战斗语音",
+      "title": "重击·八",
+      "duration": 2.411,
+      "event": "play_favor_word_feixue_atk_heavyatk03_02",
+      "text": "生如朝露，死如秋叶。",
+      "source": "zh/feixue_atk_heavyatk03_02.ogg"
+    },
+    {
+      "file": "战斗语音/13 重击·九.ogg",
+      "category": "战斗语音",
+      "title": "重击·九",
+      "duration": 2.144,
+      "event": "play_favor_word_feixue_atk_heavyatk03_03",
+      "text": "你早有觉悟，不是吗？",
+      "source": "zh/feixue_atk_heavyatk03_03.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.879,
+      "event": "play_favor_word_feixue_skill_skill01_01",
+      "text": "命数将尽。",
+      "source": "zh/feixue_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.602,
+      "event": "play_favor_word_feixue_skill_skill01_02",
+      "text": "回天。",
+      "source": "zh/feixue_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.42,
+      "event": "play_favor_word_feixue_skill_skill02_01",
+      "text": "随雪花飘零。",
+      "source": "zh/feixue_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.753,
+      "event": "play_favor_word_feixue_skill_skill02_02",
+      "text": "起舞吧。",
+      "source": "zh/feixue_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.279,
+      "event": "play_favor_word_feixue_skill_skill03_01",
+      "text": "随我下坠吧。",
+      "source": "zh/feixue_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.612,
+      "event": "play_favor_word_feixue_skill_skill03_03",
+      "text": "下去吧！",
+      "source": "zh/feixue_skill_skill03_03.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣回路·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·一",
+      "duration": 0.472,
+      "event": "play_favor_word_feixue_skill_skill06_a",
+      "text": "雪鸣。",
+      "source": "zh/feixue_skill_skill06_a.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣回路·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·二",
+      "duration": 0.434,
+      "event": "play_favor_word_feixue_skill_skill06_b",
+      "text": "花断。",
+      "source": "zh/feixue_skill_skill06_b.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣回路·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·三",
+      "duration": 0.649,
+      "event": "play_favor_word_feixue_skill_skill06_c",
+      "text": "霜月沉。",
+      "source": "zh/feixue_skill_skill06_c.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.161,
+      "event": "play_favor_word_feixue_burst_burst01_01",
+      "text": "……该下雪了。",
+      "source": "zh/feixue_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/24 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.266,
+      "event": "play_favor_word_feixue_burst_burst01_02",
+      "text": "此世，如初雪般短暂。",
+      "source": "zh/feixue_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/25 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.276,
+      "event": "play_favor_word_feixue_burst_burst01_03",
+      "text": "奈落绝路，有始无终。",
+      "source": "zh/feixue_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/26 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 4.589,
+      "event": "play_favor_word_feixue_burst_burst02_01",
+      "text": "灼樱花散，求尽我身。",
+      "source": "zh/feixue_burst_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 4.473,
+      "event": "play_favor_word_feixue_burst_burst02_02",
+      "text": "如行炼狱之上，凝视雪花。",
+      "source": "zh/feixue_burst_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/28 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 4.362,
+      "event": "play_favor_word_feixue_burst_burst02_03",
+      "text": "众生诉愿，尽求我身。",
+      "source": "zh/feixue_burst_burst02_03.ogg"
+    },
+    {
+      "file": "战斗语音/29 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 0.947,
+      "event": "play_favor_word_feixue_skill_qte_01",
+      "text": "安心交给我。",
+      "source": "zh/feixue_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/30 闪避反击·一.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·一",
+      "duration": 0.515,
+      "event": "play_favor_word_feixue_atk_dodgeatk_02",
+      "text": "无用。",
+      "source": "zh/feixue_atk_dodgeatk_02.ogg"
+    },
+    {
+      "file": "战斗语音/31 闪避反击·二.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·二",
+      "duration": 0.573,
+      "event": "play_favor_word_feixue_atk_dodgeatk_03",
+      "text": "太慢了。",
+      "source": "zh/feixue_atk_dodgeatk_03.ogg"
+    },
+    {
+      "file": "战斗语音/32 受击.ogg",
+      "category": "战斗语音",
+      "title": "受击",
+      "duration": 1.773,
+      "event": "play_favor_word_feixue_com_behitfly_01",
+      "text": "久违的疼痛……",
+      "source": "zh/feixue_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 0.916,
+      "event": "play_favor_word_feixue_com_hpdown01",
+      "text": "不必为我担忧。",
+      "source": "zh/feixue_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/34 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.407,
+      "event": "play_favor_word_feixue_com_hpdown02",
+      "text": "要小心了，退后些。",
+      "source": "zh/feixue_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/35 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.431,
+      "event": "play_favor_word_feixue_com_hpdown03",
+      "text": "还不是倒下的时候。",
+      "source": "zh/feixue_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/36 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.746,
+      "event": "play_favor_word_feixue_com_die_01",
+      "text": "雪，总要消融……",
+      "source": "zh/feixue_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.953,
+      "event": "play_favor_word_feixue_com_die_02",
+      "text": "我……早就准备好……",
+      "source": "zh/feixue_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/38 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 1.815,
+      "event": "play_favor_word_feixue_com_die_03",
+      "text": "这便是最后了吗……",
+      "source": "zh/feixue_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/39 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.422,
+      "event": "play_favor_word_feixue_com_hxsummon",
+      "text": "来吧。",
+      "source": "zh/feixue_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/40 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.733,
+      "event": "play_favor_word_feixue_com_hxchange",
+      "text": "借我一用。",
+      "source": "zh/feixue_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/41 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.226,
+      "event": "play_favor_word_feixue_com_engage",
+      "text": "小心些，到我身后来。",
+      "source": "zh/feixue_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/42 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.909,
+      "event": "play_favor_word_feixue_com_fly_01",
+      "text": "奇妙的道具。",
+      "source": "zh/feixue_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/43 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.456,
+      "event": "play_favor_word_feixue_com_scan",
+      "text": "找到了。",
+      "source": "zh/feixue_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/44 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.446,
+      "event": "play_favor_word_feixue_com_accelerate",
+      "text": "动身吧。",
+      "source": "zh/feixue_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/45 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 0.529,
+      "event": "play_favor_word_feixue_com_openbox_01",
+      "text": "你拿着吧。",
+      "source": "zh/feixue_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/46 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 0.821,
+      "event": "play_favor_word_feixue_com_openbox_02",
+      "text": "有你需要的吗？",
+      "source": "zh/feixue_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/47 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.224,
+      "event": "play_favor_word_feixue_com_openbox_03",
+      "text": "这是我们应得的收获。",
+      "source": "zh/feixue_com_openbox_03.ogg"
+    }
+  ]
+}

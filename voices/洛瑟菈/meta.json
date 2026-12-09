@@ -1,0 +1,626 @@
+{
+  "id": "luosela",
+  "name": "洛瑟菈",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "91bc2c7c15f1",
+  "updatedAt": "2026-12-09T07:52:00.911Z",
+  "counts": {
+    "daily": 31,
+    "battle": 37
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 13.351,
+      "event": "play_favor_word_luosela_sys_toplayer01",
+      "text": "有时候，你叫我老师总让我感觉怪怪的。毕竟似乎自你入学，反倒是我受了你不少帮助。总之多多关照咯，{PlayerName}同学，{PlayerName}老师~",
+      "source": "zh/luosela_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 26.195,
+      "event": "play_favor_word_luosela_sys_toplayer02",
+      "text": "看到你，我总是会想起自己在先行公约的日子。怀着期待踏上一片又一片陌生的土地，有时会收获意外之喜，但大多时候是严苛的挑战或者哭笑不得的经历。当你身心俱疲地躺在营地里仰望星空时，一般会想些什么，又会想起谁呢？",
+      "source": "zh/luosela_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 27.701,
+      "event": "play_favor_word_luosela_sys_toplayer03",
+      "text": "最开始加入先行公约，我不过是单纯希望忤逆母亲所安排的规划。我甚至将自己加入先行公约的行为看作是一种「自毁」来刺激她——“你所精心培养的幼苗，加入了一个毫无政治资本的组织。”如今看这真是傲慢的想法，她把我教得太好了，让我成为了和她一样的人……",
+      "source": "zh/luosela_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 25.943,
+      "event": "play_favor_word_luosela_sys_toplayer04",
+      "text": "来到星炬学院，则更多是一种偶然。因为工作的原因我被派往拉海洛进行长期考察，因缘际会下又被调入了深空联合，继而来到了学院。他们一开始期待用我的能力去回溯寄托于隧者材料上的久远记忆，但像我这样渺小的生命又怎么能跟一个陌生的文明发生共鸣呢？",
+      "source": "zh/luosela_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 32.175,
+      "event": "play_favor_word_luosela_sys_toplayer05",
+      "text": "远离那个散发生冷气息的家庭，远离新联邦，最终也离开了先行公约，那段日子里我似乎一直为了逃离而逃离。厌恶自己的过往，删除自己的记忆，却改变不了自己是谁……我曾以为学院也不过是我又一个路过的地方，直到我被这里的风景吸引，再回首全是有关他们的时光。",
+      "source": "zh/luosela_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 洛瑟菈的喜好.ogg",
+      "category": "日常语音",
+      "title": "洛瑟菈的喜好",
+      "duration": 18.788,
+      "event": "play_favor_word_luosela_sys_taste",
+      "text": "开学日繁忙的午后，主持仪式、听取报告，在典礼上演讲。接着回到办公室，趴在冰凉的办公桌上，听屋外小家伙们叽叽喳喳的说笑声。那是我最爱的时光~",
+      "source": "zh/luosela_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 洛瑟菈的烦恼.ogg",
+      "category": "日常语音",
+      "title": "洛瑟菈的烦恼",
+      "duration": 2.924,
+      "event": "play_favor_word_luosela_sys_worry",
+      "text": "最近学院里的新梗越来越搞不懂了……",
+      "source": "zh/luosela_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 9.259,
+      "event": "play_favor_word_luosela_sys_foodlike",
+      "text": "烤糊的饼干、泡软的杯面、把糖和盐搞混的小甜品……他们送我的我都喜欢~",
+      "source": "zh/luosela_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 13.606,
+      "event": "play_favor_word_luosela_sys_foodhate",
+      "text": "我对本校各职能部门的理念一直持开放态度，但，怎么说呢……有时候我也会觉得食堂的罐装食品多少有些扫兴了。",
+      "source": "zh/luosela_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 5.433,
+      "event": "play_favor_word_luosela_sys_dream",
+      "text": "我现在的梦想，就是希望我学生的梦想都能实现。",
+      "source": "zh/luosela_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 17.434,
+      "event": "play_favor_word_luosela_sys_storyobj",
+      "text": "那台相机、或者说那把手枪，它一直存在于我的记忆中，似乎从觉醒共鸣力的那一刻便一直陪伴着我。它是谁送我的礼物？还是来自记忆的「馈赠」？想不起来了~",
+      "source": "zh/luosela_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 20.61,
+      "event": "play_favor_word_luosela_sys_storyexp",
+      "text": "如今我不得不承认，主编、研究员、校长，这些身份恐怕并没有逃出她的安排。所以，我要做最让学生喜欢，最让大人物头疼的那个校长——可能这就是我的叛逆期吧~",
+      "source": "zh/luosela_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于绯雪.ogg",
+      "category": "日常语音",
+      "title": "关于绯雪",
+      "duration": 21.244,
+      "event": "play_favor_word_luosela_sys_about_feixue",
+      "text": "绯雪、我、还有你，请允许我擅自把我们划成「同一类人」，都因为某些原因而不得不开启旅程。但区别在于，我的旅程是为了留下，而你们的旅程……",
+      "source": "zh/luosela_sys_about_feixue.ogg"
+    },
+    {
+      "file": "日常语音/14 关于爱弥斯.ogg",
+      "category": "日常语音",
+      "title": "关于爱弥斯",
+      "duration": 10.385,
+      "event": "play_favor_word_luosela_sys_about_aimisi",
+      "text": "温暖的笑容里带着决心，只是听到她的声音都感觉自己被鼓舞了——嗯，你比我会当老师！",
+      "source": "zh/luosela_sys_about_aimisi.ogg"
+    },
+    {
+      "file": "日常语音/15 关于陆·赫斯.ogg",
+      "category": "日常语音",
+      "title": "关于陆·赫斯",
+      "duration": 7.221,
+      "event": "play_favor_word_luosela_sys_about_luhesi",
+      "text": "虽然作为医生来说他身上的谜团多了点，但作为同事他的能力是值得信赖的。",
+      "source": "zh/luosela_sys_about_luhesi.ogg"
+    },
+    {
+      "file": "日常语音/16 关于西格莉卡.ogg",
+      "category": "日常语音",
+      "title": "关于西格莉卡",
+      "duration": 16.055,
+      "event": "play_favor_word_luosela_sys_about_xigelika",
+      "text": "多可爱的小姑娘啊，淳朴又真诚，努力像大人一样背负使命的样子真的很惹人疼。可惜以我的身份，哪怕是去揉揉她的脸也只会让她更加紧张吧。",
+      "source": "zh/luosela_sys_about_xigelika.ogg"
+    },
+    {
+      "file": "日常语音/17 关于达妮娅.ogg",
+      "category": "日常语音",
+      "title": "关于达妮娅",
+      "duration": 6.546,
+      "event": "play_favor_word_luosela_sys_about_daniya",
+      "text": "长久以来她一直掩饰得很好——这更让我自责，也更让我心疼。",
+      "source": "zh/luosela_sys_about_daniya.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 29.422,
+      "event": "play_favor_word_luosela_sys_birthcele",
+      "text": "生日快乐呀，{PlayerName}同学。\n作为你的老师，我希望你能从我们过往所经历的一切挑战中收获经验和力量。毕竟对于你的梦想而言，我们怎么准备都不嫌多。\n但作为你的朋友，我的私心还是希望你能过得更潇洒一些。至少在生日这天，能从容地从往日的回忆中抽身，向未来去~",
+      "source": "zh/luosela_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 23.977,
+      "event": "play_favor_word_luosela_idle_idle01",
+      "text": "我记得是这一条？……真好啊。",
+      "source": "zh/luosela_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 27.715,
+      "event": "play_favor_word_luosela_idle_idle02",
+      "text": "……嗯，我在，没问题，按原计划推进吧。拜拜。",
+      "source": "zh/luosela_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 22.777,
+      "event": "play_favor_word_luosela_idle_idle03",
+      "text": "嗯？……",
+      "source": "zh/luosela_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 6.48,
+      "event": "play_favor_word_luosela_sys_introduction",
+      "text": "星炬学院校长，洛瑟菈。今天，你又会带给我什么惊喜呢？",
+      "source": "zh/luosela_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 6.782,
+      "event": "play_favor_word_luosela_sys_gacha",
+      "text": "人生是不断的回忆，回忆是剪辑的人生。",
+      "source": "zh/luosela_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.334,
+      "event": "play_favor_word_luosela_sys_jointeam_01",
+      "text": "外勤任务？我喜欢~",
+      "source": "zh/luosela_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 1.318,
+      "event": "play_favor_word_luosela_sys_jointeam_02",
+      "text": "接下来是实践课。",
+      "source": "zh/luosela_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.316,
+      "event": "play_favor_word_luosela_sys_jointeam_03",
+      "text": "不会出很多汗吧？",
+      "source": "zh/luosela_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 1.68,
+      "event": "play_favor_word_luosela_sys_rankup01",
+      "text": "这次轮到我当学生了吗？",
+      "source": "zh/luosela_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 1.735,
+      "event": "play_favor_word_luosela_sys_rankup02",
+      "text": "活到老，学到老~",
+      "source": "zh/luosela_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 2.105,
+      "event": "play_favor_word_luosela_sys_rankup03",
+      "text": "慢慢来，贪多嚼不烂。",
+      "source": "zh/luosela_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 5.159,
+      "event": "play_favor_word_luosela_sys_rankup04",
+      "text": "从没有关于力量的回忆，但我们可以从回忆中汲取力量。",
+      "source": "zh/luosela_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 7.79,
+      "event": "play_favor_word_luosela_sys_rankup05",
+      "text": "我们所经历的挑战，我们所迈过的难关，我们所共同分享的回忆，都将成为我的力量。",
+      "source": "zh/luosela_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.703,
+      "event": "play_favor_word_luosela_atk_atk03_start_01",
+      "text": "看镜头！",
+      "source": "zh/luosela_atk_atk03_start_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.805,
+      "event": "play_favor_word_luosela_atk_atk03_start_02",
+      "text": "笑一个~",
+      "source": "zh/luosela_atk_atk03_start_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 0.525,
+      "event": "play_favor_word_luosela_atk_atk03_start_03",
+      "text": "茄子~",
+      "source": "zh/luosela_atk_atk03_start_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.68,
+      "event": "play_favor_word_luosela_atk_atk03_success_01",
+      "text": "嗯。",
+      "source": "zh/luosela_atk_atk03_success_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 0.482,
+      "event": "play_favor_word_luosela_atk_atk03_success_02",
+      "text": "不错。",
+      "source": "zh/luosela_atk_atk03_success_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 1.107,
+      "event": "play_favor_word_luosela_atk_atk03_success_03",
+      "text": "很上相嘛~",
+      "source": "zh/luosela_atk_atk03_success_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.916,
+      "event": "play_favor_word_luosela_skill_skill01_start_01",
+      "text": "来合影吧~",
+      "source": "zh/luosela_skill_skill01_start_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.892,
+      "event": "play_favor_word_luosela_skill_skill01_start_02",
+      "text": "别乱动哦~",
+      "source": "zh/luosela_skill_skill01_start_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.392,
+      "event": "play_favor_word_luosela_skill_skill01_failure_01",
+      "text": "咦？",
+      "source": "zh/luosela_skill_skill01_failure_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.42,
+      "event": "play_favor_word_luosela_skill_skill01_failure_02",
+      "text": "哎呀！",
+      "source": "zh/luosela_skill_skill01_failure_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.569,
+      "event": "play_favor_word_luosela_skill_skill01_success_01",
+      "text": "追光！",
+      "source": "zh/luosela_skill_skill01_success_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.987,
+      "event": "play_favor_word_luosela_burst_burst01_01",
+      "text": "往日的幻影……显现！",
+      "source": "zh/luosela_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.287,
+      "event": "play_favor_word_luosela_burst_burst01_02",
+      "text": "无趣的对手……消散！",
+      "source": "zh/luosela_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.119,
+      "event": "play_favor_word_luosela_burst_burst01_03",
+      "text": "纷乱的回忆……塑形！",
+      "source": "zh/luosela_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 1.306,
+      "event": "play_favor_word_luosela_atk_atk03_pro_a_01",
+      "text": "我所守护的……",
+      "source": "zh/luosela_atk_atk03_pro_a_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 1.022,
+      "event": "play_favor_word_luosela_atk_atk03_pro_a_02",
+      "text": "我所铭记的……",
+      "source": "zh/luosela_atk_atk03_pro_a_02.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 1.32,
+      "event": "play_favor_word_luosela_atk_atk03_pro_a_03",
+      "text": "我所见证的……",
+      "source": "zh/luosela_atk_atk03_pro_a_03.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·七",
+      "duration": 0.666,
+      "event": "play_favor_word_luosela_atk_atk03_pro_b_01",
+      "text": "一切！",
+      "source": "zh/luosela_atk_atk03_pro_b_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·八",
+      "duration": 0.601,
+      "event": "play_favor_word_luosela_atk_atk03_pro_b_02",
+      "text": "锋芒！",
+      "source": "zh/luosela_atk_atk03_pro_b_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·九",
+      "duration": 0.712,
+      "event": "play_favor_word_luosela_atk_atk03_pro_b_03",
+      "text": "瞬间！",
+      "source": "zh/luosela_atk_atk03_pro_b_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 0.645,
+      "event": "play_favor_word_luosela_skill_skill03_01",
+      "text": "坐下！",
+      "source": "zh/luosela_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 受击.ogg",
+      "category": "战斗语音",
+      "title": "受击",
+      "duration": 3.312,
+      "event": "play_favor_word_luosela_com_behitfly_01",
+      "text": "调皮。",
+      "source": "zh/luosela_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 0.989,
+      "event": "play_favor_word_luosela_com_hpdown01",
+      "text": "不乖哦~",
+      "source": "zh/luosela_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/24 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.343,
+      "event": "play_favor_word_luosela_com_hpdown02",
+      "text": "老师很生气！",
+      "source": "zh/luosela_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/25 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.308,
+      "event": "play_favor_word_luosela_com_hpdown03",
+      "text": "有些……狼狈了呢……",
+      "source": "zh/luosela_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/26 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.779,
+      "event": "play_favor_word_luosela_com_die_01",
+      "text": "回忆……消散了……",
+      "source": "zh/luosela_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.045,
+      "event": "play_favor_word_luosela_com_die_02",
+      "text": "最后一课……",
+      "source": "zh/luosela_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/28 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.734,
+      "event": "play_favor_word_luosela_com_die_03",
+      "text": "什么都……想不起……",
+      "source": "zh/luosela_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/29 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.946,
+      "event": "play_favor_word_luosela_com_hxsummon",
+      "text": "记忆塑形！",
+      "source": "zh/luosela_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/30 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.016,
+      "event": "play_favor_word_luosela_com_hxchange",
+      "text": "记忆化形！",
+      "source": "zh/luosela_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/31 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.851,
+      "event": "play_favor_word_luosela_com_engage",
+      "text": "上课咯~",
+      "source": "zh/luosela_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/32 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.94,
+      "event": "play_favor_word_luosela_com_fly_01",
+      "text": "嗯，这工具比以前好用多了~",
+      "source": "zh/luosela_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.182,
+      "event": "play_favor_word_luosela_com_scan",
+      "text": "来看看是什么？",
+      "source": "zh/luosela_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/34 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 2.056,
+      "event": "play_favor_word_luosela_com_accelerate",
+      "text": "小跑几步吧~",
+      "source": "zh/luosela_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/35 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.236,
+      "event": "play_favor_word_luosela_com_openbox_01",
+      "text": "不错，拿去当随堂奖励。",
+      "source": "zh/luosela_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/36 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.214,
+      "event": "play_favor_word_luosela_com_openbox_02",
+      "text": "拍照留念下吧~",
+      "source": "zh/luosela_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/37 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.561,
+      "event": "play_favor_word_luosela_com_openbox_03",
+      "text": "奖励是最受欢迎的老师~",
+      "source": "zh/luosela_com_openbox_03.ogg"
+    }
+  ]
+}

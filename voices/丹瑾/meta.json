@@ -1,0 +1,563 @@
+{
+  "id": "micai",
+  "name": "丹瑾",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "afc30dfa7400",
+  "updatedAt": "2026-12-09T07:52:04.275Z",
+  "counts": {
+    "daily": 31,
+    "battle": 30
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 12.315,
+      "event": "play_favor_word_danjin_to_player01",
+      "text": "你好，旅途中相遇的漂泊者。你是为什么而旅行的？不记得了？唔，没关系，旅行的意义，一定能从旅途中再次找到。",
+      "source": "zh/danjin_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 19.391,
+      "event": "play_favor_word_danjin_to_player02",
+      "text": "刚开始独自旅行的时候我也会害怕。特别是晚上，总觉得有什么看不见的东西在身后追赶着。这时我就会默念“不回头，向前走”。师傅说过，只要向前走，总能看见黎明的曙光。",
+      "source": "zh/danjin_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 18.1,
+      "event": "play_favor_word_danjin_to_player03",
+      "text": "现在的我已经习惯了黑夜，习惯了野外阴晴不定的天气，崎岖不平的路面。但还是会时刻绷紧神经，盯紧黑暗……我不会再让潜藏在黑暗中的恶意伤害身边任何一个人。",
+      "source": "zh/danjin_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 16.839,
+      "event": "play_favor_word_danjin_to_player04",
+      "text": "复仇的旅程注定是黑暗而漫长的，就像孤身走一条没有尽头的夜路。幸好有你在，我才不至于那么容易迷失自己。",
+      "source": "zh/danjin_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 10.456,
+      "event": "play_favor_word_danjin_to_player05",
+      "text": "有你在身旁，我便可尽情挥剑……就算绯色暂时遮蔽了我的视线，你也会帮我拂拭干净的吧？",
+      "source": "zh/danjin_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 丹瑾的喜好.ogg",
+      "category": "日常语音",
+      "title": "丹瑾的喜好",
+      "duration": 13.187,
+      "event": "play_favor_word_danjin_taste",
+      "text": "放花灯的时候，看着手里那盏孤伶伶的花灯悠悠飞远，融进无数个亮晶晶的光点之中，心里就会涌起一阵久违的暖意。",
+      "source": "zh/danjin_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 丹瑾的烦恼.ogg",
+      "category": "日常语音",
+      "title": "丹瑾的烦恼",
+      "duration": 4.459,
+      "event": "play_favor_word_danjin_worry",
+      "text": "有时太过投入，下手失了轻重……没吓着你吧？",
+      "source": "zh/danjin_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 7.208,
+      "event": "play_favor_word_danjin_food_favor",
+      "text": "会有龙须那——么长的龙须酥吗？好想尝尝看啊。",
+      "source": "zh/danjin_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 9.645,
+      "event": "play_favor_word_danjin_food_hate",
+      "text": "星星酥虽然很漂亮，但也太不容易保存了……上次我装了一兜子带去野外吃，不一会儿就受了潮，一点都不脆了。",
+      "source": "zh/danjin_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 6.676,
+      "event": "play_favor_word_danjin_dream",
+      "text": "希望我所到之处的罪恶通通消失。明里没有，暗里也不许有。",
+      "source": "zh/danjin_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 8.061,
+      "event": "play_favor_word_danjin_story_obj",
+      "text": "无论发生什么事，无论遭受什么事，这块玉佩都会永远清澈透亮。",
+      "source": "zh/danjin_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 19.696,
+      "event": "play_favor_word_danjin_story_exp",
+      "text": "挥刀斩击是很容易的事，但那些盘根错节的恶并不那么容易被斩断。如果清除得不彻底，很快就会偷偷滋生、卷土重来……所以，得把所有的罪恶都连根拔起、削成碎片才行。",
+      "source": "zh/danjin_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 18.651,
+      "event": "play_favor_word_danjin_about_motefei",
+      "text": "看起来有点凶，但其实人还不错。上次我的剑使用过度卷刃了，就是莫特斐帮我修好的。作为报酬，我在一周之内剿灭了数伙惦记黑石武器的流寇……他不得不又修了一次。",
+      "source": "zh/danjin_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/14 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 8.232,
+      "event": "play_favor_word_danjin_about_chixia",
+      "text": "如果在野外遇到迷惘的孩子，交给炽霞准没错。总有孩子会怕我，但没有孩子会怕她。",
+      "source": "zh/danjin_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/15 关于吟霖.ogg",
+      "category": "日常语音",
+      "title": "关于吟霖",
+      "duration": 11.688,
+      "event": "play_favor_word_danjin_about_yinlin",
+      "text": "每次看到熟悉的雷光一闪，我就知道，这次清剿行动会轻松不少。说来惭愧，至少见过十次这种雷光后，才获悉吟霖的大名。",
+      "source": "zh/danjin_about_yinlin.ogg"
+    },
+    {
+      "file": "日常语音/16 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 11.418,
+      "event": "play_favor_word_danjin_about_yangyang",
+      "text": "刚认识秧秧的时候我很好奇，为什么会有人那么温柔呢？后来我才知道，有底线的温柔，也是一种锐利。",
+      "source": "zh/danjin_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/17 关于漂泊者.ogg",
+      "category": "日常语音",
+      "title": "关于漂泊者",
+      "duration": 13.156,
+      "event": "play_favor_word_danjin_about_zhujue",
+      "text": "就算没有记忆，遇到不平之事，身体也会先一步行动……你一定是好人吧？如果不是的话，我会很困扰。",
+      "source": "zh/danjin_about_zhujue.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 12.106,
+      "event": "play_favor_word_danjin_birthcele",
+      "text": "漂泊者，生日快乐！这份龙须酥，我特意做得像岁主的胡子那么长。据说在生日这天吃了长长的东西，就会长命百岁，快吃吧。",
+      "source": "zh/danjin_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 4.603,
+      "event": "play_favor_word_danjin_idle01",
+      "text": "丹心照明月，玉影见真彰。",
+      "source": "zh/danjin_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 9.855,
+      "event": "play_favor_word_danjin_idle02",
+      "text": "（语气词）",
+      "source": "zh/danjin_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 4.791,
+      "event": "play_favor_word_danjin_idle03",
+      "text": "（语气词）",
+      "source": "zh/danjin_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 10.826,
+      "event": "play_favor_word_danjin_introduction",
+      "text": "你好，我叫丹瑾，正在游历四方。如果你遇到了什么不平之事，可以告诉我。没有遇到？那最好。",
+      "source": "zh/danjin_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 5.213,
+      "event": "play_favor_word_danjin_get_card",
+      "text": "刀剑有眼，只要你没做什么亏心事，绯刃就不会把你怎么样。",
+      "source": "zh/danjin_get_card.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.892,
+      "event": "play_favor_word_danjin_join_team_01",
+      "text": "希望这次不要扑个空。",
+      "source": "zh/danjin_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.198,
+      "event": "play_favor_word_danjin_join_team_02",
+      "text": "要去哪里呢？我可以带路。",
+      "source": "zh/danjin_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.088,
+      "event": "play_favor_word_danjin_join_team_03",
+      "text": "快出发吧。",
+      "source": "zh/danjin_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 4.513,
+      "event": "play_favor_word_danjin_rankup01",
+      "text": "呼，剑更快了，斩起东西来也会更方便吧。",
+      "source": "zh/danjin_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 10.622,
+      "event": "play_favor_word_danjin_rankup02",
+      "text": "绯刃凝久而不散，身体竟也如此轻盈……原来挥剑并不是那么沉重的事。",
+      "source": "zh/danjin_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 12.641,
+      "event": "play_favor_word_danjin_rankup03",
+      "text": "复仇不是一昧的斩杀，而是要看准恶意交错的核心，一剑破之。谢谢，你教我的这招很管用。",
+      "source": "zh/danjin_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 13.734,
+      "event": "play_favor_word_danjin_rankup04",
+      "text": "至真至纯的善意抚平了眼中的血痕，目之所及的光明中有你的身影。看来，今后的旅途不会孤单了。",
+      "source": "zh/danjin_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 15.453,
+      "event": "play_favor_word_danjin_rankup05",
+      "text": "眼界开阔了起来——原来世间不仅有刀光剑影，是非黑白，还有这么多美好的事。最美好的是，你在我身旁……",
+      "source": "zh/danjin_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.807,
+      "event": "play_favor_word_danjin_skill_01",
+      "text": "剑起！",
+      "source": "zh/danjin_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.935,
+      "event": "play_favor_word_danjin_skill_02",
+      "text": "迅疾！",
+      "source": "zh/danjin_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.709,
+      "event": "play_favor_word_danjin_skill_03",
+      "text": "芒重！",
+      "source": "zh/danjin_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.833,
+      "event": "play_favor_word_danjin_skill_04",
+      "text": "绯光！",
+      "source": "zh/danjin_skill_04.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.006,
+      "event": "play_favor_word_danjin_skill_05",
+      "text": "落花！",
+      "source": "zh/danjin_skill_05.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.982,
+      "event": "play_favor_word_danjin_skill_06",
+      "text": "掠影！",
+      "source": "zh/danjin_skill_06.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.025,
+      "event": "play_favor_word_danjin_burst_skill_01",
+      "text": "明断！",
+      "source": "zh/danjin_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.064,
+      "event": "play_favor_word_danjin_burst_skill_02",
+      "text": "斩绝！",
+      "source": "zh/danjin_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 1.555,
+      "event": "play_favor_word_danjin_burst_skill_03",
+      "text": "绝不轻饶！",
+      "source": "zh/danjin_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 0.722,
+      "event": "play_favor_word_danjin_behit_fly_01",
+      "text": "（语气词）",
+      "source": "zh/danjin_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.672,
+      "event": "play_favor_word_danjin_behit_fly_02",
+      "text": "一不小心。",
+      "source": "zh/danjin_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 2.285,
+      "event": "play_favor_word_danjin_behit_fly_03",
+      "text": "再来。",
+      "source": "zh/danjin_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.594,
+      "event": "play_favor_word_danjin_hp70",
+      "text": "（语气词）",
+      "source": "zh/danjin_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/14 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.348,
+      "event": "play_favor_word_danjin_hp50",
+      "text": "速战速决。",
+      "source": "zh/danjin_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/15 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 4.056,
+      "event": "play_favor_word_danjin_hp30",
+      "text": "赤华，浸染……",
+      "source": "zh/danjin_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/16 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 1.779,
+      "event": "play_favor_word_danjin_die_01",
+      "text": "（语气词）",
+      "source": "zh/danjin_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.16,
+      "event": "play_favor_word_danjin_die_02",
+      "text": "黑暗蔓延……",
+      "source": "zh/danjin_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.126,
+      "event": "play_favor_word_danjin_die_03",
+      "text": "最后的……光明。",
+      "source": "zh/danjin_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.441,
+      "event": "play_favor_word_danjin_hx_summon",
+      "text": "（语气词）",
+      "source": "zh/danjin_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/20 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.725,
+      "event": "play_favor_word_danjin_hx_change",
+      "text": "（语气词）",
+      "source": "zh/danjin_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.769,
+      "event": "play_favor_word_danjin_qte",
+      "text": "拔刀相助。",
+      "source": "zh/danjin_qte.ogg"
+    },
+    {
+      "file": "战斗语音/22 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.996,
+      "event": "play_favor_word_danjin_enter_battle",
+      "text": "清剿开始。",
+      "source": "zh/danjin_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/23 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.866,
+      "event": "play_favor_word_danjin_fly",
+      "text": "晃晃悠悠~",
+      "source": "zh/danjin_fly.ogg"
+    },
+    {
+      "file": "战斗语音/24 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.25,
+      "event": "play_favor_word_danjin_hook",
+      "text": "（语气词）",
+      "source": "zh/danjin_hook.ogg"
+    },
+    {
+      "file": "战斗语音/25 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.84,
+      "event": "play_favor_word_danjin_scan",
+      "text": "嗯？意外发现。",
+      "source": "zh/danjin_scan.ogg"
+    },
+    {
+      "file": "战斗语音/26 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.245,
+      "event": "play_favor_word_danjin_dash",
+      "text": "（语气词）",
+      "source": "zh/danjin_dash.ogg"
+    },
+    {
+      "file": "战斗语音/27 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 0.617,
+      "event": "play_favor_word_danjin_fast_run",
+      "text": "（语气词）",
+      "source": "zh/danjin_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.491,
+      "event": "play_favor_word_danjin_chest_01",
+      "text": "唔，发现了不错的东西呢。",
+      "source": "zh/danjin_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.313,
+      "event": "play_favor_word_danjin_chest_02",
+      "text": "够用好一阵子了。",
+      "source": "zh/danjin_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3.427,
+      "event": "play_favor_word_danjin_chest_03",
+      "text": "能开出龙须酥就好了……",
+      "source": "zh/danjin_chest_03.ogg"
+    }
+  ]
+}

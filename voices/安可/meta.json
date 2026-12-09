@@ -1,0 +1,608 @@
+{
+  "id": "anke",
+  "name": "安可",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "d2a013f4ce3c",
+  "updatedAt": "2026-12-09T07:52:01.125Z",
+  "counts": {
+    "daily": 32,
+    "battle": 34
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 19.103,
+      "event": "play_favor_word_anke_to_player01",
+      "text": "一个问题只能有一个答案，这不是很奇怪吗？就像盒子里的羊咩，它们不都是温柔的，也可以有尖利的牙齿，咩哇——你看，就像这样。",
+      "source": "zh/anke_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 15.309,
+      "event": "play_favor_word_anke_to_player02",
+      "text": "你知道黑海岸的底下是怎么样的吗？秋水他们根本不让安可过去，那里不会藏着什么宝藏和大怪物吧！",
+      "source": "zh/anke_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 23.029,
+      "event": "play_favor_word_anke_to_player03",
+      "text": "黑咩说，它从你身上嗅到了故事的气息，白咩则说你走过了很多地方。那安可问问你，当你一个人走在没有星星的夜晚，走在漫漫长的原野的时候，是什么感觉呀？",
+      "source": "zh/anke_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 18.581,
+      "event": "play_favor_word_anke_to_player04",
+      "text": "剧演到结尾的时候，只要大家高喊安可的名字，幕布就会重新拉开，歌曲就会再次唱响，很厉害吧！这意味着只要你和安可做朋友，故事就绝对不会结束啦！",
+      "source": "zh/anke_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 19.922,
+      "event": "play_favor_word_anke_to_player05",
+      "text": "虽然安可有很多朋友，但还是会做只有安可一个人的梦。妈妈不在身边，黑咩白咩都是安可的幻想……不好意思，可以给安可一个拥抱吗？",
+      "source": "zh/anke_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 安可的喜好.ogg",
+      "category": "日常语音",
+      "title": "安可的喜好",
+      "duration": 17.308,
+      "event": "play_favor_word_anke_taste",
+      "text": "你今天做了些什么，看到什么好玩的有趣的事情了？可都要告诉安可，安可喜欢听故事。人与人之间的情感……就是一个接一个的故事嘛。",
+      "source": "zh/anke_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 安可的烦恼.ogg",
+      "category": "日常语音",
+      "title": "安可的烦恼",
+      "duration": 3.509,
+      "event": "play_favor_word_anke_worry",
+      "text": "……梦里可以见到妈妈吗？",
+      "source": "zh/anke_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 24.16,
+      "event": "play_favor_word_anke_food_favor",
+      "text": "巧克力给你！作为报酬，把星星酥给我吧！这样你就有了香香的巧克力，安可就有了巧克力星星酥！怎么样，是不是很合算呢？小声告诉你，这是秋水教我的生意秘籍！",
+      "source": "zh/anke_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 12.053,
+      "event": "play_favor_word_anke_food_hate",
+      "text": "千万小心！吃剩的食物身上会有满满的怨念，它们会跑进你的梦里去……有被安可吓到吗？",
+      "source": "zh/anke_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 10.971,
+      "event": "play_favor_word_anke_dream",
+      "text": "也许有一天，安可能走遍世界的每一个角落，还会顺带拯救世界呢！不过在那之前，先想想明天吃什么早餐吧！",
+      "source": "zh/anke_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 13.41,
+      "event": "play_favor_word_anke_story_obj",
+      "text": "黑咩和白咩是妈妈留给安可的礼物，也是安可最珍贵的朋友！它们会告诉安可很多事情，不坏不坏的哦。",
+      "source": "zh/anke_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 26.541,
+      "event": "play_favor_word_anke_story_exp",
+      "text": "幸福是世界上最美的情感，但不该是虚假的梦！安可遇到过最好最好的幸福的梦了，但既然是梦的话，就总该有醒来的一天吧？梦醒了之后又是新的一天了，可要好好努力呢。",
+      "source": "zh/anke_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于秋水.ogg",
+      "category": "日常语音",
+      "title": "关于秋水",
+      "duration": 19.372,
+      "event": "play_favor_word_anke_about_qiushui",
+      "text": "别看他天天报酬来价格去的，其实秋水有时候也会免费帮人！只是为什么呢......秋水没告诉安可，只好安可自己去找答案了！",
+      "source": "zh/anke_about_qiushui.ogg"
+    },
+    {
+      "file": "日常语音/14 关于维里奈.ogg",
+      "category": "日常语音",
+      "title": "关于维里奈",
+      "duration": 24,
+      "event": "play_favor_word_anke_about_weilinai",
+      "text": "维里奈的花都是用心培育出来的，和新联邦的商人卖的可不一样！不过好像有些是很奇怪的品种，比如能把秋水脑袋包起来做个新发型的花……下次一定要借来玩玩！",
+      "source": "zh/anke_about_weilinai.ogg"
+    },
+    {
+      "file": "日常语音/15 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 14.335,
+      "event": "play_favor_word_anke_about_motefei",
+      "text": "听今州的朋友们说，莫特斐可以做出很多很多好玩的东西！真厉害啊，要不要拜托他做一个会到处乱跳的羊呢……",
+      "source": "zh/anke_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/16 关于卡卡罗.ogg",
+      "category": "日常语音",
+      "title": "关于卡卡罗",
+      "duration": 14.972,
+      "event": "play_favor_word_anke_about_kakaluo",
+      "text": "悄悄和你说，那个经常和秋水交易的奇怪叔叔其实很喜欢小狗！所以在安可的童话里他是只大狗狗！",
+      "source": "zh/anke_about_kakaluo.ogg"
+    },
+    {
+      "file": "日常语音/17 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 10.143,
+      "event": "play_favor_word_anke_about_jiyan",
+      "text": "变成大人了就得每天板着脸了，知道了吗？大人们很辛苦的！",
+      "source": "zh/anke_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/18 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 17.397,
+      "event": "play_favor_word_anke_about_chixia",
+      "text": "炽霞姐姐是安可的好朋友，她人很好的哦！你要是迷路了就去找她，她不怕加班的。",
+      "source": "zh/anke_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/19 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 19.736,
+      "event": "play_favor_word_anke_birthcele",
+      "text": "祝你生日快乐，祝你生日快乐......以前生日的时候，妈妈就会给安可唱生日歌！现在安可把这首歌也唱给你听，就祝你可以拥抱自己的新的生活吧！",
+      "source": "zh/anke_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 10.435,
+      "event": "play_favor_word_anke_idle01",
+      "text": "……羊咩，别闹了！",
+      "source": "zh/anke_idle01.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 13.627,
+      "event": "play_favor_word_anke_idle02",
+      "text": "一只羊，两只羊……三只羊……嗯？刚才数到哪儿了？",
+      "source": "zh/anke_idle02.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 6.154,
+      "event": "play_favor_word_anke_idle03",
+      "text": "安可准备了很久呢……要尝一口吗？嘿嘿！",
+      "source": "zh/anke_idle03.ogg"
+    },
+    {
+      "file": "日常语音/23 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 7.806,
+      "event": "play_favor_word_anke_introduction",
+      "text": "嗨嗨，你好呀！我是黑海岸的安可！准备好和安可一起玩黑白羊探险了吗？",
+      "source": "zh/anke_introduction.ogg"
+    },
+    {
+      "file": "日常语音/24 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 12.04,
+      "event": "play_favor_word_anke_get_card",
+      "text": "诶、诶！羊咩快让让，让安可看看，诶呀！嗨嗨，黑海岸安可，前来报到咯！",
+      "source": "zh/anke_get_card.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.761,
+      "event": "play_favor_word_anke_join_team_01",
+      "text": "果然少不了安可呢！出发！",
+      "source": "zh/anke_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.135,
+      "event": "play_favor_word_anke_join_team_02",
+      "text": "是要一起玩探险游戏了吗！",
+      "source": "zh/anke_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 4.56,
+      "event": "play_favor_word_anke_join_team_03",
+      "text": "今天要给安可看的是什么故事呢？",
+      "source": "zh/anke_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 9.056,
+      "event": "play_favor_word_anke_rankup01",
+      "text": "好厉害，就像很久以前故事里看到的那样......安可是不是都可以打败恶龙了！",
+      "source": "zh/anke_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 7.379,
+      "event": "play_favor_word_anke_rankup02",
+      "text": "你到底是怎么做到的，可要好好告诉安可，不许跑掉！",
+      "source": "zh/anke_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 7.576,
+      "event": "play_favor_word_anke_rankup03",
+      "text": "火焰更温暖、更漂亮了！如果能用这个力量帮助到别人的话……",
+      "source": "zh/anke_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 9.094,
+      "event": "play_favor_word_anke_rankup04",
+      "text": "原来是这么回事，安可要把这些好好写到故事里……等你什么时候有空了，安可就念给你听。",
+      "source": "zh/anke_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 11.22,
+      "event": "play_favor_word_anke_rankup05",
+      "text": "你的旅行真有趣啊，安可好喜欢好喜欢！下次，一定要带着安可一起去哦，来，拉钩钩！",
+      "source": "zh/anke_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 失控.ogg",
+      "category": "战斗语音",
+      "title": "失控",
+      "duration": 3.203,
+      "event": "play_favor_word_anke_atk_sp",
+      "text": "安可，生气了！",
+      "source": "zh/anke_atk_sp.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.452,
+      "event": "play_favor_word_anke_heavyatk_01",
+      "text": "尝尝这个！",
+      "source": "zh/anke_heavyatk_01.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.227,
+      "event": "play_favor_word_anke_heavyatk_02",
+      "text": "咔嚓咔嚓！",
+      "source": "zh/anke_heavyatk_02.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.152,
+      "event": "play_favor_word_anke_skill_01",
+      "text": "烧起来咯！",
+      "source": "zh/anke_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.391,
+      "event": "play_favor_word_anke_skill_02",
+      "text": "幕布拉开！",
+      "source": "zh/anke_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.602,
+      "event": "play_favor_word_anke_skill_03",
+      "text": "当当当当~",
+      "source": "zh/anke_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.391,
+      "event": "play_favor_word_anke_skill_04",
+      "text": "盖个章！",
+      "source": "zh/anke_skill_04.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.468,
+      "event": "play_favor_word_anke_skill_05",
+      "text": "羊咩来！",
+      "source": "zh/anke_skill_05.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.923,
+      "event": "play_favor_word_anke_skill_06",
+      "text": "（语气词）",
+      "source": "zh/anke_skill_06.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.067,
+      "event": "play_favor_word_anke_burst_skill_01",
+      "text": "尝尝安可的厉害！",
+      "source": "zh/anke_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.145,
+      "event": "play_favor_word_anke_burst_skill_02",
+      "text": "别想欺负安可的朋友！",
+      "source": "zh/anke_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 1.724,
+      "event": "play_favor_word_anke_burst_skill_03",
+      "text": "吞到羊咩肚子里！",
+      "source": "zh/anke_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 3.734,
+      "event": "play_favor_word_anke_burst_skill_04",
+      "text": "别靠近、安可！",
+      "source": "zh/anke_burst_skill_04.ogg"
+    },
+    {
+      "file": "战斗语音/14 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 0.847,
+      "event": "play_favor_word_anke_behit_fly_01",
+      "text": "咩哇……",
+      "source": "zh/anke_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.98,
+      "event": "play_favor_word_anke_behit_fly_02",
+      "text": "小心一点！",
+      "source": "zh/anke_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 2.034,
+      "event": "play_favor_word_anke_behit_fly_03",
+      "text": "羊咩别闹！",
+      "source": "zh/anke_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/17 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.167,
+      "event": "play_favor_word_anke_hp70",
+      "text": "唉呀！安可摔倒了。",
+      "source": "zh/anke_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/18 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 3.12,
+      "event": "play_favor_word_anke_hp50",
+      "text": "一点都不痛，呜……",
+      "source": "zh/anke_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/19 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.161,
+      "event": "play_favor_word_anke_die_01",
+      "text": "故事……还没有讲完……",
+      "source": "zh/anke_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.712,
+      "event": "play_favor_word_anke_die_02",
+      "text": "好想回家......",
+      "source": "zh/anke_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.22,
+      "event": "play_favor_word_anke_die_03",
+      "text": "还不能睡着……",
+      "source": "zh/anke_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.731,
+      "event": "play_favor_word_anke_hx_summon",
+      "text": "大笨怪，出击！",
+      "source": "zh/anke_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/23 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.595,
+      "event": "play_favor_word_anke_hx_change",
+      "text": "真好玩！",
+      "source": "zh/anke_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/24 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.938,
+      "event": "play_favor_word_anke_qte_01",
+      "text": "返场时间！",
+      "source": "zh/anke_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1.769,
+      "event": "play_favor_word_anke_qte_02",
+      "text": "羊咩登场！",
+      "source": "zh/anke_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.613,
+      "event": "play_favor_word_anke_enter_battle",
+      "text": "咩咯咩咯——！",
+      "source": "zh/anke_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/27 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.182,
+      "event": "play_favor_word_anke_fly",
+      "text": "安可的空中侦查时间！",
+      "source": "zh/anke_fly.ogg"
+    },
+    {
+      "file": "战斗语音/28 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.795,
+      "event": "play_favor_word_anke_hook",
+      "text": "呜哇——",
+      "source": "zh/anke_hook.ogg"
+    },
+    {
+      "file": "战斗语音/29 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.362,
+      "event": "play_favor_word_anke_scan",
+      "text": "咩哇咩哇，大宝藏！",
+      "source": "zh/anke_scan.ogg"
+    },
+    {
+      "file": "战斗语音/30 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 1.502,
+      "event": "play_favor_word_anke_dash",
+      "text": "羊咩快跑！",
+      "source": "zh/anke_dash.ogg"
+    },
+    {
+      "file": "战斗语音/31 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 1.441,
+      "event": "play_favor_word_anke_fast_run",
+      "text": "羊咩，快跟上！",
+      "source": "zh/anke_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/32 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 4.345,
+      "event": "play_favor_word_anke_chest_01",
+      "text": "闪闪发光……这是巨龙的宝藏！",
+      "source": "zh/anke_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.936,
+      "event": "play_favor_word_anke_chest_02",
+      "text": "还会有更多吧！",
+      "source": "zh/anke_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/34 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.688,
+      "event": "play_favor_word_anke_chest_03",
+      "text": "是安可找到的！",
+      "source": "zh/anke_chest_03.ogg"
+    }
+  ]
+}

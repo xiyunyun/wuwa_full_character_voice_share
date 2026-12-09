@@ -1,0 +1,16 @@
+{
+  "name": "wuwa-voice-manager",
+  "productName": "WuWa Voice Manager",
+  "version": "1.0.0",
+  "description": "鸣潮角色语音管理器",
+  "main": "electron/main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "node tools/pack.mjs"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "resedit": "^2.0.3"
+  }
+}

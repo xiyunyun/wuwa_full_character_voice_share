@@ -1,0 +1,671 @@
+{
+  "id": "lili",
+  "name": "莉莉",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "61c0ecddb9cf",
+  "updatedAt": "2026-12-09T07:52:04.158Z",
+  "counts": {
+    "daily": 30,
+    "battle": 43
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 47.696,
+      "event": "play_favor_word_lili_sys_toplayer01",
+      "text": "人们常说，人死后会化作天上的星星，让思念他们的人一抬头就能看见。\n我曾做过一个梦，在那里，星星落地变成了我触手可及的人，我不用再抬头，不用再流着眼泪思念，而是和他们一同乘坐上美丽的列车，在星空下飞驰。我以为我的时间会永远停滞在那一刻，直到一位新的乘客闯入了列车……让时间，再度流动了起来。",
+      "source": "zh/lili_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 119.904,
+      "event": "play_favor_word_lili_sys_toplayer02",
+      "text": "我的人生被那场战争分割成了两段。\n一段是平凡的调香师生活，如果要描绘它样子的话，我想想……也许是被晴天时的麦香，雨后的泥土香，和盛花期那满溢的花香填满的。这些奇妙而幸福的味道，总是推着我憧憬着明天。\n另一段属于战场，我成为了一名军医。我闻到的味道越来越少，最后只有一种——刺鼻的消毒水，它仿佛消除了我生活中的一切，我开始害怕着明天的到来。\n后来我逃到了列车上，不知道什么时候起，我……什么味道都闻不到了。调香师和军医的两种味道仿佛变得不再重要，我内心只剩下一个想法：“莉莉”，也该跟着味道一起被消除了。\n直到经历了一场梦，我才恍然明白……\n那些曾经的美好与苦痛，不断交织融合，似乎构成了一种新的味道。它孕育着生命的美好，又藏着生命的厚重\n。所以，我还想再努力一次，循着新的味道去寻回那些被遗忘的美好。",
+      "source": "zh/lili_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 75.606,
+      "event": "play_favor_word_lili_sys_toplayer03",
+      "text": "要我帮忙挑选适合你的香水吗？嗯……我想想，或许海洋木质调为主，以白麝香收尾的香水很适合你。你是索拉里斯四方漂泊的人，浪潮会带走你的声音，海风会吹走你的气息。海洋木质调恰恰兼具了水汽的清新与木质的孤独沉稳。\n你虽独自一人前行，却也一点点与这个世界建立了连结。我能感觉到，在你胸口跳着的，一直是一颗温热的心，它鼓动着你，总在关键时刻为他人挺身而出。那个身影，我仿佛在梦中也见过……所以用白麝香来收尾，能完美映衬你这份独特的气质。\n喜欢吗？如果你喜欢的话，我可以试着帮你调配。",
+      "source": "zh/lili_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 74.083,
+      "event": "play_favor_word_lili_sys_toplayer04",
+      "text": "列车上，许多战士最后的愿望都是回家，他们都说“家”就是幸福。\n对我来说，能被称为“家”的地方……嗯，应该是心之集域吧？你看，我在那里拥有自己的房间，还有聊天的对象，虽然……是三只捉摸不透的小猫。\n有时我会泡好花茶，它们挤坐在我周围，我们一同窥看着门内形形色色的梦。快乐的梦，悲伤的梦，空洞的梦……我喝下花茶，一股暖流流过我的心间，这……就是幸福吗？还是，这只是花茶的温度……",
+      "source": "zh/lili_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 46.006,
+      "event": "play_favor_word_lili_sys_toplayer05",
+      "text": "未来的我有什么打算吗？\n暂时还没想好，“未来”这个词曾离我太遥远了，所以我无法想象它于我来说是什么模样。不过，梦里曾有人告诉过我：“空白也意味着我们有无限的可能性，我们可以尽情用色彩去描绘一张白纸。”我想，或许我不需要刻意去幻想未来是什么样子，我只要好好地描绘今天就好。",
+      "source": "zh/lili_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 莉莉的喜好.ogg",
+      "category": "日常语音",
+      "title": "莉莉的喜好",
+      "duration": 26.368,
+      "event": "play_favor_word_lili_sys_taste",
+      "text": "我很享受制作香水的过程，因为这是一项极具想象和创造力的工作。在调香台前，面对数以百计的精油瓶，有时我觉得自己像极了面对调色盘的画家——只不过我的颜料是看不见的，只能靠嗅觉去捕捉与权衡。",
+      "source": "zh/lili_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 莉莉的烦恼.ogg",
+      "category": "日常语音",
+      "title": "莉莉的烦恼",
+      "duration": 20.492,
+      "event": "play_favor_word_lili_sys_worry",
+      "text": "新联邦如今的文化、生活习惯，与我的时代相比，都发生了不小的变化。再次回来后，我总觉得自己与周遭格格不入。面对新生活，我还有许多东西要重新学习。",
+      "source": "zh/lili_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 28.042,
+      "event": "play_favor_word_lili_sys_foodlike",
+      "text": "我很喜欢清新的水果蛋糕，酸甜的果肉恰好能中和奶油的甜腻。而且制作奶油裱花也是件有趣的事情，小黑小白最近也在学习这门技能。不过，也许是因为小猫天生活泼好动，它们总是把“课堂教学”变成“蛋糕互扔大战”，把厨房弄得一团糟……",
+      "source": "zh/lili_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 25.725,
+      "event": "play_favor_word_lili_sys_foodhate",
+      "text": "对闻起来臭臭的食物……我有一种生理性抗拒。我猜是因为调香师的嗅觉比较灵敏，所以当面对这类食物时，嗅觉会占据我所有的思考，在脑袋里不断对我重复：“它是臭烘烘的，相信我，它是臭烘烘的……”",
+      "source": "zh/lili_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 31.976,
+      "event": "play_favor_word_lili_sys_dream",
+      "text": "理想……不如说是支撑我前往明天的理由。我会替所有人铭记联邦城那场战争，我会阻止过去的悲剧重演在其他人身上。我会守着日记里写下的祝福语——“愿您的灵魂不再迷惘”，一步一步，直到呼吸的尽头。",
+      "source": "zh/lili_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 17.543,
+      "event": "play_favor_word_lili_sys_storyobj",
+      "text": "我依旧保持着写日记的习惯，不过文字的开头也许该换一种写法了。不再是“这是我在亡魂世界的第几天……”，而是“几月几日，天气晴……”",
+      "source": "zh/lili_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 28.015,
+      "event": "play_favor_word_lili_sys_storyexp",
+      "text": "战争刚爆发的时候，我也有想要发泄情绪的念头。但我应该怨恨谁呢？是发号施令的军官吗？还是敌人？我不知道……有时，我甚至会怀疑起自己——是因为世界讨厌我吗？所以它用这种方式惩罚我。",
+      "source": "zh/lili_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于安娜.ogg",
+      "category": "日常语音",
+      "title": "关于安娜",
+      "duration": 47.958,
+      "event": "play_favor_word_lili_sys_about_anna",
+      "text": "安娜小姐是我在「克洛瑞德医师联盟」学习时认识的好友。后来，我们前往了不同的战区工作，但始终保持着书信联系，直到我前往第五战区……\n幸运的是，我们都活了下来。再次见面，她已是新联邦的“水下女王”，无数权贵跪倒在她脚下。但即便她成了支配者的一员，我也绝对不会去恶意揣测她。从在医师联盟学习开始，我们就一直并肩作战，我坚信，她是在用自己的方式去拯救他人。所以……在与她会合前，我也不会倒下！",
+      "source": "zh/lili_sys_about_anna.ogg"
+    },
+    {
+      "file": "日常语音/14 关于梅塔.ogg",
+      "category": "日常语音",
+      "title": "关于梅塔",
+      "duration": 32.039,
+      "event": "play_favor_word_lili_sys_about_meita",
+      "text": "祂自称是心之集域的主人，常将自己比作岁主，可祂远没有岁主那般威严。老实说，祂有时像孩子般淘气，对世间所有事物感到好奇。我知道，祂身上有许多谜团，祂救我也许另有目的，但我没有必要去了解真相，能拥有现在这样的生活，我已经很满足了。",
+      "source": "zh/lili_sys_about_meita.ogg"
+    },
+    {
+      "file": "日常语音/15 关于拉贝尔.ogg",
+      "category": "日常语音",
+      "title": "关于拉贝尔",
+      "duration": 18.661,
+      "event": "play_favor_word_lili_sys_about_labeier",
+      "text": "拉贝尔教授是我在「克洛瑞德医师联盟」学习时非常重要的老师。他教给我的不止是知识，更有身为医生应尽的职责——我们作为医生，能做的只有倾尽全力，去救下每一个能救回的人。",
+      "source": "zh/lili_sys_about_labeier.ogg"
+    },
+    {
+      "file": "日常语音/16 关于洛瑟菈.ogg",
+      "category": "日常语音",
+      "title": "关于洛瑟菈",
+      "duration": 31.036,
+      "event": "play_favor_word_lili_sys_about_luosela",
+      "text": "在星炬学院暂住的那段时间，洛瑟菈女士对我非常照顾。后来，我才知道她是新联邦人，在听完我的经历后，她没有说话，只是轻轻地拥抱了一下我。上一次这样做的，还是卡瓦莎女士。不过……她们真的很像，都让人感到温暖、可靠。",
+      "source": "zh/lili_sys_about_luosela.ogg"
+    },
+    {
+      "file": "日常语音/17 关于西格莉卡.ogg",
+      "category": "日常语音",
+      "title": "关于西格莉卡",
+      "duration": 48.534,
+      "event": "play_favor_word_lili_sys_about_xigelika",
+      "text": "返回新联邦前，我在星炬学院停留了一段时间。西格莉卡，是我在那里交到的好朋友。她似乎很懂得把握与人相处的距离，既不会过多追问我的过去，也不会刻意逗我开心。不过开朗的她有时候一个人也会露出落寞的表情。那时候我才意识到这么开朗活泼的女孩，放学后为什么会没有朋友等她呢？\n我不想胡乱猜测，但……她可能也失去过重要的人，所以面对我，她才想要紧紧抓住。",
+      "source": "zh/lili_sys_about_xigelika.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 35.171,
+      "event": "play_favor_word_lili_sys_birthcele",
+      "text": "先把眼睛闭上，我数三二一再睁开眼哦。三、二、一……生日快乐！这是我做的生日蛋糕，梅塔和小黑小白也帮了点忙，蜡烛已经点上了。来，许个愿吧。我也会为你送上祝福的：“愿你的明天铺满阳光，愿你永远被这个世界温柔以待……”",
+      "source": "zh/lili_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 35.115,
+      "event": "play_favor_word_lili_idle_idle02",
+      "text": "呃……不……",
+      "source": "zh/lili_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 16.752,
+      "event": "play_favor_word_lili_idle_idle03",
+      "text": "如果挑选它做香料的话……嗯……",
+      "source": "zh/lili_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 5.983,
+      "event": "play_favor_word_lili_sys_introduction",
+      "text": "叫我莉莉就好，如果你有什么烦心事，都可以向我倾诉。",
+      "source": "zh/lili_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 14.635,
+      "event": "play_favor_word_lili_sys_gacha",
+      "text": "过往的痛苦随风消散，愿这缕花香指引你的方向。",
+      "source": "zh/lili_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.184,
+      "event": "play_favor_word_lili_sys_jointeam_01",
+      "text": "需要我帮忙吗？",
+      "source": "zh/lili_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4.473,
+      "event": "play_favor_word_lili_sys_jointeam_02",
+      "text": "我不擅长战斗，但……我会尽我所能。",
+      "source": "zh/lili_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 3.13,
+      "event": "play_favor_word_lili_sys_jointeam_03",
+      "text": "在梦中，我会为你指引方向。",
+      "source": "zh/lili_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 3.385,
+      "event": "play_favor_word_lili_sys_rankup01",
+      "text": "原来，这才是梦的起点……",
+      "source": "zh/lili_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 6.487,
+      "event": "play_favor_word_lili_sys_rankup02",
+      "text": "梦中的那些“怪物”，这一次，我会靠自己，打败它们。",
+      "source": "zh/lili_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 8.086,
+      "event": "play_favor_word_lili_sys_rankup03",
+      "text": "我很感谢梅塔赐予我力量，但为了履行和战士们的约定，我自己也要变得更强才行。",
+      "source": "zh/lili_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 4.03,
+      "event": "play_favor_word_lili_sys_rankup04",
+      "text": "愿此后每一个梦，都化作美好记忆。",
+      "source": "zh/lili_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 27.392,
+      "event": "play_favor_word_lili_sys_rankup05",
+      "text": "我的恐惧、忧虑……我想守护的人，都藏在绮丽的幻梦里。到最后，我沉溺于幻梦打算长眠于此时，一个模糊的黑影化作一缕风将我唤醒。那一刻我才明白，梦，该醒了。",
+      "source": "zh/lili_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.987,
+      "event": "play_favor_word_lili_atk_heavyatk01_a_01",
+      "text": "换一种香调。",
+      "source": "zh/lili_atk_heavyatk01_a_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.489,
+      "event": "play_favor_word_lili_atk_heavyatk01_a_02",
+      "text": "让香气弥漫于此。",
+      "source": "zh/lili_atk_heavyatk01_a_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.948,
+      "event": "play_favor_word_lili_atk_heavyatk01_a_03",
+      "text": "调配完成。",
+      "source": "zh/lili_atk_heavyatk01_a_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 0.955,
+      "event": "play_favor_word_lili_atk_heavyatk02_a_01",
+      "text": "这次……",
+      "source": "zh/lili_atk_heavyatk02_a_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 0.719,
+      "event": "play_favor_word_lili_atk_heavyatk02_a_02",
+      "text": "噩梦……",
+      "source": "zh/lili_atk_heavyatk02_a_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 0.805,
+      "event": "play_favor_word_lili_atk_heavyatk02_a_03",
+      "text": "瞄准……",
+      "source": "zh/lili_atk_heavyatk02_a_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·七.ogg",
+      "category": "战斗语音",
+      "title": "重击·七",
+      "duration": 1.236,
+      "event": "play_favor_word_lili_atk_heavyatk02_b_01",
+      "text": "勇敢一点。",
+      "source": "zh/lili_atk_heavyatk02_b_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·八.ogg",
+      "category": "战斗语音",
+      "title": "重击·八",
+      "duration": 1.135,
+      "event": "play_favor_word_lili_atk_heavyatk02_b_02",
+      "text": "通通消散。",
+      "source": "zh/lili_atk_heavyatk02_b_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·九.ogg",
+      "category": "战斗语音",
+      "title": "重击·九",
+      "duration": 1.366,
+      "event": "play_favor_word_lili_atk_heavyatk02_b_03",
+      "text": "扣动扳机。",
+      "source": "zh/lili_atk_heavyatk02_b_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 2.28,
+      "event": "play_favor_word_lili_skill_skill01_01",
+      "text": "分离，重组……",
+      "source": "zh/lili_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 2.009,
+      "event": "play_favor_word_lili_skill_skill01_02",
+      "text": "拿稳了。",
+      "source": "zh/lili_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.082,
+      "event": "play_favor_word_lili_skill_skill02_01",
+      "text": "再度融合。",
+      "source": "zh/lili_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.255,
+      "event": "play_favor_word_lili_skill_skill02_02",
+      "text": "摇啊摇……",
+      "source": "zh/lili_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 4.595,
+      "event": "play_favor_word_lili_burst_burst01_01",
+      "text": "以此芬芳，坠入幻梦。",
+      "source": "zh/lili_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.733,
+      "event": "play_favor_word_lili_burst_burst01_02",
+      "text": "美梦，永不落幕。",
+      "source": "zh/lili_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.935,
+      "event": "play_favor_word_lili_burst_burst01_03",
+      "text": "让花朵，重新绽放。",
+      "source": "zh/lili_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 5.896,
+      "event": "play_favor_word_lili_burst_burst02_01",
+      "text": "唔……收下我的祝福吧……",
+      "source": "zh/lili_burst_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 6.596,
+      "event": "play_favor_word_lili_burst_burst02_02",
+      "text": "……唔……",
+      "source": "zh/lili_burst_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 14.069,
+      "event": "play_favor_word_lili_burst_burst03_01",
+      "text": "……嘿嘿，摸起来软绵绵的……",
+      "source": "zh/lili_burst_burst03_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·七",
+      "duration": 8.716,
+      "event": "play_favor_word_lili_burst_burst03_02",
+      "text": "嗯？现在……几点了？",
+      "source": "zh/lili_burst_burst03_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣解放·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·八",
+      "duration": 10.744,
+      "event": "play_favor_word_lili_burst_burst04_01",
+      "text": "不……救一个，请让我再救一个……",
+      "source": "zh/lili_burst_burst04_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣解放·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·九",
+      "duration": 10.694,
+      "event": "play_favor_word_lili_burst_burst04_02",
+      "text": "唔……刚刚我是做噩梦了吗？",
+      "source": "zh/lili_burst_burst04_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣解放·十.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·十",
+      "duration": 5.183,
+      "event": "play_favor_word_lili_burst_burst05",
+      "text": "梦，该醒了。",
+      "source": "zh/lili_burst_burst05.ogg"
+    },
+    {
+      "file": "战斗语音/24 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 0.965,
+      "event": "play_favor_word_lili_skill_qte",
+      "text": "快躲开。",
+      "source": "zh/lili_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/25 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 2.489,
+      "event": "play_favor_word_lili_skill_qte_sp",
+      "text": "晚安，我的噩梦。",
+      "source": "zh/lili_skill_qte_sp.ogg"
+    },
+    {
+      "file": "战斗语音/26 极限闪避.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避",
+      "duration": 0.934,
+      "event": "play_favor_word_lili_com_limitdodge_01",
+      "text": "小心点。",
+      "source": "zh/lili_com_limitdodge_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.559,
+      "event": "play_favor_word_lili_com_behitfly_01",
+      "text": "好疼。",
+      "source": "zh/lili_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/28 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 4.367,
+      "event": "play_favor_word_lili_com_behitfly_03",
+      "text": "为什么……又变成了这样。",
+      "source": "zh/lili_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.726,
+      "event": "play_favor_word_lili_com_hpdown01",
+      "text": "不要担心，我没事……",
+      "source": "zh/lili_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/30 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.521,
+      "event": "play_favor_word_lili_com_hpdown02",
+      "text": "即便这样，我也不能后退。",
+      "source": "zh/lili_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/31 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 3.459,
+      "event": "play_favor_word_lili_com_hpdown03",
+      "text": "这些疼痛，似曾相识……",
+      "source": "zh/lili_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 4.043,
+      "event": "play_favor_word_lili_com_die_01",
+      "text": "花，还是凋零了。",
+      "source": "zh/lili_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.667,
+      "event": "play_favor_word_lili_com_die_02",
+      "text": "还不能在这里结束……",
+      "source": "zh/lili_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/34 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 5.666,
+      "event": "play_favor_word_lili_com_die_03",
+      "text": "这究竟是梦，还是现实？",
+      "source": "zh/lili_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/35 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.093,
+      "event": "play_favor_word_lili_com_hxsummon",
+      "text": "你也不要受伤哦。",
+      "source": "zh/lili_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/36 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.88,
+      "event": "play_favor_word_lili_com_hxchange",
+      "text": "帮帮我。",
+      "source": "zh/lili_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/37 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.068,
+      "event": "play_favor_word_lili_com_engage",
+      "text": "做好准备了吗？",
+      "source": "zh/lili_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/38 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.5,
+      "event": "play_favor_word_lili_com_fly_01",
+      "text": "身体……轻飘飘的。",
+      "source": "zh/lili_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/39 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.061,
+      "event": "play_favor_word_lili_com_scan",
+      "text": "悄悄地靠近它。",
+      "source": "zh/lili_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/40 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 1.899,
+      "event": "play_favor_word_lili_com_accelerate",
+      "text": "我明白，要向前看。",
+      "source": "zh/lili_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.619,
+      "event": "play_favor_word_lili_com_openbox_01",
+      "text": "好好保存这份幸运吧。",
+      "source": "zh/lili_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/42 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.629,
+      "event": "play_favor_word_lili_com_openbox_02",
+      "text": "愿你每天都有这样的好运。",
+      "source": "zh/lili_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/43 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.339,
+      "event": "play_favor_word_lili_com_openbox_03",
+      "text": "收下吧，也许以后会有用。",
+      "source": "zh/lili_com_openbox_03.ogg"
+    }
+  ]
+}

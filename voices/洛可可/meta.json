@@ -1,0 +1,527 @@
+{
+  "id": "luokeke",
+  "name": "洛可可",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "7dcf86df7ea5",
+  "updatedAt": "2026-12-09T07:52:04.454Z",
+  "counts": {
+    "daily": 30,
+    "battle": 27
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 19.94,
+      "event": "play_favor_word_luokeke_sys_toplayer01",
+      "text": "收集“宝藏”、帮助大家、做舞台布景、缝制戏服、维修装置……洛可可每天有很多事要做，但洛可可不累，因为能看到大家开心的笑容，是最让人快乐的事情。",
+      "source": "zh/luokeke_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 20.13,
+      "event": "play_favor_word_luokeke_sys_toplayer02",
+      "text": "这个箱子是百宝箱，也是休息室，里面很宽敞。除了保存收集到的宝贝，洛可可还在里面做了很多有趣的东西。我想邀请你进去参观。佩洛开门，佩洛开门。",
+      "source": "zh/luokeke_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 20.889,
+      "event": "play_favor_word_luokeke_sys_toplayer03",
+      "text": "大家说，洛可可表演时一脸平静地做出夸张动作形成的反差，特别容易让观众发笑，就像这样。诶？你也笑了。嗯，洛可可会把这个风格保持下去的。",
+      "source": "zh/luokeke_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 21.374,
+      "event": "play_favor_word_luokeke_sys_toplayer04",
+      "text": "剧团的戏剧可以让所有人都参与进来，让人们不再恐惧和悲伤，快速融入剧团，重燃生活的希望。如果你感到疲惫或失落了，不妨来看看演出，洛可可希望你可以快乐。",
+      "source": "zh/luokeke_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 15.127,
+      "event": "play_favor_word_luokeke_sys_toplayer05",
+      "text": "大家说，真正的家人就是可以在一起互帮互助，互相疗愈的人。洛可可觉得，能让我感到温暖和安全的你，也是家人。",
+      "source": "zh/luokeke_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 洛可可的喜好.ogg",
+      "category": "日常语音",
+      "title": "洛可可的喜好",
+      "duration": 19.481,
+      "event": "play_favor_word_luokeke_sys_taste",
+      "text": "我喜欢把收集起来的物品重新改造，制作成舞台道具。它们可以在戏剧中焕发新的生机，虽然看起来不够华丽，但每一个物品背后，都曾拥有非常独特的故事，值得珍惜。",
+      "source": "zh/luokeke_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 洛可可的烦恼.ogg",
+      "category": "日常语音",
+      "title": "洛可可的烦恼",
+      "duration": 20.732,
+      "event": "play_favor_word_luokeke_sys_worry",
+      "text": "船上大扫除的时候最让人头痛。附着的藻类、打翻的污水、破损的帆布……还有每当这个时候，总有人会莫名其妙突然忙起来，找不到人影。明明良好的生活环境、表演环境也很重要，对不对！",
+      "source": "zh/luokeke_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 12.06,
+      "event": "play_favor_word_luokeke_sys_foodlike",
+      "text": "肉酱烩面好吃，大家围在一起吃的时候它会变得更加好吃，或许……饭就是要大家一起吃才香？",
+      "source": "zh/luokeke_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 10.108,
+      "event": "play_favor_word_luokeke_sys_foodhate",
+      "text": "每次看到剧团里醉倒的家伙留下一片狼藉，洛可可就想把剩下几箱没开封的剧团烈度全部倒进海里。",
+      "source": "zh/luokeke_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 27.267,
+      "event": "play_favor_word_luokeke_sys_dream",
+      "text": "我相信，自由的戏剧终将重新传遍拉古那的街头。在那一天到来之前，我想让它在剧团里一直肆意生长，让悲恸者欢笑，让失落者重燃希望，让恐惧者获得生的勇气，让我们记起，何为我们。",
+      "source": "zh/luokeke_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 21.993,
+      "event": "play_favor_word_luokeke_sys_story_obj",
+      "text": "佩洛是我最好的伙伴，它很厉害。它可以分辨物品上的独特频率，并装下我收集的所有东西，甚至还能吞噬恶意、情绪、和灵感，但请放心，它绝对不会把有毒、危险、或者有主的物品吞进肚子里的。",
+      "source": "zh/luokeke_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 22.343,
+      "event": "play_favor_word_luokeke_sys_story_exp",
+      "text": "囿于船葬滩的“海萤石”如果不及时捡回去，终会失去光芒、归于尘土。曾经困于危难的那颗小小“海萤石”被愚人剧团的众人呵护着保存了下来，如今也有足以照耀其他“海萤石”的辉光了。",
+      "source": "zh/luokeke_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于布兰特.ogg",
+      "category": "日常语音",
+      "title": "关于布兰特",
+      "duration": 30.937,
+      "event": "play_favor_word_luokeke_sys_about_bulante",
+      "text": "布兰特是这个世界上最伟大的船长。他说向别人介绍他的时候一定要这么说……不过在他的引领下，剧团确实做到了很多不可思议的事情。只要有他在，大家总是可以被激发出更大的潜力。他极具感染力的张扬恣意和坚定的自由信念，是船员们心里那根永远屹立不倒的桅杆。",
+      "source": "zh/luokeke_sys_about_bulante.ogg"
+    },
+    {
+      "file": "日常语音/14 关于珂莱塔.ogg",
+      "category": "日常语音",
+      "title": "关于珂莱塔",
+      "duration": 19.043,
+      "event": "play_favor_word_luokeke_sys_about_kelaita",
+      "text": "庞大的家族就像一艘沉重的巨轮，如果要成为掌舵人，让这艘船平稳航行下去，需要付出更多的努力。洛可可知道管理好一艘船要面对很多，所以敬佩她的能量和勇气。",
+      "source": "zh/luokeke_sys_about_kelaita.ogg"
+    },
+    {
+      "file": "日常语音/15 关于赞妮.ogg",
+      "category": "日常语音",
+      "title": "关于赞妮",
+      "duration": 11.521,
+      "event": "play_favor_word_luokeke_sys_about_zanni",
+      "text": "赞妮是洛可可心中大人应该有的样子，和她合作好轻松、好愉快、好有安全感，完全不用担心出意外……",
+      "source": "zh/luokeke_sys_about_zanni.ogg"
+    },
+    {
+      "file": "日常语音/16 关于菲比.ogg",
+      "category": "日常语音",
+      "title": "关于菲比",
+      "duration": 10.632,
+      "event": "play_favor_word_luokeke_sys_about_feibi",
+      "text": "隐海修会的人，洛可可不熟。但，她是第一个轻轻敲完箱子，佩洛没有一口咬上去的教士。",
+      "source": "zh/luokeke_sys_about_feibi.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 21.628,
+      "event": "play_favor_word_luokeke_sys_birthcele",
+      "text": "我和剧团排演了一出新戏，有时间可以来看看哦。悄悄剧透一下，你的出现是互动中不可或缺的一环，因为……我写的这场戏的真正主角是你，生日快乐！",
+      "source": "zh/luokeke_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 15.322,
+      "event": "play_favor_word_luokeke_idle_idle01",
+      "text": "表演开始。*佩洛！*",
+      "source": "zh/luokeke_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 4.415,
+      "event": "play_favor_word_luokeke_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/luokeke_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 12.718,
+      "event": "play_favor_word_luokeke_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/luokeke_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 19.823,
+      "event": "play_favor_word_luokeke_sys_introduction",
+      "text": "洛可可不只是愚人剧团的大副，还是舞台机械师和即兴喜剧演员。如果你在生活中遇到了有趣的事，可以分享给我，佩洛会把灵感吞进肚子里，我会用它们编织出新的即兴喜剧。",
+      "source": "zh/luokeke_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 5.549,
+      "event": "play_favor_word_luokeke_sys_gacha",
+      "text": "世界是个舞台，你我都是演员。",
+      "source": "zh/luokeke_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.923,
+      "event": "play_favor_word_luokeke_sys_jointeam_01",
+      "text": "佩洛肚皮空空，灵感快来快来。",
+      "source": "zh/luokeke_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 6.29,
+      "event": "play_favor_word_luokeke_sys_jointeam_02",
+      "text": "旋风制造机、空间转换灯……洛可可有很多道具可以帮忙。",
+      "source": "zh/luokeke_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.325,
+      "event": "play_favor_word_luokeke_sys_jointeam_03",
+      "text": "该笑一笑咯。",
+      "source": "zh/luokeke_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 5.927,
+      "event": "play_favor_word_luokeke_sys_rankup01",
+      "text": "佩洛说，它很开心，它想给你跳一段欢快的舞。",
+      "source": "zh/luokeke_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 6.186,
+      "event": "play_favor_word_luokeke_sys_rankup02",
+      "text": "佩洛说，它现在非常强大，可以一拳打倒一百个敌人了。",
+      "source": "zh/luokeke_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 6.549,
+      "event": "play_favor_word_luokeke_sys_rankup03",
+      "text": "佩洛说，它更喜欢你了，它感觉自己的力量和信心在膨胀。",
+      "source": "zh/luokeke_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 4.773,
+      "event": "play_favor_word_luokeke_sys_rankup04",
+      "text": "佩洛说，它终于有能力保护好所有人了。",
+      "source": "zh/luokeke_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 18.388,
+      "event": "play_favor_word_luokeke_sys_rankup05",
+      "text": "佩洛说，它很高兴自己能成长为今天的样子，这都要多谢你……咳，对不起，其实，佩洛一直什么都没说，这些话，都是洛可可想说的。",
+      "source": "zh/luokeke_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻.ogg",
+      "category": "战斗语音",
+      "title": "普攻",
+      "duration": 0.865,
+      "event": "play_favor_word_luokeke_atk_atk04_01",
+      "text": "*佩洛！*",
+      "source": "zh/luokeke_atk_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击.ogg",
+      "category": "战斗语音",
+      "title": "重击",
+      "duration": 0.813,
+      "event": "play_favor_word_luokeke_atk_heavyatk_success_03",
+      "text": "惊喜道具。",
+      "source": "zh/luokeke_atk_heavyatk_success_03.ogg"
+    },
+    {
+      "file": "战斗语音/03 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 0.473,
+      "event": "play_favor_word_luokeke_atk_fallingatk02",
+      "text": "接受。",
+      "source": "zh/luokeke_atk_fallingatk02.ogg"
+    },
+    {
+      "file": "战斗语音/04 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 0.508,
+      "event": "play_favor_word_luokeke_atk_fallingatk03",
+      "text": "增加。",
+      "source": "zh/luokeke_atk_fallingatk03.ogg"
+    },
+    {
+      "file": "战斗语音/05 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 0.756,
+      "event": "play_favor_word_luokeke_atk_fallingatk04",
+      "text": "别提问。",
+      "source": "zh/luokeke_atk_fallingatk04.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.389,
+      "event": "play_favor_word_luokeke_skill_skill01_01",
+      "text": "戏剧风暴。\n*佩——洛——*",
+      "source": "zh/luokeke_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.479,
+      "event": "play_favor_word_luokeke_skill_skill01_02",
+      "text": "旋风制造机。\n*呼——呼——*",
+      "source": "zh/luokeke_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.227,
+      "event": "play_favor_word_luokeke_skill_skill01_03",
+      "text": "佩洛加油。\n*哈啊——*",
+      "source": "zh/luokeke_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.819,
+      "event": "play_favor_word_luokeke_burst_burst01_01",
+      "text": "舞台无处不在。\n*佩洛！哼！*",
+      "source": "zh/luokeke_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.84,
+      "event": "play_favor_word_luokeke_burst_burst01_02",
+      "text": "互动时间到。\n*佩洛！吼！*",
+      "source": "zh/luokeke_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.12,
+      "event": "play_favor_word_luokeke_burst_burst01_03",
+      "text": "现在是即兴发挥咯。\n*佩洛！佩洛！*",
+      "source": "zh/luokeke_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 0.741,
+      "event": "play_favor_word_luokeke_skill_qte",
+      "text": "空中动作。",
+      "source": "zh/luokeke_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/13 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.642,
+      "event": "play_favor_word_luokeke_com_behitfly_02",
+      "text": "气氛不能掉。",
+      "source": "zh/luokeke_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.432,
+      "event": "play_favor_word_luokeke_com_behitfly_03",
+      "text": "必要的戏剧冲突。",
+      "source": "zh/luokeke_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.178,
+      "event": "play_favor_word_luokeke_com_hpdown01",
+      "text": "意外的剧情。",
+      "source": "zh/luokeke_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/16 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.106,
+      "event": "play_favor_word_luokeke_com_hpdown02",
+      "text": "转折桥段。",
+      "source": "zh/luokeke_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/17 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 0.908,
+      "event": "play_favor_word_luokeke_com_hpdown03",
+      "text": "该翻番了。",
+      "source": "zh/luokeke_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/18 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 1.757,
+      "event": "play_favor_word_luokeke_com_die_01",
+      "text": "要回归幕后了。",
+      "source": "zh/luokeke_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.425,
+      "event": "play_favor_word_luokeke_com_die_02",
+      "text": "表演中止。",
+      "source": "zh/luokeke_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 1.767,
+      "event": "play_favor_word_luokeke_com_die_03",
+      "text": "灵感枯竭。",
+      "source": "zh/luokeke_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.941,
+      "event": "play_favor_word_luokeke_skill_hxsummon",
+      "text": "来助演吧。",
+      "source": "zh/luokeke_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/22 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.924,
+      "event": "play_favor_word_luokeke_skill_hxchange",
+      "text": "暖场游戏。",
+      "source": "zh/luokeke_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/23 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.197,
+      "event": "play_favor_word_luokeke_com_engage",
+      "text": "即兴开场。",
+      "source": "zh/luokeke_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/24 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.667,
+      "event": "play_favor_word_luokeke_com_scan",
+      "text": "好像找到了什么。",
+      "source": "zh/luokeke_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/25 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.173,
+      "event": "play_favor_word_luokeke_com_openbox_01",
+      "text": "嗯，一定会有用的。",
+      "source": "zh/luokeke_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.052,
+      "event": "play_favor_word_luokeke_com_openbox_02",
+      "text": "佩洛，这个不能吃。",
+      "source": "zh/luokeke_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.43,
+      "event": "play_favor_word_luokeke_com_openbox_03",
+      "text": "是闪闪发光的东西。",
+      "source": "zh/luokeke_com_openbox_03.ogg"
+    }
+  ]
+}

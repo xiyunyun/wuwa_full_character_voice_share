@@ -1,0 +1,671 @@
+{
+  "id": "qiuyuan",
+  "name": "仇远",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "0500fe2e4bdd",
+  "updatedAt": "2026-12-09T07:52:02.968Z",
+  "counts": {
+    "daily": 31,
+    "battle": 42
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 22.773,
+      "event": "play_favor_word_qiuyuan_sys_toplayer01",
+      "text": "明庭的耳目遍布天下，今州战事一起，没过半个时辰，你的详细情况就传到了明庭内参的瑝览类书里，转交给我的卷宗里，也同样记着你的事。你问我怎么看？四个字，智能朗读。",
+      "source": "zh/qiuyuan_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 25.588,
+      "event": "play_favor_word_qiuyuan_sys_toplayer02",
+      "text": "纪纲所系，即便兰芝当道，也不得不锄。镇抚司的差事，远没有那么单纯。梁先生还在的时候，我们做的事，也都是为了明庭，为了瑝珑。只是现在，时过境迁，物是人非……",
+      "source": "zh/qiuyuan_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 33.26,
+      "event": "play_favor_word_qiuyuan_sys_toplayer03",
+      "text": "我虽不能视物，但透过我心中的双眼，我能看到那被称为人心的东西。骄横，仇恨，杀意，愉悦……这些东西都会在我眼中化为不同颜色的人影。但我看不透你，你很特别。或许就和她说的一样吧，你，是你原本的样子。",
+      "source": "zh/qiuyuan_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 15.486,
+      "event": "play_favor_word_qiuyuan_sys_toplayer04",
+      "text": "这十几年来，我还未尝一败。双眼失明不会影响我的剑术，反倒是让我能将一切都倾注在一把剑上……真想和你比上一比。",
+      "source": "zh/qiuyuan_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 31.371,
+      "event": "play_favor_word_qiuyuan_sys_toplayer05",
+      "text": "过去，我只是为自己而挥剑，后来，我又成了恩人手中的剑，明庭手中的剑，现在，我又只是一把无处安放的剑罢了……我虽看不见你，可我能感知得到你心中的道。等你需要挥剑的时候，就让我来吧，那种信念，正值得我为之出鞘。",
+      "source": "zh/qiuyuan_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 仇远的喜好.ogg",
+      "category": "日常语音",
+      "title": "仇远的喜好",
+      "duration": 20.285,
+      "event": "play_favor_word_qiuyuan_sys_taste",
+      "text": "从前在张先生门下寄居的那几年，我负责给他的病人们做饭。虚实寒热，各有不同。除了这些偏清淡的饮食之外，重州的小菜我也略懂一点，不过重州风味大多偏于辛辣，不知合不合你的口味。",
+      "source": "zh/qiuyuan_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 仇远的烦恼.ogg",
+      "category": "日常语音",
+      "title": "仇远的烦恼",
+      "duration": 38.453,
+      "event": "play_favor_word_qiuyuan_sys_worry",
+      "text": "镇抚司办案的时候，都会拿到一张名单，什么人该杀，什么人该抓，都在这张名单上。现如今属于我的这份名单上，只有两个名字……杀害恩公的残星会，还有哥舒临。杀人偿命，欠债还钱，这是天经地义的事。我这把剑，只能也必须由他们的血洗净，而在那一天到来之前，我永远不会停下。",
+      "source": "zh/qiuyuan_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 23.021,
+      "event": "play_favor_word_qiuyuan_sys_foodlike",
+      "text": "很久之前，在越州办案之后又要日夜兼程赶回明庭。我还记得那个回到明庭的晚上，饥肠辘辘，满身风尘，坐在一家路边馆子里，一碗白饭，一壶酒，一盘烧肉。再也没有什么赶得上这样一顿饭了。",
+      "source": "zh/qiuyuan_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 14.2,
+      "event": "play_favor_word_qiuyuan_sys_foodhate",
+      "text": "明庭有一种……很微妙的饮品，它有点绿，又有点灰，闻起来有一股非常特殊的味道。相信我，你不会想要试试它的味道的……",
+      "source": "zh/qiuyuan_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 27.264,
+      "event": "play_favor_word_qiuyuan_sys_dream",
+      "text": "理想，愿望，这些词离我都太远了。每晚入睡的时候，连明天能不能醒来都不知道，谈什么理想和愿望。但我只知道，我不能死，我还有仇要报，还有事要做。至于报了仇，还了恩之后的事……听天由命吧。",
+      "source": "zh/qiuyuan_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 30.061,
+      "event": "play_favor_word_qiuyuan_sys_storyobj",
+      "text": "这壶里装的可不是酒，而是药。还在重州时，我受过重伤，是张先生下猛药救了我一命。从此落下个病根，必须用这种特殊的药才能引出我心中的双眼，使出全力，却也会因此陷入迷狂。不过，大多数人都不值得我拔剑，光是这根竹枝就足够了。",
+      "source": "zh/qiuyuan_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 12.757,
+      "event": "play_favor_word_qiuyuan_sys_storyexp",
+      "text": "我的过去？哎……你若是真的想听，倒也无妨，只是要是说起来的话，还得一炉好酒才行。",
+      "source": "zh/qiuyuan_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于散华.ogg",
+      "category": "日常语音",
+      "title": "关于散华",
+      "duration": 24.141,
+      "event": "play_favor_word_qiuyuan_sys_about_sanhua",
+      "text": "我之前只在师父那里听说过，父上更远曾有一支族人从重州离开远赴边关生活，她大约就是这一支的后辈。她也是个只知挥剑的人，不过她如今似乎从那今州的令尹身上，找到了挥剑的意义，倒也是一件好事。",
+      "source": "zh/qiuyuan_sys_about_sanhua.ogg"
+    },
+    {
+      "file": "日常语音/14 关于长离.ogg",
+      "category": "日常语音",
+      "title": "关于长离",
+      "duration": 26.525,
+      "event": "play_favor_word_qiuyuan_sys_about_changli",
+      "text": "从前在明庭，我们这些当差的，平日里没什么机会能接触这样的高官，当然，他们也不愿意见到我们，毕竟见到我们可就没什么好事。说起这位长史，以她的能力，我只知道她从明庭离开之后，她的那个缺，没有任何人能补得上。",
+      "source": "zh/qiuyuan_sys_about_changli.ogg"
+    },
+    {
+      "file": "日常语音/15 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 20.336,
+      "event": "play_favor_word_qiuyuan_sys_about_jiyan",
+      "text": "瑝珑六州一庭，军策府治下各州军队之中，堪为将军能当大任却又年纪轻轻的，大约只有他一人而已。不过我听说，他出任夜归将军之前是一位医生……也对，都是救人。",
+      "source": "zh/qiuyuan_sys_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/16 关于伤痕.ogg",
+      "category": "日常语音",
+      "title": "关于伤痕",
+      "duration": 26.878,
+      "event": "play_favor_word_qiuyuan_sys_about_shanghen",
+      "text": "我也只在卷宗上看到过他的事，若不是他的那些同伴掩护他逃脱，他在我手下活不过三个回合。明庭似乎对他没什么兴趣，还是按着残星会案犯的态度对待他，倒是今州地方对他恨之入骨，谁叫他在今州犯下那么一场事，找死。",
+      "source": "zh/qiuyuan_sys_about_shanghen.ogg"
+    },
+    {
+      "file": "日常语音/17 关于自己.ogg",
+      "category": "日常语音",
+      "title": "关于自己",
+      "duration": 22.602,
+      "event": "play_favor_word_qiuyuan_sys_about_ziji",
+      "text": "很多人想杀我，是因为他们想要杀死过去的真相，为此他们不惜杀掉那些曾经和我有关的人，只为了掩埋那桩案子……越少人知道我的事，无论是对他们还是对于我自己，都是一件好事。",
+      "source": "zh/qiuyuan_sys_about_ziji.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 20.389,
+      "event": "play_favor_word_qiuyuan_sys_birthcele",
+      "text": "生日快乐。以后的路还长着，你身边定还会聚集更多的人和你一同走下去。天地一逆旅，或许我也只是你旅程中的过客而已，不过今天这样的日子，就请容我暂且栖身吧。",
+      "source": "zh/qiuyuan_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 9.527,
+      "event": "play_favor_word_qiuyuan_idle_idle01",
+      "text": "（语气词）",
+      "source": "zh/qiuyuan_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 10.467,
+      "event": "play_favor_word_qiuyuan_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/qiuyuan_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 1.212,
+      "event": "play_favor_word_qiuyuan_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/qiuyuan_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 6.724,
+      "event": "play_favor_word_qiuyuan_sys_introduction",
+      "text": "仇远，只把我当做一把剑就好，至于你要怎么用，我不会多问。",
+      "source": "zh/qiuyuan_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 10.769,
+      "event": "play_favor_word_qiuyuan_sys_gacha",
+      "text": "给我一个名字，剩下的事，我来做。",
+      "source": "zh/qiuyuan_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.374,
+      "event": "play_favor_word_qiuyuan_sys_jointeam_01",
+      "text": "养剑千日，用剑一时。",
+      "source": "zh/qiuyuan_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 0.6,
+      "event": "play_favor_word_qiuyuan_sys_jointeam_02",
+      "text": "开始吧。",
+      "source": "zh/qiuyuan_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.85,
+      "event": "play_favor_word_qiuyuan_sys_jointeam_03",
+      "text": "把最危险的地方留给我。",
+      "source": "zh/qiuyuan_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 6.097,
+      "event": "play_favor_word_qiuyuan_sys_rankup01",
+      "text": "心中澄澈，剑下无痕，看来你已经领悟这其中的门道了。",
+      "source": "zh/qiuyuan_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 2.72,
+      "event": "play_favor_word_qiuyuan_sys_rankup02",
+      "text": "知遇之恩为再造之恩。",
+      "source": "zh/qiuyuan_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 13.064,
+      "event": "play_favor_word_qiuyuan_sys_rankup03",
+      "text": "磨剑要用顽石，用甲胄，用刀剑，用生命，哪怕折断碎裂……剑也必须锋利。",
+      "source": "zh/qiuyuan_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 8.123,
+      "event": "play_favor_word_qiuyuan_sys_rankup04",
+      "text": "既然如此，何不再寻二三强敌，厮杀痛快，以试你手中新磨宝剑，锋利如何？",
+      "source": "zh/qiuyuan_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 25.86,
+      "event": "play_favor_word_qiuyuan_sys_rankup05",
+      "text": "年轻的时候，只想着如何让自己的剑更锋利，那时手上的剑，无比轻松。到了现在，牵着的人，牵着的事，越来越多，手上的剑也越来越重。这无关剑术，但是真的……很奇怪。",
+      "source": "zh/qiuyuan_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 1.091,
+      "event": "play_favor_word_qiuyuan_atk_atk03_01",
+      "text": "杯汝来前。",
+      "source": "zh/qiuyuan_atk_atk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.993,
+      "event": "play_favor_word_qiuyuan_atk_atk03_02",
+      "text": "挥之即去。",
+      "source": "zh/qiuyuan_atk_atk03_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 1.032,
+      "event": "play_favor_word_qiuyuan_atk_atk03_03",
+      "text": "招则须来。",
+      "source": "zh/qiuyuan_atk_atk03_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 4.1,
+      "event": "play_favor_word_qiuyuan_atk_atk02_pro_01",
+      "text": "移星易宿。",
+      "source": "zh/qiuyuan_atk_atk02_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.348,
+      "event": "play_favor_word_qiuyuan_atk_heavyatk02_pro_01",
+      "text": "落。",
+      "source": "zh/qiuyuan_atk_heavyatk02_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.677,
+      "event": "play_favor_word_qiuyuan_atk_heavyatk03_pro_01",
+      "text": "决。",
+      "source": "zh/qiuyuan_atk_heavyatk03_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 1.165,
+      "event": "play_favor_word_qiuyuan_atk_heavyatk03_pro_02",
+      "text": "势如破竹。",
+      "source": "zh/qiuyuan_atk_heavyatk03_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.253,
+      "event": "play_favor_word_qiuyuan_skill_skill01_01",
+      "text": "过。",
+      "source": "zh/qiuyuan_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.03,
+      "event": "play_favor_word_qiuyuan_skill_skill01_02",
+      "text": "风声正利。",
+      "source": "zh/qiuyuan_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.938,
+      "event": "play_favor_word_qiuyuan_skill_skill02_01",
+      "text": "我听到你了。",
+      "source": "zh/qiuyuan_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.112,
+      "event": "play_favor_word_qiuyuan_skill_skill03_sp_02",
+      "text": "剑及履及。",
+      "source": "zh/qiuyuan_skill_skill03_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.485,
+      "event": "play_favor_word_qiuyuan_skill_skill01_sp_01",
+      "text": "起。",
+      "source": "zh/qiuyuan_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.45,
+      "event": "play_favor_word_qiuyuan_skill_skill01_sp_02",
+      "text": "斩。",
+      "source": "zh/qiuyuan_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 0.794,
+      "event": "play_favor_word_qiuyuan_skill_skill01_sp_03",
+      "text": "无处可逃。",
+      "source": "zh/qiuyuan_skill_skill01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 0.927,
+      "event": "play_favor_word_qiuyuan_skill_skill03_sp_01",
+      "text": "掩以修竿。",
+      "source": "zh/qiuyuan_skill_skill03_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 0.813,
+      "event": "play_favor_word_qiuyuan_skill_skill04_sp_01",
+      "text": "找到你了。",
+      "source": "zh/qiuyuan_skill_skill04_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·十.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十",
+      "duration": 1.008,
+      "event": "play_favor_word_qiuyuan_skill_skill04_sp_02",
+      "text": "束手就擒。",
+      "source": "zh/qiuyuan_skill_skill04_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.041,
+      "event": "play_favor_word_qiuyuan_burst_burst01_01",
+      "text": "你的性命，我收下了。",
+      "source": "zh/qiuyuan_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.208,
+      "event": "play_favor_word_qiuyuan_burst_burst01_02",
+      "text": "大命已至，决不待时。",
+      "source": "zh/qiuyuan_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.959,
+      "event": "play_favor_word_qiuyuan_burst_burst01_03",
+      "text": "一斩，足矣。",
+      "source": "zh/qiuyuan_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.013,
+      "event": "play_favor_word_qiuyuan_skill_qte",
+      "text": "藏锋于竹。",
+      "source": "zh/qiuyuan_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/22 极限闪避.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避",
+      "duration": 0.564,
+      "event": "play_favor_word_qiuyuan_com_limitdodge_01",
+      "text": "太慢了。",
+      "source": "zh/qiuyuan_com_limitdodge_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 逆势回击.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击",
+      "duration": 0.75,
+      "event": "play_favor_word_qiuyuan_com_parry_01",
+      "text": "破绽百出。",
+      "source": "zh/qiuyuan_com_parry_01.ogg"
+    },
+    {
+      "file": "战斗语音/24 闪避反击.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击",
+      "duration": 0.392,
+      "event": "play_favor_word_qiuyuan_atk_dodgeatk_01",
+      "text": "破。",
+      "source": "zh/qiuyuan_atk_dodgeatk_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.655,
+      "event": "play_favor_word_qiuyuan_com_behitfly_01",
+      "text": "我听错了？",
+      "source": "zh/qiuyuan_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.888,
+      "event": "play_favor_word_qiuyuan_com_behitfly_02",
+      "text": "以退为进。",
+      "source": "zh/qiuyuan_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.859,
+      "event": "play_favor_word_qiuyuan_com_hpdown01",
+      "text": "小伤而已，无妨。",
+      "source": "zh/qiuyuan_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.045,
+      "event": "play_favor_word_qiuyuan_com_hpdown02",
+      "text": "有点意思。",
+      "source": "zh/qiuyuan_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.256,
+      "event": "play_favor_word_qiuyuan_com_hpdown03",
+      "text": "舍身佯攻，亦须有度。",
+      "source": "zh/qiuyuan_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.927,
+      "event": "play_favor_word_qiuyuan_com_die_01",
+      "text": "知遇之恩，来世……再报。",
+      "source": "zh/qiuyuan_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.69,
+      "event": "play_favor_word_qiuyuan_com_die_02",
+      "text": "风……停了。",
+      "source": "zh/qiuyuan_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.074,
+      "event": "play_favor_word_qiuyuan_com_die_03",
+      "text": "眼前只有……黑暗。",
+      "source": "zh/qiuyuan_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/33 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.85,
+      "event": "play_favor_word_qiuyuan_com_hxsummon",
+      "text": "且看此剑。",
+      "source": "zh/qiuyuan_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.812,
+      "event": "play_favor_word_qiuyuan_com_hxchange",
+      "text": "变而有常。",
+      "source": "zh/qiuyuan_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/35 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.14,
+      "event": "play_favor_word_qiuyuan_com_engage",
+      "text": "此地不可久留。",
+      "source": "zh/qiuyuan_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/36 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.751,
+      "event": "play_favor_word_qiuyuan_com_fly_01",
+      "text": "乘风而行。",
+      "source": "zh/qiuyuan_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.731,
+      "event": "play_favor_word_qiuyuan_com_scan",
+      "text": "我听到了。",
+      "source": "zh/qiuyuan_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/38 冲刺·一.ogg",
+      "category": "战斗语音",
+      "title": "冲刺·一",
+      "duration": 0.372,
+      "event": "play_favor_word_qiuyuan_com_dash_01",
+      "text": "走吧。",
+      "source": "zh/qiuyuan_com_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/39 冲刺·二.ogg",
+      "category": "战斗语音",
+      "title": "冲刺·二",
+      "duration": 0.663,
+      "event": "play_favor_word_qiuyuan_com_accelerate",
+      "text": "跟得上吗？",
+      "source": "zh/qiuyuan_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 0.974,
+      "event": "play_favor_word_qiuyuan_com_openbox_01",
+      "text": "这个留给你吧。",
+      "source": "zh/qiuyuan_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 0.434,
+      "event": "play_favor_word_qiuyuan_com_openbox_02",
+      "text": "也好。",
+      "source": "zh/qiuyuan_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/42 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 0.883,
+      "event": "play_favor_word_qiuyuan_com_openbox_03",
+      "text": "那我就收下了。",
+      "source": "zh/qiuyuan_com_openbox_03.ogg"
+    }
+  ]
+}

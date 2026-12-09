@@ -1,0 +1,680 @@
+{
+  "id": "jingran",
+  "name": "景燃",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "176fc0145893",
+  "updatedAt": "2026-12-09T07:52:01.680Z",
+  "counts": {
+    "daily": 32,
+    "battle": 42
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 44.559,
+      "event": "play_favor_word_jingran_sys_toplayer01",
+      "text": "跟你讲件有意思的事——上回我去汇珍坊淘货，看见有人捏着本《寻幽记》四处问——“鬼猫挈灯是不是真干过这行”？我就顺嘴回了句纯属虚构，当不得真。结果那人非但不信，还当场翻着书跟我掰扯，说什么写得太真了，绝对不是编的。然后就开始滔滔不绝地讲里头那些奇闻诡事，讲得是风生水起，绘声绘色，我居然也不知不觉听得入了神……你笑什么？那人说得比写出来的还精彩，我是真被讲进去了。要是你也觉得好玩，不如我复述一遍给你听？",
+      "source": "zh/jingran_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 31.611,
+      "event": "play_favor_word_jingran_sys_toplayer02",
+      "text": "你问为什么写书？哎……其实一开始压根没想过会有这么多人看。那会儿常下蜃境，回来时总能撞见巷口有几个小孩儿在等我，眼巴巴地想听新鲜事。我就顺嘴编些话给他们听，什么古井自个儿冒水啦，纸人半夜走路啦……结果呢，讲着讲着倒被缠上了，那就干脆写下来吧——谁想翻就翻，总好过我每回出门都被堵在巷口。",
+      "source": "zh/jingran_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 36.963,
+      "event": "play_favor_word_jingran_sys_toplayer03",
+      "text": "当然，听得最多的该是我身边这只倒霉猫了——不爱听也得听着，既然拿了我的寿数，陪我说几句话也是应当吧？我知道它在慢慢耗着我的性命，但没关系，我不要日升日落的轮回，我要的是每一天都足够滚烫的日子，要么光芒万丈，要么魄散魂飞，谁稀罕那不死不活的所谓“长久”？这样的人生，才值得我打起点兴趣。",
+      "source": "zh/jingran_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 48.473,
+      "event": "play_favor_word_jingran_sys_toplayer04",
+      "text": "这些年我一直独来独往，毕竟寻幽入境这种事，向来是孤身叩门，不回头，也不等人，无牵无挂方可前行。再到后来我只身潜进琢钧堂，胸腔里翻来覆去烧着的，也不过“血债血偿”四个字，其余一切都无关紧要。\n我向来觉得只身一人没什么不好，轻省，也不用顾忌谁，可这次与你并肩一战后，倒让我久违地产生了些新的想法：往后若再入蜃境，身边要是能有你这样的人同行……想来这一行总不会无聊。",
+      "source": "zh/jingran_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 52.556,
+      "event": "play_favor_word_jingran_sys_toplayer05",
+      "text": "这一路走来，我见过很多人，也见过很多选择。有人向上求光，也有像我这样的，从一开始便习惯向下入暗。你是天上那位来救世的，我不是，我是要往下走的。只是这次相逢，我从你身上看见了许多从前想都不曾想过的东西，也算是……受益良多。就像之前说的，除家人外，我本没什么留恋的，但是遇到了你，便觉得这世上好像也并非是全然无趣的。\n所以——多谢了。下回再见时，我会给你带点地底下的新鲜玩意儿的。",
+      "source": "zh/jingran_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 景燃的喜好.ogg",
+      "category": "日常语音",
+      "title": "景燃的喜好",
+      "duration": 24.932,
+      "event": "play_favor_word_jingran_sys_taste",
+      "text": "感兴趣的事？当然是下蜃境。托这双眼睛的福，进蜃境后那些平日潜藏的频率都一览无遗，什么旧时沉器、无名古卷，上面附着的频率逮着我就想说话，聒噪得我脑袋发疼。不过嘛，偶尔也能从它们嘴里听到些活人一辈子碰不上的奇事，算是……赚了吧。",
+      "source": "zh/jingran_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 景燃的烦恼.ogg",
+      "category": "日常语音",
+      "title": "景燃的烦恼",
+      "duration": 24.936,
+      "event": "play_favor_word_jingran_sys_worry",
+      "text": "烦恼的事吗……唉，作息昼夜颠倒这个能算一件吧？写书全靠夜里的灵感，蜃境也大多是入夜后才好去，一来二去，就养成习惯了。白天偶尔有人来找，我趴桌上眯着，被敲醒还以为又见鬼了。说白了还是得怪夜晚不够长。",
+      "source": "zh/jingran_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 24.026,
+      "event": "play_favor_word_jingran_sys_foodlike",
+      "text": "硬要说的话……甜食吧，主要是师娘做的发糕倒还不错，刚出笼、还带点热气的白软糕胚，上面撒着红绿青红丝，咬下去是那种干净的甜香……说着说着倒有点……啧，还真有点想了。你下次一定得来尝尝，师娘可念了好久了，总说要好好招待你一回。",
+      "source": "zh/jingran_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 12.498,
+      "event": "play_favor_word_jingran_sys_foodhate",
+      "text": "……其实我对大部分吃食都没什么耐心。要说最讨厌的还是牛奶，一喝就肚子痛……太酸的也不行，苦味的当然更不行——又不是在喝药。",
+      "source": "zh/jingran_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 47.817,
+      "event": "play_favor_word_jingran_sys_dream",
+      "text": "木禺既死，大仇已报，我也只能暂时回归无所事事的日子了。寻幽客还是寻幽客，路照走，蜃境照进，等空下来时也终于又能坐回去写点字，这阵子上街时总听见有人念叨《寻幽记》怎么还不更新，听得我都有点如芒在背……\n等写完新一回，我会继续追查木禺背后的事。这玄方城内的桩桩件件想必也不是他凭一己之力便能促成，背后到底藏着些怎样的势力——我倒是想逐一看看，逐一把他们……粉身碎骨。",
+      "source": "zh/jingran_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 40.67,
+      "event": "play_favor_word_jingran_sys_storyobj",
+      "text": "这枚玉佩，是我父母留下的。其实我已经记不太清他们的模样了，只记得小时候每年我生辰时，他们总会带我去山上的庙里祈福，那时庙里总是香烟袅袅，虽是冬日却总是阳光甚好，他们无比虔诚地将这枚写着我名字的玉佩奉在台前。如今，我早已不信什么神佛天命，留在记忆中的也不是那些求来的签与愿，而是当时雪后初霁的日光……还有他们牵着我往山上走时的背影。",
+      "source": "zh/jingran_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 32.311,
+      "event": "play_favor_word_jingran_sys_storyexp",
+      "text": "是对我这“异相瞳”感兴趣么？……左边这只绿色的，是眼睛原本的颜色，右眼则是觉醒共鸣能力之后才变成的金色，最开始还看不习惯，不过后来发现能由此瞧见那些不干净的离散频率，有点像人们口中的阴阳眼。这么说来……你的眼睛也是金色的。感觉你的金色和旁人的不太一样，在你身上……就挺相称的。",
+      "source": "zh/jingran_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于穗穗.ogg",
+      "category": "日常语音",
+      "title": "关于穗穗",
+      "duration": 30.616,
+      "event": "play_favor_word_jingran_sys_about_suisui",
+      "text": "大名鼎鼎的「重明折花」女士……行事利落，头脑清明，待人接物亦是八面玲珑。听说昭明商会在她主持之下日益兴盛，更有各州乃至瑝珑之外的奇珍古物，都在其中流转往来——这倒让我有些在意。我见过不少埋没的古物残器，若真有人能将这些散落之物一一收拢，再重新送入人间流转……倒也算是本事。",
+      "source": "zh/jingran_sys_about_suisui.ogg"
+    },
+    {
+      "file": "日常语音/14 关于清宵.ogg",
+      "category": "日常语音",
+      "title": "关于清宵",
+      "duration": 33.345,
+      "event": "play_favor_word_jingran_sys_about_qingxiao",
+      "text": "据说，多年前有个小女孩慕名上山找仙人，却半路撞上了残象。她慌不择路，跌落山崖，结果却被一柄破空而来的飞剑所救。那个小女孩嘛，后来成了我师娘。哎，这故事我小时候听我师娘讲了不下十次，我从没信过，直到那日望见一人一剑掠过长空……玄方地界虽没有真神仙，却有镇玄司骑。",
+      "source": "zh/jingran_sys_about_qingxiao.ogg"
+    },
+    {
+      "file": "日常语音/15 关于木禺.ogg",
+      "category": "日常语音",
+      "title": "关于木禺",
+      "duration": 22.059,
+      "event": "play_favor_word_jingran_sys_about_muyu",
+      "text": "一介昏聩之徒罢了。为了那点可笑的执念罔顾人命，将生死视作儿戏，当初就该把他拖到那些枉死之人……还有我父母的坟前，叫他磕到头破血流为止——真可惜，死得太便宜他了。",
+      "source": "zh/jingran_sys_about_muyu.ogg"
+    },
+    {
+      "file": "日常语音/16 关于师父.ogg",
+      "category": "日常语音",
+      "title": "关于师父",
+      "duration": 46.283,
+      "event": "play_favor_word_jingran_sys_about_shifu",
+      "text": "一生穿行于蜃境中的人，最后也长眠于倾塌的蜃境里。那老头子若还在，大概也会点点头，说这就是寻幽客该有的归处——他一早就这样教过我。我曾与他为一些罕见古物在蜃境中大打出手，也曾在性命攸关之刻被他救于水火。旁人听了，大约只会说一句命数如此，可我——当然是不信什么命的。他没走完的路，自有我替他接着走下去，我会走得很远很远……绝不回头。",
+      "source": "zh/jingran_sys_about_shifu.ogg"
+    },
+    {
+      "file": "日常语音/17 关于仇远.ogg",
+      "category": "日常语音",
+      "title": "关于仇远",
+      "duration": 33.863,
+      "event": "play_favor_word_jingran_sys_about_qiuyuan",
+      "text": "我俩师父算是旧识，我小时候可没少听那老头子提起他，说什么“年纪轻轻，剑已经快得不像话”，听得我那阵子天天惦记着要找他比一场。只是后来，师父渐渐不提了，我再追问时还要被师父呵斥。这回于玄方城匆匆一面，倒是懂了师父当初那些话的意思——此人像一把久未出鞘……却仍在暗处微微鸣动的剑。",
+      "source": "zh/jingran_sys_about_qiuyuan.ogg"
+    },
+    {
+      "file": "日常语音/18 关于山猫.ogg",
+      "category": "日常语音",
+      "title": "关于山猫",
+      "duration": 21.552,
+      "event": "play_favor_word_jingran_sys_about_shanmao",
+      "text": "噢你说汤团子……哈哈，对，就被关在灯里的那只山猫。叫它什么全由着我当下的心情来，之前还叫过佚名呢，看它不爽得嗷嗷叫挺解闷的。别看它看着服帖，当初收它进来可是费了我好一番功夫。",
+      "source": "zh/jingran_sys_about_shanmao.ogg"
+    },
+    {
+      "file": "日常语音/19 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 38.67,
+      "event": "play_favor_word_jingran_sys_birthcele",
+      "text": "生辰快乐，{PlayerName}。我自己不爱过这一天，不过师娘和小师妹喜欢热闹，她们生辰的时候，总要我替她们折腾一番，挂灯、买点心、准备长寿面……这些事做得多了，也算熟门熟路，交给我操办就行。\n我这人你知道的，不烧香不叩首不求神佛，所以自然没法替人去求什么福运平安。但既是你，好像也用不着求什么，没什么是你做不到的。\n今天，就安心当寿星吧。其余的全部交给我。",
+      "source": "zh/jingran_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 30.748,
+      "event": "play_favor_word_jingran_idle_idle01_01",
+      "text": "《寻幽记》第一百四十六回：只见房内蛛丝满布，尘絮如雪，唯有一烛幽幽燃于案上。窗外隐现一人影，其色惨绿，恍若鬼魅……",
+      "source": "zh/jingran_idle_idle01_01.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 32.595,
+      "event": "play_favor_word_jingran_idle_idle01_02",
+      "text": "《寻幽记》第一百四十八回：地宫内鬼影憧憧，腐气浸骨。回首觑时，惊觉身后之人竟已化作一尊泥偶，唇边犹挂一丝诡笑……",
+      "source": "zh/jingran_idle_idle01_02.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 27.221,
+      "event": "play_favor_word_jingran_idle_idle03",
+      "text": "唔……红油透亮，卖相不错。……想尝尝？……抢不到那不能怪我咯。\n……啧，吃不了辣还逞什么能？滚进来。",
+      "source": "zh/jingran_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/23 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 13.334,
+      "event": "play_favor_word_jingran_sys_introduction",
+      "text": "景燃，寻幽客。行于阴阳未判之处，踏遍祸福未卜之途，借阴路而行，自也向死地而生。",
+      "source": "zh/jingran_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/24 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 15.1,
+      "event": "play_favor_word_jingran_sys_gacha",
+      "text": "阴鬼皆伏……何惮虚妄。",
+      "source": "zh/jingran_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 0.979,
+      "event": "play_favor_word_jingran_sys_jointeam_01",
+      "text": "终于轮到我了？",
+      "source": "zh/jingran_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.672,
+      "event": "play_favor_word_jingran_sys_jointeam_02",
+      "text": "要赌命么？自是奉陪。",
+      "source": "zh/jingran_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.787,
+      "event": "play_favor_word_jingran_sys_jointeam_03",
+      "text": "冥途大开……求之不得。",
+      "source": "zh/jingran_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 10.65,
+      "event": "play_favor_word_jingran_sys_rankup01",
+      "text": "阴炁缠身众鬼随行，听着确实是桩烦人事，但熟悉后，觉得这样也不错。反正如今都已供我驱使了。",
+      "source": "zh/jingran_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 9.638,
+      "event": "play_favor_word_jingran_sys_rankup02",
+      "text": "命灯里燃着的火，是从我身上借出去的。不必觉得可惜，我的命自是只烧不省。",
+      "source": "zh/jingran_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 28.686,
+      "event": "play_favor_word_jingran_sys_rankup03",
+      "text": "眼睛……有些灼烫，有些从前看不明晰的东西，如今也慢慢显现了。夜里走路的时候，巷口的风，墙后的影子，地底下那些乱七八糟的声音，全都混在一起，吵得人耳根发痒，可真安静下来以后，又忍不住去听……怪烦的。",
+      "source": "zh/jingran_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 23.345,
+      "event": "play_favor_word_jingran_sys_rankup04",
+      "text": "最近耳边清净了不少，总算能分清哪些是风声，哪些是魇声，哪些……是人间。\n以前总觉得脚下踩的不是活路，前边也长久不见天光。分明已经习惯了那样的日子，但在我的不知不觉中……似乎也有什么正在改变。",
+      "source": "zh/jingran_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 37.19,
+      "event": "play_favor_word_jingran_sys_rankup05",
+      "text": "我不信天命。倘若真有什么所谓命数，那这东西未免太可笑了些。我见过太多好人横死，恶人长生，有人良善正直却没落得善终，有人却能踩着旁人尸骨活得风光体面，只轻飘飘丢下一句“命该如此”，便能替一切不公找好由头么？我当然不认。\n若这世上真有早已注定好的路，我也要亲手将它折向别处。我要忤逆那命数。我会踏平那命数。",
+      "source": "zh/jingran_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.7,
+      "event": "play_favor_word_jingran_atk_atk04_01",
+      "text": "碎骨。",
+      "source": "zh/jingran_atk_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.573,
+      "event": "play_favor_word_jingran_atk_atk04_02",
+      "text": "谶死。",
+      "source": "zh/jingran_atk_atk04_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 0.464,
+      "event": "play_favor_word_jingran_atk_atk04_03",
+      "text": "破煞。",
+      "source": "zh/jingran_atk_atk04_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.72,
+      "event": "play_favor_word_jingran_atk_atk08_01",
+      "text": "蚀尽。",
+      "source": "zh/jingran_atk_atk08_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 0.771,
+      "event": "play_favor_word_jingran_atk_atk08_02",
+      "text": "摄形。",
+      "source": "zh/jingran_atk_atk08_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 1.13,
+      "event": "play_favor_word_jingran_atk_atk08_03",
+      "text": "当斫此魄！",
+      "source": "zh/jingran_atk_atk08_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.743,
+      "event": "play_favor_word_jingran_atk_heavyatk01_01",
+      "text": "诸形尽销！",
+      "source": "zh/jingran_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 2.219,
+      "event": "play_favor_word_jingran_atk_heavyatk01_02",
+      "text": "生魂不渡！",
+      "source": "zh/jingran_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 1.716,
+      "event": "play_favor_word_jingran_atk_heavyatk01_03",
+      "text": "皆照……此身。",
+      "source": "zh/jingran_atk_heavyatk01_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 1.473,
+      "event": "play_favor_word_jingran_atk_heavyatk02_01",
+      "text": "鬼神不测！",
+      "source": "zh/jingran_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 1.568,
+      "event": "play_favor_word_jingran_atk_heavyatk02_02",
+      "text": "共赴……三途。",
+      "source": "zh/jingran_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 1.565,
+      "event": "play_favor_word_jingran_atk_heavyatk02_03",
+      "text": "躲什么？",
+      "source": "zh/jingran_atk_heavyatk02_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 1.805,
+      "event": "play_favor_word_jingran_skill_qte_start_01",
+      "text": "此灯不照生人路。",
+      "source": "zh/jingran_skill_qte_start_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 1.619,
+      "event": "play_favor_word_jingran_skill_qte_start_02",
+      "text": "一刃挑开生死名。",
+      "source": "zh/jingran_skill_qte_start_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 2.048,
+      "event": "play_favor_word_jingran_skill_qte_start_03",
+      "text": "莫问，鬼神来处。",
+      "source": "zh/jingran_skill_qte_start_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.316,
+      "event": "play_favor_word_jingran_skill_skill01_sp_01",
+      "text": "幽明……永隔。",
+      "source": "zh/jingran_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.205,
+      "event": "play_favor_word_jingran_skill_skill01_sp_02",
+      "text": "掸尽千魂！",
+      "source": "zh/jingran_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.209,
+      "event": "play_favor_word_jingran_skill_skill01_sp_03",
+      "text": "九泉无恨。",
+      "source": "zh/jingran_skill_skill01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.51,
+      "event": "play_favor_word_jingran_skill_skill02_sp_01",
+      "text": "幽炁不问天。",
+      "source": "zh/jingran_skill_skill02_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.723,
+      "event": "play_favor_word_jingran_skill_skill02_sp_02",
+      "text": "残魄渡忘川。",
+      "source": "zh/jingran_skill_skill02_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 2.387,
+      "event": "play_favor_word_jingran_skill_skill02_sp_03",
+      "text": "待到……更深夜阑。",
+      "source": "zh/jingran_skill_skill02_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.153,
+      "event": "play_favor_word_jingran_burst_burst01_01",
+      "text": "神骸朽尽，大夜弥天。",
+      "source": "zh/jingran_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.004,
+      "event": "play_favor_word_jingran_burst_burst01_02",
+      "text": "三途水冷，昏晓自分。",
+      "source": "zh/jingran_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.692,
+      "event": "play_favor_word_jingran_burst_burst01_03",
+      "text": "百鬼归墟，九衢皆尘。",
+      "source": "zh/jingran_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/25 极限闪避.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避",
+      "duration": 0.874,
+      "event": "play_favor_word_jingran_com_limitdodge01_01",
+      "text": "就这点本事么？",
+      "source": "zh/jingran_com_limitdodge01_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 逆势回击.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击",
+      "duration": 0.553,
+      "event": "play_favor_word_jingran_com_parry_01",
+      "text": "噤声。",
+      "source": "zh/jingran_com_parry_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 受击.ogg",
+      "category": "战斗语音",
+      "title": "受击",
+      "duration": 0.526,
+      "event": "play_favor_word_jingran_com_behit_01",
+      "text": "……有意思。",
+      "source": "zh/jingran_com_behit_01.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.035,
+      "event": "play_favor_word_jingran_com_hpdown01",
+      "text": "硬骨头啊……",
+      "source": "zh/jingran_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.998,
+      "event": "play_favor_word_jingran_com_hpdown02",
+      "text": "真是……痛快。",
+      "source": "zh/jingran_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/30 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 3.076,
+      "event": "play_favor_word_jingran_com_hpdown03",
+      "text": "……见血才好。",
+      "source": "zh/jingran_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.571,
+      "event": "play_favor_word_jingran_com_die_01",
+      "text": "奈河风冷……也算清净。",
+      "source": "zh/jingran_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.851,
+      "event": "play_favor_word_jingran_com_die_02",
+      "text": "不过黄泉路。",
+      "source": "zh/jingran_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.747,
+      "event": "play_favor_word_jingran_com_die_03",
+      "text": "视死……如生。",
+      "source": "zh/jingran_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.959,
+      "event": "play_favor_word_jingran_com_hxsummon",
+      "text": "诸魇听令。",
+      "source": "zh/jingran_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/35 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.992,
+      "event": "play_favor_word_jingran_com_hxchange",
+      "text": "诸邪，入命。",
+      "source": "zh/jingran_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/36 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.851,
+      "event": "play_favor_word_jingran_com_engage",
+      "text": "哈……正合我意。",
+      "source": "zh/jingran_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/37 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.227,
+      "event": "play_favor_word_jingran_com_fly_01",
+      "text": "高点才有意思。",
+      "source": "zh/jingran_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/38 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.471,
+      "event": "play_favor_word_jingran_com_scan",
+      "text": "藏在这儿呢？",
+      "source": "zh/jingran_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/39 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.469,
+      "event": "play_favor_word_jingran_com_accelerate",
+      "text": "再快点。",
+      "source": "zh/jingran_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.589,
+      "event": "play_favor_word_jingran_com_openbox_01",
+      "text": "总算有件顺眼的东西。",
+      "source": "zh/jingran_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.63,
+      "event": "play_favor_word_jingran_com_openbox_02",
+      "text": "好东西——归我了。",
+      "source": "zh/jingran_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/42 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3.686,
+      "event": "play_favor_word_jingran_com_openbox_03",
+      "text": "阴炁不重，倒是难得。",
+      "source": "zh/jingran_com_openbox_03.ogg"
+    }
+  ]
+}

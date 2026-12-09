@@ -1,0 +1,563 @@
+{
+  "id": "baer",
+  "name": "莫特斐",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "c61b2733cf93",
+  "updatedAt": "2026-12-09T07:52:01.215Z",
+  "counts": {
+    "daily": 31,
+    "battle": 30
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 16.124,
+      "event": "play_favor_word_motefei_to_player01",
+      "text": "研究院的效率都快赶得上寒霜陆龟了，我的立项申请也该审批下来了吧……你身上还有太多的疑点需要研究……",
+      "source": "zh/motefei_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 12.767,
+      "event": "play_favor_word_motefei_to_player02",
+      "text": "像你这样一个人行走在世上，肯定要吃不少哑巴亏吧？下次再遇到那些令你不爽，却又不得不顾及情面的人和事的时候……务必叫上我。",
+      "source": "zh/motefei_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 29.5,
+      "event": "play_favor_word_motefei_to_player03",
+      "text": "很多人都会将所谓的“天赋”视作是一种馈赠，却忽略了随之而来的诅咒——也许某天，命运就会将这份礼物悄悄收走。如果你真的发现自己在哪方面拥有天赋的话，可千万不要荒废了……在诅咒应验之前，好好运用它吧。",
+      "source": "zh/motefei_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 33.5,
+      "event": "play_favor_word_motefei_to_player04",
+      "text": "听话要听潜台词，说话要会打圆场……同样的文字，以何种语调言说，在何种情境下言说，都会影响最后表达出的含义。和人打交道是一件复杂的事情，我还是更喜欢和直来直去的人交往……还好，你算一个。",
+      "source": "zh/motefei_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 38.03,
+      "event": "play_favor_word_motefei_to_player05",
+      "text": "一把强大的武器可以带来胜利，也可以带来毁灭。使用者的实力、品性、理念……都决定了他会以何种方式运用这把武器。身为创造者，我们的是非功过，很多时候并不取决于我们自身。我会将我的武器托付给你，而你……又会将我引向哪一条道路呢？",
+      "source": "zh/motefei_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 莫特斐的喜好.ogg",
+      "category": "日常语音",
+      "title": "莫特斐的喜好",
+      "duration": 37,
+      "event": "play_favor_word_motefei_taste",
+      "text": "正如方程式必须以一定的方式平衡，乐曲的谱写也需要遵循一定的规律。这种理性特质在古典乐中体现得尤为明显。我曾见识过颠倒首尾也能演奏成完整曲调的乐谱，融入精密计算的同时又不失感性之美，究竟是如何做到的呢……",
+      "source": "zh/motefei_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 莫特斐的烦恼.ogg",
+      "category": "日常语音",
+      "title": "莫特斐的烦恼",
+      "duration": 12.5,
+      "event": "play_favor_word_motefei_worry",
+      "text": "科学只是工具，不是魔法。你可别像某些人一样，对科学产生什么不切实际的幻想。",
+      "source": "zh/motefei_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 36.5,
+      "event": "play_favor_word_motefei_food_favor",
+      "text": "做研究的时候，必须保证要有充足的能量来维持大脑运转，摄入糖分是最高效的方法。尤其是这种小糖果，既能愉悦心情，又不会弄脏双手，随时都能来一颗……诺，这是我自制的爆汁香柠糖，尝尝？",
+      "source": "zh/motefei_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 16,
+      "event": "play_favor_word_motefei_food_hate",
+      "text": "倾注了心意，精心制作的饭菜，一定要抽出时间认真品尝。至于那些粗制滥造的速食……就没有必要浪费咀嚼肌了。",
+      "source": "zh/motefei_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 54.5,
+      "event": "play_favor_word_motefei_dream",
+      "text": "“知道”和“理解”之间，存在着一条巨大的鸿沟。恐惧、饥荒、战争……我曾自以为能够理解那些饱受残象之苦的人们。离开新联邦后的那段经历，才让我明白，那时的我……甚至还没有触及到“理解”的边界。或许现在的我，离真正的“理解”也还有一段距离，但既然已经发现了问题，那就要尝试解决问题。我会创造出最强大的黑石武器……创造出，与残象对抗的力量。",
+      "source": "zh/motefei_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 22.5,
+      "event": "play_favor_word_motefei_story_obj",
+      "text": "好奇这个打火机？有烦心事了，我会借助它来调节情绪。关键并不在于一瞬燃起的火苗，而是在于……像这样“啪嗒”一声，很清脆吧？要试试吗？",
+      "source": "zh/motefei_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 29,
+      "event": "play_favor_word_motefei_story_exp",
+      "text": "我认识一些新联邦的研究者……他们对科技的崇拜几乎已经达到了一种狂热的地步，也正是这种狂热带来了盲目。他们错将技术当成了目的，最终被技术所裹挟……明白自己是为了什么而创造，是每个创造者都必须要面对的课题。",
+      "source": "zh/motefei_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 27.5,
+      "event": "play_favor_word_motefei_about_jiyan",
+      "text": "当初是忌炎将我从荒野里救了回来，后来还把我引荐给了研究院，我一直都很感谢他……当然，事后我也帮他解决了不少麻烦就是了，比如夜归现在使用的一体式医疗箱，就是我发明的。",
+      "source": "zh/motefei_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/14 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 15.5,
+      "event": "play_favor_word_motefei_about_yangyang",
+      "text": "那个小女孩，是叫秧秧吧？有时我能听见她在小声哼唱……她的歌声，有着让人心情平静的神奇能力。",
+      "source": "zh/motefei_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/15 关于白芷.ogg",
+      "category": "日常语音",
+      "title": "关于白芷",
+      "duration": 24.5,
+      "event": "play_favor_word_motefei_about_baizhi",
+      "text": "我和白芷算半个同事吧，毕竟不在一个科室，也只打过几个照面。不过我阅读过她发表的论文，观点独特，行文严谨，逻辑缜密，是位非常优秀的回音生物学者。",
+      "source": "zh/motefei_about_baizhi.ogg"
+    },
+    {
+      "file": "日常语音/16 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 23.5,
+      "event": "play_favor_word_motefei_about_chixia",
+      "text": "炽霞啊，她经常会带着小孩们来我这里。心直口快，这点倒是挺对我的脾气。而且，孩童的眼睛最为明亮，能和他们玩到一起去的都不是什么坏人。",
+      "source": "zh/motefei_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/17 关于相里要.ogg",
+      "category": "日常语音",
+      "title": "关于相里要",
+      "duration": 8.5,
+      "event": "play_favor_word_motefei_about_xiangliyao",
+      "text": "那个叫相里要的家伙……迟早有一天，我会超越他，创造出更伟大的发明！",
+      "source": "zh/motefei_about_xiangliyao.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 32.101,
+      "event": "play_favor_word_motefei_birthcele",
+      "text": "生日快乐！别看我平时一直在实验室里忙实验，像今天这样的日子，我是不会忘记的。这是我迭代了五十多个版本的多功能战术腰带，照明、推进、充气……足够你应付在野外遇到的麻烦了。如果还有什么想要的功能，随时都可以来找我加装。",
+      "source": "zh/motefei_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 8.728,
+      "event": "play_favor_word_motefei_idle01",
+      "text": "嗯……这么多数据……",
+      "source": "zh/motefei_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 9.5,
+      "event": "play_favor_word_motefei_idle02",
+      "text": "精密，优雅，和谐，这即是古典乐与科学之间……相似的美感。",
+      "source": "zh/motefei_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 7,
+      "event": "play_favor_word_motefei_idle03",
+      "text": "克己，制怒……燃烧的烈焰，也不总是那么烫手。",
+      "source": "zh/motefei_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 17,
+      "event": "play_favor_word_motefei_introduction",
+      "text": "华胥研究院安全科，莫特斐。若想改良黑石武器，可以来我的科室。不过，在敲门之前，你最好先想清楚自己的需求合不合理。",
+      "source": "zh/motefei_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 6.265,
+      "event": "play_favor_word_motefei_get_card",
+      "text": "闲话就免了。只要需求合理，给我，我帮你实现。",
+      "source": "zh/motefei_get_card.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 10,
+      "event": "play_favor_word_motefei_join_team_01",
+      "text": "非我不可……？真是拿你没办法……出发吧。",
+      "source": "zh/motefei_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4.5,
+      "event": "play_favor_word_motefei_join_team_02",
+      "text": "速战速决吧，我的实验还没做完呢。",
+      "source": "zh/motefei_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 9,
+      "event": "play_favor_word_motefei_join_team_03",
+      "text": "把我从实验室里叫出来……可别让我太扫兴了。",
+      "source": "zh/motefei_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 12.5,
+      "event": "play_favor_word_motefei_rankup01",
+      "text": "唔……谢谢，你的心意，我心领了。之后还有什么需要我做的，会为你提高优先级的。",
+      "source": "zh/motefei_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 8,
+      "event": "play_favor_word_motefei_rankup02",
+      "text": "思路变得通透了。等等，我需要把刚才这条思路记录一下……",
+      "source": "zh/motefei_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 7,
+      "event": "play_favor_word_motefei_rankup03",
+      "text": "这股神奇的力量……如果能用在黑石相关的研究上，进展肯定能快不少……",
+      "source": "zh/motefei_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 11.5,
+      "event": "play_favor_word_motefei_rankup04",
+      "text": "既然你都做到这份上了……说吧，无论是怎样天马行空，不切实际的幻想，我都会为你实现。",
+      "source": "zh/motefei_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 18,
+      "event": "play_favor_word_motefei_rankup05",
+      "text": "有需求的话，随时可以来找我，没有需求……也可以。只是单纯的听听音乐，吃些甜点……如果是和你一起的话，感觉也不错。",
+      "source": "zh/motefei_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.23,
+      "event": "play_favor_word_motefei_skill_01",
+      "text": "不自量力。",
+      "source": "zh/motefei_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.239,
+      "event": "play_favor_word_motefei_skill_02",
+      "text": "纠缠不休。",
+      "source": "zh/motefei_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.291,
+      "event": "play_favor_word_motefei_skill_03",
+      "text": "别来烦我。",
+      "source": "zh/motefei_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能强化·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能强化·一",
+      "duration": 1.02,
+      "event": "play_favor_word_motefei_skill_burst01",
+      "text": "怒息！",
+      "source": "zh/motefei_skill_burst01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能强化·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能强化·二",
+      "duration": 0.881,
+      "event": "play_favor_word_motefei_skill_burst02",
+      "text": "焚烧吧！",
+      "source": "zh/motefei_skill_burst02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能强化·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能强化·三",
+      "duration": 0.959,
+      "event": "play_favor_word_motefei_skill_burst03",
+      "text": "成全你们！",
+      "source": "zh/motefei_skill_burst03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.036,
+      "event": "play_favor_word_motefei_burst_skill_01",
+      "text": "安静！",
+      "source": "zh/motefei_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.301,
+      "event": "play_favor_word_motefei_burst_skill_02",
+      "text": "燃成灰烬！",
+      "source": "zh/motefei_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 1.348,
+      "event": "play_favor_word_motefei_burst_skill_03",
+      "text": "化为柴薪！",
+      "source": "zh/motefei_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.751,
+      "event": "play_favor_word_motefei_behit_fly_01",
+      "text": "估算失误。",
+      "source": "zh/motefei_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.398,
+      "event": "play_favor_word_motefei_behit_fly_02",
+      "text": "保持安全距离。",
+      "source": "zh/motefei_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.5,
+      "event": "play_favor_word_motefei_behit_fly_03",
+      "text": "可恶……",
+      "source": "zh/motefei_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.725,
+      "event": "play_favor_word_motefei_hp70",
+      "text": "没让我失望……",
+      "source": "zh/motefei_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/14 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.5,
+      "event": "play_favor_word_motefei_hp50",
+      "text": "真让人火大……",
+      "source": "zh/motefei_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/15 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.339,
+      "event": "play_favor_word_motefei_hp30",
+      "text": "再旺盛一点！",
+      "source": "zh/motefei_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/16 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.999,
+      "event": "play_favor_word_motefei_die_01",
+      "text": "怒火……还未熄灭……",
+      "source": "zh/motefei_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.272,
+      "event": "play_favor_word_motefei_die_02",
+      "text": "余音……不会消散……",
+      "source": "zh/motefei_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 4.396,
+      "event": "play_favor_word_motefei_die_03",
+      "text": "还没有……燃尽……",
+      "source": "zh/motefei_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.5,
+      "event": "play_favor_word_motefei_hx_summon",
+      "text": "强度测试。",
+      "source": "zh/motefei_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/20 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.654,
+      "event": "play_favor_word_motefei_hx_change",
+      "text": "换种思路。",
+      "source": "zh/motefei_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 3,
+      "event": "play_favor_word_motefei_qte",
+      "text": "怒血已然沸腾！",
+      "source": "zh/motefei_qte.ogg"
+    },
+    {
+      "file": "战斗语音/22 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.502,
+      "event": "play_favor_word_motefei_enter_battle",
+      "text": "烦人。",
+      "source": "zh/motefei_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/23 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.457,
+      "event": "play_favor_word_motefei_fly",
+      "text": "视角不错。",
+      "source": "zh/motefei_fly.ogg"
+    },
+    {
+      "file": "战斗语音/24 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.574,
+      "event": "play_favor_word_motefei_hook",
+      "text": "（语气词）",
+      "source": "zh/motefei_hook.ogg"
+    },
+    {
+      "file": "战斗语音/25 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.952,
+      "event": "play_favor_word_motefei_scan",
+      "text": "呵……挺能藏啊？",
+      "source": "zh/motefei_scan.ogg"
+    },
+    {
+      "file": "战斗语音/26 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.304,
+      "event": "play_favor_word_motefei_dash",
+      "text": "（语气词）",
+      "source": "zh/motefei_dash.ogg"
+    },
+    {
+      "file": "战斗语音/27 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 0.276,
+      "event": "play_favor_word_motefei_fast_run",
+      "text": "（语气词）",
+      "source": "zh/motefei_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.378,
+      "event": "play_favor_word_motefei_chest_01",
+      "text": "……也不是不能用。",
+      "source": "zh/motefei_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 4,
+      "event": "play_favor_word_motefei_chest_02",
+      "text": "这种品相……行吧。",
+      "source": "zh/motefei_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.339,
+      "event": "play_favor_word_motefei_chest_03",
+      "text": "聊胜于无。",
+      "source": "zh/motefei_chest_03.ogg"
+    }
+  ]
+}

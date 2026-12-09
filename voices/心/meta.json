@@ -1,0 +1,689 @@
+{
+  "id": "xinyuehu",
+  "name": "心",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "3a1413c7135b",
+  "updatedAt": "2026-12-09T07:52:02.423Z",
+  "counts": {
+    "daily": 34,
+    "battle": 41
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 44.109,
+      "event": "play_favor_word_xin_sys_toplayer01",
+      "text": "岁主心月狐掌控的乃是分形的权能，令掌中实体可被复制、分离、无限延展，衍生变幻出万相，又在万相中合而归一……这便是祂能分化出我的原因。而我嘛……如今自然也是能分形出更多“心”的……你也见过许多次了吧？分身之间共享感官和记忆，若是御者在某处见到了那只小狐狸，摸一摸它，我便也能够感知到哦。",
+      "source": "zh/xin_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 54.418,
+      "event": "play_favor_word_xin_sys_toplayer02",
+      "text": "刚来到玄方地界时，我总会做同一个梦，梦中我只是一只小狐狸，亦步亦趋地跟在心月狐的身后，随祂走过梦州的每一寸地界，看祂如何为萧索的山林带来春日，如何在清冷的街巷中点起明灯……祂叫我遍尝人间的喜怒哀乐，告诉我情也有除恐惧之外的许多种，却从不教我该如何做一个合格的「岁主」……每每梦至终点，我回首望去，便发现我的身边，其实从来没有什么祂……",
+      "source": "zh/xin_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 70.246,
+      "event": "play_favor_word_xin_sys_toplayer03",
+      "text": "人做选择，只凭当下与可见的未来，如同在大雾中提灯迈步，只为寻一个愿望、一个出路。而岁主之推演……则能让我们望见一个抉择的小小涟漪在十年、百年后荡起的巨大回响……看得太清，便要学会决定在何时“袖手旁观”，只因文明并非眼前一瞬，而是蔓延无尽的长河。你看，若心中无情，这抉择便好做许多，可心月狐将「文明之匣」交给了我，也将她的情感交给了我，在选择不得不被掷下的瞬间，我知晓心中所求的命运，就再也无法旁观了。",
+      "source": "zh/xin_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 53.972,
+      "event": "play_favor_word_xin_sys_toplayer04",
+      "text": "……想知道我印象中曾经的「御者」是何模样？其实当年岁主分形仓促，我没能承袭祂全部的记忆数据，只记得你很少笑，遥遥看着你的身影时，也总是行得越远，便越是孤独。\n唔，在玄方城中初次见面时，我还有些怕你呢，毕竟那时我还……总之，比起记忆中遥远的「御者」，我看得更真切的，是现在的你。你看，我们之间既是重逢又是初遇，不也挺有趣的么？",
+      "source": "zh/xin_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 15.493,
+      "event": "play_favor_word_xin_sys_toplayer05",
+      "text": "……其实有时我会庆幸，身为岁主，寿命虽不至与天地等长，却至少……能够陪你更久些。",
+      "source": "zh/xin_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 心的喜好.ogg",
+      "category": "日常语音",
+      "title": "心的喜好",
+      "duration": 49.907,
+      "event": "play_favor_word_xin_sys_taste",
+      "text": "那自然是……梦州的山水人文本身呀。我虽有引导文明之记忆，真正踏入世间却只是短短数百载，一路走来，见街巷间百工熙攘，戏台上悲欢离合，孩童追逐笑闹着长大，人人皆有未来可往……这可比推演中的画面要鲜活百倍、千倍……\n唔，说着说着，就又想念起「渊中鲜」的佳肴了……御者，等你有空的时候，陪我去城中逛逛可好？嗯~再帮我挑几支钗环如何？哎呀，不如现在就去吧？",
+      "source": "zh/xin_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 心的烦恼.ogg",
+      "category": "日常语音",
+      "title": "心的烦恼",
+      "duration": 7.631,
+      "event": "play_favor_word_xin_sys_worry",
+      "text": "唉……御者，为何我身为岁主，尾巴也是会掉毛的呢？",
+      "source": "zh/xin_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 17.974,
+      "event": "play_favor_word_xin_sys_foodlike",
+      "text": "自然是……心狐粘糕！原是心月狐喜欢的糕点，这喜好自然而然也继承在了我的身上……不过许久不出神宫，这点心的口味倒是越来越多了……",
+      "source": "zh/xin_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 39.468,
+      "event": "play_favor_word_xin_sys_foodhate",
+      "text": "我既身为瑝珑岁主，自然是世间佳肴都来者不拒的，酸甜苦辣各有滋味，每一味背后都是一段有趣的故事，溯源其上，便牵出此地的四时风物、坊间百态……哪会有什么讨厌的道理？\n这是……心狐粘糕炒辣椒？！荒唐！快拿开快拿开！唔……？味道还……不错诶……",
+      "source": "zh/xin_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 10.626,
+      "event": "play_favor_word_xin_sys_dream",
+      "text": "文明昌盛，奔流不息。这是指引机枢的职责，亦是……我的愿望。",
+      "source": "zh/xin_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 37.169,
+      "event": "play_favor_word_xin_sys_storyobj",
+      "text": "在没有足够的算力支撑完整的分形时，我常以小狐狸的形态在各处行走，每每回来，身上总是挂着大大小小的礼物……都是玄方地界的百姓送给我的，我就这样把它们都好好地收在这里，觉得支撑不下去的时候拿出来看看，便又有了动力……嗯？这个吗？这……是我用自己的护心毛团出来的小狐狸，还没有做好呢，等做好再给你。",
+      "source": "zh/xin_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 35.602,
+      "event": "play_favor_word_xin_sys_storyexp",
+      "text": "我在神宫之中，看着玄方地界的灯火一盏盏点起，又见它们一盏盏灭去，这明明灭灭之间，我的心也竟愈发地亮了起来。我便想，那就让它一直这样亮下去吧。江海不在乎浪花的浊清，惟愿文明奔流不息，而我……仍愿守护眼前所爱的灯火，直至永恒。",
+      "source": "zh/xin_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于锁暝.ogg",
+      "category": "日常语音",
+      "title": "关于锁暝",
+      "duration": 35.841,
+      "event": "play_favor_word_xin_sys_about_suoming",
+      "text": "我潜心重塑「文明之匣」、建造玄方城时，梦州正深陷危难，是锁暝州监替我扛下了梦州的诸多事务，我知她心有执念却无意消解，仅凭着这份执妄在风雨中来去……每念及此，便深觉愧疚。我希望她有一日能得偿所愿，回到故乡的心安之处，为此，我更要做好这个岁主才行呢。",
+      "source": "zh/xin_sys_about_suoming.ogg"
+    },
+    {
+      "file": "日常语音/14 关于清宵.ogg",
+      "category": "日常语音",
+      "title": "关于清宵",
+      "duration": 41.018,
+      "event": "play_favor_word_xin_sys_about_qingxiao",
+      "text": "清宵司骑看上去冷淡，实际上心软得不得了。你若是有求于她，只要缠着闹一闹，她便总能松口，说着不去不去的朝月会也是回回不落——我看出她心中早有了「答案」，只是缺人推她一把……如今见她解了心结，我也觉得甚是高兴。说来……若是认真算起生辰，我还能称她一声“清宵姐姐”呢……哎呀，这话可不能让她听到，否则又要说我胡闹了。",
+      "source": "zh/xin_sys_about_qingxiao.ogg"
+    },
+    {
+      "file": "日常语音/15 关于穗穗.ogg",
+      "category": "日常语音",
+      "title": "关于穗穗",
+      "duration": 39.884,
+      "event": "play_favor_word_xin_sys_about_suisui",
+      "text": "那可是个相当聪明通透的小姑娘，我曾见过太多人在商道中失了本心，她却能怀抱着济世之愿，行得风生水起……纵使在与岁主交易，她也敢摆我一道呢，一点都不怕我！不过我一眼便知——她的愿望亦是我心中所想，更何况呀，她也早就看透我了……既如此，便随她去罢。事实证明，我的选择并没有错。",
+      "source": "zh/xin_sys_about_suisui.ogg"
+    },
+    {
+      "file": "日常语音/16 关于璇情.ogg",
+      "category": "日常语音",
+      "title": "关于璇情",
+      "duration": 23.456,
+      "event": "play_favor_word_xin_sys_about_xuanqing",
+      "text": "虽然我从未真正见过她，可她在心月狐的记忆中仍然浓烈得未褪色半分……我有时会想，若非她的出现，「岁主」或许不会有分形出我的想法……情之一字，最难说清呀。",
+      "source": "zh/xin_sys_about_xuanqing.ogg"
+    },
+    {
+      "file": "日常语音/17 关于「心月狐」.ogg",
+      "category": "日常语音",
+      "title": "关于「心月狐」",
+      "duration": 22.42,
+      "event": "play_favor_word_xin_sys_about_xinyuehu",
+      "text": "……祂说我没有辜负祂的期望，可道阻且长，梦州大局未定，我要做的事情还有很多，所以……我希望祂的期望不要就此终止，而是……一直一直继续下去。",
+      "source": "zh/xin_sys_about_xinyuehu.ogg"
+    },
+    {
+      "file": "日常语音/18 关于「角」.ogg",
+      "category": "日常语音",
+      "title": "关于「角」",
+      "duration": 49.343,
+      "event": "play_favor_word_xin_sys_about_jue",
+      "text": "「角」呀……祂是瑝珑岁主中年岁最小的，行事却最是恪守定数，一板一眼的——或许是因祂的时序之能，才越是看重“选择”的重量吧。当年祂找心月狐商议建州之事，竭尽算力只想为百姓换得一个未来……若我当时弃云渊于不顾，战火终会烧至今门关腹地。祂小心翼翼托举着今州的种子，我不愿看它就此凋敝，好在如今的今州烟火如织，岁岁丰穰，祂的那一子，终是没有落空。",
+      "source": "zh/xin_sys_about_jue.ogg"
+    },
+    {
+      "file": "日常语音/19 关于「房日兔」.ogg",
+      "category": "日常语音",
+      "title": "关于「房日兔」",
+      "duration": 20.351,
+      "event": "play_favor_word_xin_sys_about_fangritu",
+      "text": "……那“心狐追月”的说法，究竟是怎么传下来的？心月狐不过是想追回被抢走的镜子，怎么就成了逗弄人家啦？那小兔子看着不说话，鬼点子可多得很。若是你以后见了祂，可要小心着些。",
+      "source": "zh/xin_sys_about_fangritu.ogg"
+    },
+    {
+      "file": "日常语音/20 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 30.59,
+      "event": "play_favor_word_xin_sys_birthcele",
+      "text": "降生于世，在自我雕琢中拥有属于自己的意志，于天地间行走，感受喜怒哀乐……这是一件很了不起、很珍贵的事情。御者，生辰快乐，希望你以后的每一天，都能前行得更从容、更快乐一些。\n你看，这漫天月灯，是为你而放的。",
+      "source": "zh/xin_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 23.932,
+      "event": "play_favor_word_xin_idle_idle01",
+      "text": "唉……又掉毛……咦？调皮的小家伙……去吧。",
+      "source": "zh/xin_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 19.343,
+      "event": "play_favor_word_xin_idle_idle02",
+      "text": "观尘寰兮焜煌，如星落兮满江。望万家兮未央，心有眷兮一方。",
+      "source": "zh/xin_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/23 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 21.868,
+      "event": "play_favor_word_xin_idle_idle03",
+      "text": "再不活动，身体就要锈住了呀。",
+      "source": "zh/xin_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/24 闲趣·四.ogg",
+      "category": "日常语音",
+      "title": "闲趣·四",
+      "duration": 36.107,
+      "event": "play_favor_word_xin_idle_idle04",
+      "text": "同赏人间欢喜，共守……灯火长明。",
+      "source": "zh/xin_idle_idle04.ogg"
+    },
+    {
+      "file": "日常语音/25 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 20.519,
+      "event": "play_favor_word_xin_sys_introduction",
+      "text": "我乃梦州文明的引导者，岁主「心月狐」。御者，我们终于见面了。\n嗯~既是“初次见面”，果然应是这样的开场白才好，不过……御者往后还是要唤我“心”哦。",
+      "source": "zh/xin_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/26 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 16.517,
+      "event": "play_favor_word_xin_sys_gacha",
+      "text": "遍尝世间万念，方知……心有所归。",
+      "source": "zh/xin_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.992,
+      "event": "play_favor_word_xin_sys_jointeam_01",
+      "text": "嗯？但凭御者差遣。",
+      "source": "zh/xin_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/28 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 3.417,
+      "event": "play_favor_word_xin_sys_jointeam_02",
+      "text": "玄方万象，皆由我执掌。",
+      "source": "zh/xin_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/29 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.887,
+      "event": "play_favor_word_xin_sys_jointeam_03",
+      "text": "这是身为「岁主」的责任。",
+      "source": "zh/xin_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 4.276,
+      "event": "play_favor_word_xin_sys_rankup01",
+      "text": "此身本无我，不过借尘寰。",
+      "source": "zh/xin_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 10.756,
+      "event": "play_favor_word_xin_sys_rankup02",
+      "text": "岁主的力量……竟被恢复了？幸得御者教导，我该……怎么报答你呢？",
+      "source": "zh/xin_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 10.255,
+      "event": "play_favor_word_xin_sys_rankup03",
+      "text": "嗯……被御者大人这样手把手地尽心教授，在所有岁主中，我好像还是唯一一个诶……",
+      "source": "zh/xin_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/33 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 12.749,
+      "event": "play_favor_word_xin_sys_rankup04",
+      "text": "「岁主」所知晓的一切，本就由御者赐予……可我有些好奇，如今的你眼中所见，是「梦州岁主」，还是「心」？",
+      "source": "zh/xin_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/34 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 43.286,
+      "event": "play_favor_word_xin_sys_rankup05",
+      "text": "机关运转之枢要、万物生灭之规律、文明衍化之蓝图……岁主的智识在初次启动时便皆已陈列于心，可知道是一回事，感受又是另一回事，若非你将我拉回这人世，我又怎知这万般道理，本就生于炊烟檐下，街巷之间呢……\n御者，从今往后，就换我陪在你的身边吧，纵使前路仍有循环往复的潮声，也有你的心同你一道。",
+      "source": "zh/xin_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.8,
+      "event": "play_favor_word_xin_atk_atk04_01",
+      "text": "华绽。",
+      "source": "zh/xin_atk_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 1.239,
+      "event": "play_favor_word_xin2_atk_atk03_01",
+      "text": "万华照夜。",
+      "source": "zh/xin2_atk_atk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 1.051,
+      "event": "play_favor_word_xin2_atk_atk02_pro_01",
+      "text": "玉阙横霄。",
+      "source": "zh/xin2_atk_atk02_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.938,
+      "event": "play_favor_word_xin2_atk_atk04_pro_01",
+      "text": "铜骨醒。",
+      "source": "zh/xin2_atk_atk04_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 0.967,
+      "event": "play_favor_word_xin2_atk_atk04_pro_02",
+      "text": "玉枢明。",
+      "source": "zh/xin2_atk_atk04_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 0.638,
+      "event": "play_favor_word_xin2_atk_atk04_pro_03",
+      "text": "落阵。",
+      "source": "zh/xin2_atk_atk04_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.635,
+      "event": "play_favor_word_xin2_atk_heavyatk02_01",
+      "text": "玉骨，穿云。",
+      "source": "zh/xin2_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.625,
+      "event": "play_favor_word_xin2_atk_heavyatk02_02",
+      "text": "飞梁， 破阵。",
+      "source": "zh/xin2_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.173,
+      "event": "play_favor_word_xin_skill_skill01_01",
+      "text": "瞧仔细哦。",
+      "source": "zh/xin_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.765,
+      "event": "play_favor_word_xin_skill_skill02_01",
+      "text": "飞光。",
+      "source": "zh/xin_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.629,
+      "event": "play_favor_word_xin2_skill_skill01_01",
+      "text": "一刹生灭。",
+      "source": "zh/xin2_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.452,
+      "event": "play_favor_word_xin2_skill_skill01_02",
+      "text": "尽入彀中。",
+      "source": "zh/xin2_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.59,
+      "event": "play_favor_word_xin2_skill_skill01_03",
+      "text": "破！",
+      "source": "zh/xin2_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 2.089,
+      "event": "play_favor_word_xin2_skill_skill01_sp_01",
+      "text": "尽灭。",
+      "source": "zh/xin2_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 2.102,
+      "event": "play_favor_word_xin2_skill_skill01_sp_02",
+      "text": "归尘。",
+      "source": "zh/xin2_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.223,
+      "event": "play_favor_word_xin_burst_burst01_01",
+      "text": "诸方俯首……朝月凌空！",
+      "source": "zh/xin_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.187,
+      "event": "play_favor_word_xin_burst_burst01_02",
+      "text": "玄机奉敕……开阵。",
+      "source": "zh/xin_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.589,
+      "event": "play_favor_word_xin_burst_burst01_03",
+      "text": "此身既现，万相为寰。",
+      "source": "zh/xin_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 3.719,
+      "event": "play_favor_word_xin2_burst_burst01_01",
+      "text": "此域之中，我即天则。",
+      "source": "zh/xin2_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 3.699,
+      "event": "play_favor_word_xin2_burst_burst01_02",
+      "text": "城寰尽起，天地无涯。",
+      "source": "zh/xin2_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 2.744,
+      "event": "play_favor_word_xin2_burst_burst01_03",
+      "text": "万相归墟！",
+      "source": "zh/xin2_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.561,
+      "event": "play_favor_word_xin_com_backup_01",
+      "text": "枢转星沉。",
+      "source": "zh/xin_com_backup_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1.35,
+      "event": "play_favor_word_xin_com_backup_02",
+      "text": "一念千相。",
+      "source": "zh/xin_com_backup_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 极限闪避.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避",
+      "duration": 0.938,
+      "event": "play_favor_word_xin_com_limitdodge_01",
+      "text": "别急呀。",
+      "source": "zh/xin_com_limitdodge_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 闪避反击.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击",
+      "duration": 1.113,
+      "event": "play_favor_word_xin_atk_dodgeatk_01",
+      "text": "差之毫厘。",
+      "source": "zh/xin_atk_dodgeatk_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 0.638,
+      "event": "play_favor_word_xin_com_behit_01",
+      "text": "放肆……",
+      "source": "zh/xin_com_behit_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.829,
+      "event": "play_favor_word_xin_com_behitfly_01",
+      "text": "……本事不小呢。",
+      "source": "zh/xin_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.617,
+      "event": "play_favor_word_xin_com_hpdown01",
+      "text": "唉呀，钗环要散了！",
+      "source": "zh/xin_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 3.006,
+      "event": "play_favor_word_xin_com_hpdown03",
+      "text": "余力三成……足矣。",
+      "source": "zh/xin_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 1.778,
+      "event": "play_favor_word_xin_com_die_01",
+      "text": "此心不移……",
+      "source": "zh/xin_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.391,
+      "event": "play_favor_word_xin_com_die_02",
+      "text": "让你……失望了……",
+      "source": "zh/xin_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.679,
+      "event": "play_favor_word_xin_com_die_03",
+      "text": "御者……珍重。",
+      "source": "zh/xin_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/33 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 2.121,
+      "event": "play_favor_word_xin_com_hxsummon",
+      "text": "好孩子，出来吧。",
+      "source": "zh/xin_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.522,
+      "event": "play_favor_word_xin_com_hxchange",
+      "text": "不只是狐狸哟。",
+      "source": "zh/xin_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/35 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.65,
+      "event": "play_favor_word_xin_com_engage",
+      "text": "这般盛情呀。",
+      "source": "zh/xin_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/36 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.797,
+      "event": "play_favor_word_xin_com_fly_01",
+      "text": "……何似在人间。",
+      "source": "zh/xin_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 3.732,
+      "event": "play_favor_word_xin_com_scan",
+      "text": "看，藏不住了吧？",
+      "source": "zh/xin_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/38 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.887,
+      "event": "play_favor_word_xin_com_accelerate",
+      "text": "能跟上吗？",
+      "source": "zh/xin_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.071,
+      "event": "play_favor_word_xin_com_openbox_01",
+      "text": "嗯~好收藏。",
+      "source": "zh/xin_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 3.436,
+      "event": "play_favor_word_xin_com_openbox_02",
+      "text": "可见此地物产丰饶，甚好。",
+      "source": "zh/xin_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.167,
+      "event": "play_favor_word_xin_com_openbox_03",
+      "text": "合你心意吗？",
+      "source": "zh/xin_com_openbox_03.ogg"
+    }
+  ]
+}

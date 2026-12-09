@@ -1,0 +1,581 @@
+{
+  "id": "taohua",
+  "name": "桃祈",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "678cdd675fbb",
+  "updatedAt": "2026-12-09T07:52:04.076Z",
+  "counts": {
+    "daily": 30,
+    "battle": 33
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 27.5,
+      "event": "play_favor_word_taoqi_to_player01",
+      "text": "旅途走得太快，会错过许多风景的，到最后两手空空，什么都没有记住，那可是很可怕的事……呼啊……这可是姐姐对你的善意提醒哦。",
+      "source": "zh/taoqi_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 20,
+      "event": "play_favor_word_taoqi_to_player02",
+      "text": "这可不是在偷懒呀，只是稍微地充充电……诶~不相信吗，如果被你怀疑的话，姐姐会伤心的哦。",
+      "source": "zh/taoqi_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 20,
+      "event": "play_favor_word_taoqi_to_player03",
+      "text": "大家的信赖有时也会变成沉重的负担呢，我明白这种感觉……所以跟我相处时，可以更放松一点儿哦。",
+      "source": "zh/taoqi_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 31.5,
+      "event": "play_favor_word_taoqi_to_player04",
+      "text": "我睡着了？呼啊~因为有你在旁边，总感觉比平时更让人安心。你也不要那么拼命了，再熬夜下去可能会有脱发之类的小烦恼哦。",
+      "source": "zh/taoqi_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 37,
+      "event": "play_favor_word_taoqi_to_player05",
+      "text": "现在的世道并不安稳，所以你才会出现在我们身边吧。我明明希望的是能与你一起迎来安稳无忧的明天呢……算了，来，过来我这边，仅限此刻也好，享受一会懒散的生活吧。",
+      "source": "zh/taoqi_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 桃祈的喜好.ogg",
+      "category": "日常语音",
+      "title": "桃祈的喜好",
+      "duration": 22.5,
+      "event": "play_favor_word_taoqi_taste",
+      "text": "呼啊~睡得好舒服，但是……打卡的时间要到了，得去上班……嗯~好困，还是再睡个回笼觉吧……",
+      "source": "zh/taoqi_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 桃祈的烦恼.ogg",
+      "category": "日常语音",
+      "title": "桃祈的烦恼",
+      "duration": 28,
+      "event": "play_favor_word_taoqi_worry",
+      "text": "和我的午后谈心已经预约到明年了，听说还有高价转卖排号的……唉，我其实不太想触及大家的私人生活啊。而且最终解决问题的，明明是大家自己。",
+      "source": "zh/taoqi_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 16.5,
+      "event": "play_favor_word_taoqi_food_favor",
+      "text": "不用嚼的东西比较好，软绵绵又入口即化的，熬煮几个小时的养生粥很不错呢……帮我“呼呼”地吹凉一点可以吗？",
+      "source": "zh/taoqi_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 7.813,
+      "event": "play_favor_word_taoqi_food_hate",
+      "text": "需要剥壳的东西？因为很麻烦啊……",
+      "source": "zh/taoqi_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 32.5,
+      "event": "play_favor_word_taoqi_dream",
+      "text": "真不想上班呀，但为了未来再也不用上班，现在不得不努力才行。哈哈，我一个人退休当然很简单，但我希望的是大家都能卸下肩上的担子，平和地度过每一天。",
+      "source": "zh/taoqi_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 15.5,
+      "event": "play_favor_word_taoqi_story_obj",
+      "text": "你觉得今州这座城怎么样？住得舒心吗？让它脱离边塞的危险，成为真正令人安心的宜居城市，是我的梦想呢。",
+      "source": "zh/taoqi_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 28.5,
+      "event": "play_favor_word_taoqi_story_exp",
+      "text": "朋友们曾经拦在我身前保护我，那时他们的身影就像城墙一样，给了我无限的安心感。因此，我才想为大家筑起真正坚固的城墙，让今州人也能安心地生活。",
+      "source": "zh/taoqi_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于今汐.ogg",
+      "category": "日常语音",
+      "title": "关于今汐",
+      "duration": 26,
+      "event": "play_favor_word_taoqi_about_jinxi",
+      "text": "总有人说她作为领导者，过于年轻了。但我不觉得这有什么不好啊。年轻既是她的缺陷，也是她的长处，在这条很长很长的道路上，年轻的她会比我们走得更久更远。",
+      "source": "zh/taoqi_about_jinxi.ogg"
+    },
+    {
+      "file": "日常语音/14 关于散华.ogg",
+      "category": "日常语音",
+      "title": "关于散华",
+      "duration": 19,
+      "event": "play_favor_word_taoqi_about_sanhua",
+      "text": "我也很想要一位全能型的秘书，一定能极大地减少我需要做的工作吧。究竟是在哪儿招到的，下次见到今汐一定要问问。",
+      "source": "zh/taoqi_about_sanhua.ogg"
+    },
+    {
+      "file": "日常语音/15 关于相里要.ogg",
+      "category": "日常语音",
+      "title": "关于相里要",
+      "duration": 24.5,
+      "event": "play_favor_word_taoqi_about_xiangliyao",
+      "text": "相里要啊，他是经常合作而且善于合作的对象，毕竟天工和华胥负责的职能有一部分重合了，研究相关的东西我时常会拜托给他。虽然他的步调很快，但意外地和我配合默契呢。",
+      "source": "zh/taoqi_about_xiangliyao.ogg"
+    },
+    {
+      "file": "日常语音/16 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 27.5,
+      "event": "play_favor_word_taoqi_about_jiyan",
+      "text": "闲不下来真可怕啊，他总能找到需要关心和处理的事，像忙个不停的大家长。医者不自医，但也要注意自己的身体吧。",
+      "source": "zh/taoqi_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 34.5,
+      "event": "play_favor_word_taoqi_birthcele",
+      "text": "哈啊……难得的生日好好休息一下，和我一起睡个午觉吧。我这里有最好的睡眠道具，保证能让你享受最棒的安眠。午安，还有生日快乐，呼呼……",
+      "source": "zh/taoqi_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 8.274,
+      "event": "play_favor_word_taoqi_idle01",
+      "text": "（语气词）",
+      "source": "zh/taoqi_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 17.605,
+      "event": "play_favor_word_taoqi_idle02",
+      "text": "防事的新需求吗……呼啊，得好好打起精神来了。",
+      "source": "zh/taoqi_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 11.931,
+      "event": "play_favor_word_taoqi_idle03",
+      "text": "要是能像天空中的流云就好了，没有任何烦恼。",
+      "source": "zh/taoqi_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 25,
+      "event": "play_favor_word_taoqi_introduction",
+      "text": "我是桃祈，在天工负责边防事务，有需要可以随时找我，回复嘛，就请等到工作时间再进行确认吧。",
+      "source": "zh/taoqi_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 7.5,
+      "event": "play_favor_word_taoqi_get_card",
+      "text": "呼啊……又到了午后谈心时间，要聊些什么呢？",
+      "source": "zh/taoqi_get_card.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 4.855,
+      "event": "play_favor_word_taoqi_join_team_01",
+      "text": "不用着急嘛，总会解决的。",
+      "source": "zh/taoqi_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.5,
+      "event": "play_favor_word_taoqi_join_team_02",
+      "text": "我会照顾好你的。",
+      "source": "zh/taoqi_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 6.5,
+      "event": "play_favor_word_taoqi_join_team_03",
+      "text": "上班时间到了？不能再懒洋洋了呢。",
+      "source": "zh/taoqi_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 9.111,
+      "event": "play_favor_word_taoqi_rankup01",
+      "text": "我现在的状态比连休七天还要好，多谢你的支援。",
+      "source": "zh/taoqi_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 16,
+      "event": "play_favor_word_taoqi_rankup02",
+      "text": "心跳加速，血压上升，这股力量让人有点静不下来呢……果然还是先去躺下休息会吧。",
+      "source": "zh/taoqi_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 23,
+      "event": "play_favor_word_taoqi_rankup03",
+      "text": "拥有更多力量的人，就要肩负起更多的责任，哈啊~真不想更多地工作了，但如果你需要的话，稍微加一点点班也可以。",
+      "source": "zh/taoqi_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 28,
+      "event": "play_favor_word_taoqi_rankup04",
+      "text": "谢谢，真是可靠的后辈。不一定谁是前辈吗？哈哈，只是觉得有了这么强的力量，就可以让你更依赖我一点，不行吗？",
+      "source": "zh/taoqi_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 50,
+      "event": "play_favor_word_taoqi_rankup05",
+      "text": "与你相处的这段时间，我看见了许多以往忽略的事物。保护大家的“高墙”非一人之力所筑，而是靠着我们一同经历的点点滴滴，谢谢你愿意陪在我的身边，如果能像这样一直下去的话，欸？后面的话没听清楚吗，那要不要再听我说一次……",
+      "source": "zh/taoqi_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 后发制人·一.ogg",
+      "category": "战斗语音",
+      "title": "后发制人·一",
+      "duration": 1,
+      "event": "play_favor_word_taoqi_heavyatk_parry_01",
+      "text": "攻守易形。",
+      "source": "zh/taoqi_heavyatk_parry_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 后发制人·二.ogg",
+      "category": "战斗语音",
+      "title": "后发制人·二",
+      "duration": 1,
+      "event": "play_favor_word_taoqi_heavyatk_parry_02",
+      "text": "就是现在。",
+      "source": "zh/taoqi_heavyatk_parry_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 后发制人·三.ogg",
+      "category": "战斗语音",
+      "title": "后发制人·三",
+      "duration": 1,
+      "event": "play_favor_word_taoqi_heavyatk_parry_03",
+      "text": "骗到你啦。",
+      "source": "zh/taoqi_heavyatk_parry_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 后发制人·四.ogg",
+      "category": "战斗语音",
+      "title": "后发制人·四",
+      "duration": 1,
+      "event": "play_favor_word_taoqi_heavyatk_parry_04",
+      "text": "还以颜色。",
+      "source": "zh/taoqi_heavyatk_parry_04.ogg"
+    },
+    {
+      "file": "战斗语音/05 后发制人·五.ogg",
+      "category": "战斗语音",
+      "title": "后发制人·五",
+      "duration": 1.5,
+      "event": "play_favor_word_taoqi_heavyatk_parry_05",
+      "text": "欲速则不达。",
+      "source": "zh/taoqi_heavyatk_parry_05.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.306,
+      "event": "play_favor_word_taoqi_skill_01",
+      "text": "由我守护。",
+      "source": "zh/taoqi_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.658,
+      "event": "play_favor_word_taoqi_skill_02",
+      "text": "站在我身后。",
+      "source": "zh/taoqi_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.118,
+      "event": "play_favor_word_taoqi_skill_03",
+      "text": "坚如磐石！",
+      "source": "zh/taoqi_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.857,
+      "event": "play_favor_word_taoqi_burst_skill_01",
+      "text": "当守为攻。",
+      "source": "zh/taoqi_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.898,
+      "event": "play_favor_word_taoqi_burst_skill_02",
+      "text": "破阵之势。",
+      "source": "zh/taoqi_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.5,
+      "event": "play_favor_word_taoqi_burst_skill_03",
+      "text": "现在……是我的主场。",
+      "source": "zh/taoqi_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 闪避反击.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击",
+      "duration": 1.621,
+      "event": "play_favor_word_taoqi_evasion_parry_attack",
+      "text": "现在，轮到我了。",
+      "source": "zh/taoqi_evasion_parry_attack.ogg"
+    },
+    {
+      "file": "战斗语音/13 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.5,
+      "event": "play_favor_word_taoqi_behit_fly_01",
+      "text": "被看穿了吗？",
+      "source": "zh/taoqi_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 0.997,
+      "event": "play_favor_word_taoqi_behit_fly_02",
+      "text": "唔……",
+      "source": "zh/taoqi_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 2.225,
+      "event": "play_favor_word_taoqi_behit_fly_03",
+      "text": "唔，冷静一点。",
+      "source": "zh/taoqi_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.5,
+      "event": "play_favor_word_taoqi_hp70",
+      "text": "小伤而已，不用担心。",
+      "source": "zh/taoqi_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/17 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2,
+      "event": "play_favor_word_taoqi_hp50",
+      "text": "该打起精神来了。",
+      "source": "zh/taoqi_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/18 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2,
+      "event": "play_favor_word_taoqi_hp30",
+      "text": "是我疏忽了……",
+      "source": "zh/taoqi_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/19 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.524,
+      "event": "play_favor_word_taoqi_die_01",
+      "text": "没能守住……",
+      "source": "zh/taoqi_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 4,
+      "event": "play_favor_word_taoqi_die_02",
+      "text": "我还不够可靠……",
+      "source": "zh/taoqi_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 4,
+      "event": "play_favor_word_taoqi_die_03",
+      "text": "退回墙内。",
+      "source": "zh/taoqi_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.273,
+      "event": "play_favor_word_taoqi_hx_summon",
+      "text": "交给你了。",
+      "source": "zh/taoqi_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/23 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 2,
+      "event": "play_favor_word_taoqi_hx_change",
+      "text": "真可靠。",
+      "source": "zh/taoqi_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/24 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.184,
+      "event": "play_favor_word_taoqi_qte",
+      "text": "我来压阵。",
+      "source": "zh/taoqi_qte.ogg"
+    },
+    {
+      "file": "战斗语音/25 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.5,
+      "event": "play_favor_word_taoqi_enter_battle",
+      "text": "注意观察局势。",
+      "source": "zh/taoqi_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/26 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.5,
+      "event": "play_favor_word_taoqi_fly",
+      "text": "借风使力，很轻松呢。",
+      "source": "zh/taoqi_fly.ogg"
+    },
+    {
+      "file": "战斗语音/27 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 2.001,
+      "event": "play_favor_word_taoqi_hook",
+      "text": "速度真快。",
+      "source": "zh/taoqi_hook.ogg"
+    },
+    {
+      "file": "战斗语音/28 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.959,
+      "event": "play_favor_word_taoqi_scan",
+      "text": "这些东西……能派上用场吧。",
+      "source": "zh/taoqi_scan.ogg"
+    },
+    {
+      "file": "战斗语音/29 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 2.617,
+      "event": "play_favor_word_taoqi_dash",
+      "text": "呼……慢点嘛，不着急。",
+      "source": "zh/taoqi_dash.ogg"
+    },
+    {
+      "file": "战斗语音/30 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 3,
+      "event": "play_favor_word_taoqi_fast_run",
+      "text": "（语气词）",
+      "source": "zh/taoqi_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/31 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 7,
+      "event": "play_favor_word_taoqi_chest_01",
+      "text": "期待惊喜吗？像小孩子一样。",
+      "source": "zh/taoqi_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.77,
+      "event": "play_favor_word_taoqi_chest_02",
+      "text": "今日的运势也不错嘛。",
+      "source": "zh/taoqi_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3,
+      "event": "play_favor_word_taoqi_chest_03",
+      "text": "多多益善。",
+      "source": "zh/taoqi_chest_03.ogg"
+    }
+  ]
+}

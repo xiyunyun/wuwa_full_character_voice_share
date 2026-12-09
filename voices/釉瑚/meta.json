@@ -1,0 +1,545 @@
+{
+  "id": "youhu",
+  "name": "釉瑚",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "f2eb736668aa",
+  "updatedAt": "2026-12-09T07:52:00.580Z",
+  "counts": {
+    "daily": 31,
+    "battle": 28
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 7.911,
+      "event": "play_favor_word_youhu_sys_to_player01",
+      "text": "能够认识我这等鉴宝大师，你很走运嘛！手头有什么稀奇宝贝，速速呈上来~",
+      "source": "zh/youhu_sys_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 9.196,
+      "event": "play_favor_word_youhu_sys_to_player02",
+      "text": "本大师交朋友从来不在乎对方懂不懂鉴宝，反正很难比我厉害啦，哼哼~只要能对古物心存敬畏就好。",
+      "source": "zh/youhu_sys_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 15.071,
+      "event": "play_favor_word_youhu_sys_to_player03",
+      "text": "嘘！我听说呀，到边庭附近朗诵《釉瑚大师诗选》，就会得到岁主保佑哦！没骗你，真的真的！岁主保不保佑不知道，至少我肯定无条件帮你嘛……",
+      "source": "zh/youhu_sys_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 17.091,
+      "event": "play_favor_word_youhu_sys_to_player04",
+      "text": "你给我的感觉和古物很像呢……咳咳！我、我是在进行专业的鉴定！你身体里流淌的频率，有当下的痕迹，也有一些，像是来自遥远的时间，很特别……",
+      "source": "zh/youhu_sys_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 18.239,
+      "event": "play_favor_word_youhu_sys_to_player05",
+      "text": "古物的价值可不能单单用价格来衡量，凝固于其中的情感，才是最珍贵的。比如……要是有器物能够记录此时此刻，见证你我的所思所念，这个器物也会变得价值连城哦。嗯，至少在我心目中是这样的！",
+      "source": "zh/youhu_sys_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 釉瑚的喜好.ogg",
+      "category": "日常语音",
+      "title": "釉瑚的喜好",
+      "duration": 14.497,
+      "event": "play_favor_word_youhu_sys_taste",
+      "text": "我可是鉴宝大师釉瑚，最喜爱的自然是形形色色的古物。听说总有人嫌我聒噪，哼哼，呈上几件俏货给我把玩把玩，我不就安静啦。",
+      "source": "zh/youhu_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 釉瑚的烦恼.ogg",
+      "category": "日常语音",
+      "title": "釉瑚的烦恼",
+      "duration": 22.465,
+      "event": "play_favor_word_youhu_sys_worry",
+      "text": "瑝珑遍地是宝物，何苦盗窃走歪路；捉弄坏蛋真忙碌，累坏了正义的小釉瑚。还有好多掠宝贼没有归还赃物呢，今天也选个幸运贼，让他感受下被本大师支配的恐惧吧！",
+      "source": "zh/youhu_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 13.845,
+      "event": "play_favor_word_youhu_sys_foodlike",
+      "text": "小龙包是瑝珑人对龙的尊奉，喜欢！戍边粮是镇戍军的守护与思念，喜欢！食物也得有内涵，才配得上本大师的品位嘛。",
+      "source": "zh/youhu_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 10.24,
+      "event": "play_favor_word_youhu_sys_foodhate",
+      "text": "怎么会有清茶这么苦的东西啊，反正本大师是吃不得这种苦头的，下次看谁不顺眼，就偷偷灌进他的杯子里吧，嘻嘻~",
+      "source": "zh/youhu_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 21.334,
+      "event": "play_favor_word_youhu_sys_dream",
+      "text": "为什么要摆摊鉴宝？自然是为了促进古物的流通呀~那些真心对待古物的人，我就帮他们牵桥搭线；那些不识货，甚至去骗去偷去造假的家伙，我也得让他们吃吃苦头。哎呀呀，做一个有原则的鉴宝师，真是辛苦啊。",
+      "source": "zh/youhu_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 14.921,
+      "event": "play_favor_word_youhu_sys_story_obj",
+      "text": "世间琳琅，难得圆满，我手中的如意环也不例外……想听故事？付钱付钱，我鉴赏古物是收费的……不对！今天不出摊，给钱也不干。",
+      "source": "zh/youhu_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 24.37,
+      "event": "play_favor_word_youhu_sys_story_exp",
+      "text": "本大师打小就聪明伶俐。以前有个鉴宝师，靠贬低古物，五千钱收购回来，又想十倍价格卖出去。我就偷偷把他那份贬低古物的鉴定报告，贴在了大门口。厉害吧！美中不足是当时我才八岁，腿短跑不快——嘶，现在还觉得脑袋隐隐作痛。",
+      "source": "zh/youhu_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于凌阳.ogg",
+      "category": "日常语音",
+      "title": "关于凌阳",
+      "duration": 7.456,
+      "event": "play_favor_word_youhu_sys_about_lingyang",
+      "text": "瑞狮团表演狮子舞的那个，是叫凌阳吧？他的吉祥话朗朗上口，和我的诗一样，颇有风骨。",
+      "source": "zh/youhu_sys_about_lingyang.ogg"
+    },
+    {
+      "file": "日常语音/14 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 11.503,
+      "event": "play_favor_word_youhu_sys_about_motefei",
+      "text": "虽然接触不多，但从他的言谈举止，可以看出是很有品位的人呢！希望他哪天能来照顾照顾我的鉴宝生意。",
+      "source": "zh/youhu_sys_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/15 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 14.946,
+      "event": "play_favor_word_youhu_sys_about_chixia",
+      "text": "是今巡尉，我可得躲着点……诶别误会啊我可没干过坏事，遇到来路不正的藏品，略施小计让人归还什么的，不算坑蒙拐骗吧！不算……吧？",
+      "source": "zh/youhu_sys_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/16 关于丹瑾.ogg",
+      "category": "日常语音",
+      "title": "关于丹瑾",
+      "duration": 11.669,
+      "event": "play_favor_word_youhu_sys_about_danjin",
+      "text": "虽然年纪相仿，却比我高上一头，她那个玉佩，苍翠欲滴，还怪好看的！只可惜，我从中感受到的频率，都是不圆满的……",
+      "source": "zh/youhu_sys_about_danjin.ogg"
+    },
+    {
+      "file": "日常语音/17 关于鉴心.ogg",
+      "category": "日常语音",
+      "title": "关于鉴心",
+      "duration": 5.833,
+      "event": "play_favor_word_youhu_sys_about_jianxin",
+      "text": "那面镜子吗……啊咧咧那可不得了！不可说，不可说呀！",
+      "source": "zh/youhu_sys_about_jianxin.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 22.047,
+      "event": "play_favor_word_youhu_sys_birthcele",
+      "text": "哎呀，一不小心知道了今天是你的生日，看在我们交情的份上，我随手雕刻一个木制岁主雕像，说是能保佑人在外平安，送你啦~当、当然是今天临时弄出来的呀，就算别人要雕几个月，那本大师天资聪颖心灵手巧，半天就能搞定，不行吗！",
+      "source": "zh/youhu_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 11.188,
+      "event": "play_favor_word_youhu_idle_idle01",
+      "text": "嗯……唔……还是搞不懂这痕迹的来源！哎！",
+      "source": "zh/youhu_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 12.059,
+      "event": "play_favor_word_youhu_idle_idle02",
+      "text": "嗯？想要吗？啊呜！",
+      "source": "zh/youhu_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 9.164,
+      "event": "play_favor_word_youhu_idle_idle03",
+      "text": "……哈！吓到了吧~嘻嘻~",
+      "source": "zh/youhu_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 6.875,
+      "event": "play_favor_word_youhu_sys_introduction",
+      "text": "鉴宝如破迷魂阵，细观岁月辨伪真，鉴宝大师釉瑚是也！",
+      "source": "zh/youhu_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 6.295,
+      "event": "play_favor_word_youhu_sys_gacha",
+      "text": "哇！\n嘻嘻，区区掠宝贼也想抓到本大师？",
+      "source": "zh/youhu_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.474,
+      "event": "play_favor_word_youhu_sys_jointeam_01",
+      "text": "要去鉴定什么新宝贝？",
+      "source": "zh/youhu_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 3.98,
+      "event": "play_favor_word_youhu_sys_jointeam_02",
+      "text": "虽说本大师鉴宝是良心价，但出场费可不一定哦。",
+      "source": "zh/youhu_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.43,
+      "event": "play_favor_word_youhu_sys_jointeam_03",
+      "text": "本大师心情不错，陪你走一趟吧~",
+      "source": "zh/youhu_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 3.749,
+      "event": "play_favor_word_youhu_sys_rankup01",
+      "text": "诶，都是给我的吗？你很有眼光嘛！",
+      "source": "zh/youhu_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 3.009,
+      "event": "play_favor_word_youhu_sys_rankup02",
+      "text": "虽然我已经很强了，但还是谢谢啦！",
+      "source": "zh/youhu_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 5.285,
+      "event": "play_favor_word_youhu_sys_rankup03",
+      "text": "哼哼，本大师现在对好东西不仅看得准，也护得住咯！",
+      "source": "zh/youhu_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 8.704,
+      "event": "play_favor_word_youhu_sys_rankup04",
+      "text": "经我鉴定，我现在所向披靡无人能敌！颤抖吧，那群不珍惜古物的家伙——",
+      "source": "zh/youhu_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 10.501,
+      "event": "play_favor_word_youhu_sys_rankup05",
+      "text": "这种程度的力量，应该能守护好古物的价值了……多亏有你，吾道不孤……啊啊啊有点肉麻，说不出口啦！",
+      "source": "zh/youhu_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击.ogg",
+      "category": "战斗语音",
+      "title": "重击",
+      "duration": 1.244,
+      "event": "play_favor_word_youhu_atk_heavyatk02_01",
+      "text": "别想让大师打眼！",
+      "source": "zh/youhu_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.357,
+      "event": "play_favor_word_youhu_skill_skill01_02",
+      "text": "不错！",
+      "source": "zh/youhu_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.686,
+      "event": "play_favor_word_youhu_skill_skill01_03",
+      "text": "哇噻！",
+      "source": "zh/youhu_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.767,
+      "event": "play_favor_word_youhu_skill_skill02",
+      "text": "没用！",
+      "source": "zh/youhu_skill_skill02.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.877,
+      "event": "play_favor_word_youhu_skill_skill03",
+      "text": "听声…哇啊啊啊！",
+      "source": "zh/youhu_skill_skill03.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.945,
+      "event": "play_favor_word_youhu_skill_skill04",
+      "text": "造型不错！",
+      "source": "zh/youhu_skill_skill04.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.827,
+      "event": "play_favor_word_youhu_skill_skill05",
+      "text": "冰冰凉~哇！",
+      "source": "zh/youhu_skill_skill05.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 0.947,
+      "event": "play_favor_word_youhu_skill_skill06",
+      "text": "瞧仔细了！",
+      "source": "zh/youhu_skill_skill06.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.236,
+      "event": "play_favor_word_youhu_burst_burst_01",
+      "text": "好好品鉴一下！",
+      "source": "zh/youhu_burst_burst_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.296,
+      "event": "play_favor_word_youhu_burst_burst_02",
+      "text": "本大师的运气错不了！",
+      "source": "zh/youhu_burst_burst_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.13,
+      "event": "play_favor_word_youhu_burst_burst_03",
+      "text": "等着大吃一惊吧！",
+      "source": "zh/youhu_burst_burst_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.114,
+      "event": "play_favor_word_youhu_skill_qte",
+      "text": "试试~这个！",
+      "source": "zh/youhu_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/13 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2,
+      "event": "play_favor_word_youhu_com_behitfly_01",
+      "text": "疼疼疼！",
+      "source": "zh/youhu_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.124,
+      "event": "play_favor_word_youhu_com_behitfly_02",
+      "text": "看走眼了！",
+      "source": "zh/youhu_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 0.897,
+      "event": "play_favor_word_youhu_com_hpdown01",
+      "text": "就这点本事？",
+      "source": "zh/youhu_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/16 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 0.949,
+      "event": "play_favor_word_youhu_com_hpdown02",
+      "text": "就这就这？",
+      "source": "zh/youhu_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/17 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.505,
+      "event": "play_favor_word_youhu_com_hpdown03",
+      "text": "下手真狠……",
+      "source": "zh/youhu_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/18 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.656,
+      "event": "play_favor_word_youhu_com_die_02",
+      "text": "别碰……我的珍藏……",
+      "source": "zh/youhu_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/19 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.439,
+      "event": "play_favor_word_youhu_com_die_03",
+      "text": "寒意彻骨……",
+      "source": "zh/youhu_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/20 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.574,
+      "event": "play_favor_word_youhu_skill_hxsummon",
+      "text": "打起来！",
+      "source": "zh/youhu_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/21 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.784,
+      "event": "play_favor_word_youhu_skill_hxchange",
+      "text": "学着点！",
+      "source": "zh/youhu_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/22 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.964,
+      "event": "play_favor_word_youhu_com_engage",
+      "text": "大师出马！",
+      "source": "zh/youhu_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/23 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.114,
+      "event": "play_favor_word_youhu_com_fly_01",
+      "text": "我、我恐高！！",
+      "source": "zh/youhu_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/24 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 1.012,
+      "event": "play_favor_word_youhu_com_hook_01",
+      "text": "要、要飞了？",
+      "source": "zh/youhu_com_hook_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.852,
+      "event": "play_favor_word_youhu_com_scan",
+      "text": "成了成了！",
+      "source": "zh/youhu_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/26 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 0.826,
+      "event": "play_favor_word_youhu_com_openbox_01",
+      "text": "有好东西！",
+      "source": "zh/youhu_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.823,
+      "event": "play_favor_word_youhu_com_openbox_02",
+      "text": "大师助阵，放心开箱！",
+      "source": "zh/youhu_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.231,
+      "event": "play_favor_word_youhu_com_openbox_03",
+      "text": "让我也瞧瞧！",
+      "source": "zh/youhu_com_openbox_03.ogg"
+    }
+  ]
+}

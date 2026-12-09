@@ -1,0 +1,653 @@
+{
+  "id": "maxiaofang",
+  "name": "炽霞",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "99fc594e5511",
+  "updatedAt": "2026-12-09T07:52:01.004Z",
+  "counts": {
+    "daily": 31,
+    "battle": 40
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 14.67,
+      "event": "play_favor_word_chixia_to_player01",
+      "text": "你是不是不记得以前的事了？真可惜，肯定有很多难忘的回忆吧……不过没关系，新的回忆，我可以和你一起创造！",
+      "source": "zh/chixia_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 15.825,
+      "event": "play_favor_word_chixia_to_player02",
+      "text": "马和叔那儿可以买到最新鲜的食材，攀花姨那儿可以吃到最美味的食物。啊，不是因为他俩是我亲戚才这么说的，是真的很好吃！得空，我带你尝尝。",
+      "source": "zh/chixia_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 24.613,
+      "event": "play_favor_word_chixia_to_player03",
+      "text": "攀花姨常说，味蕾是有记忆的，要是吃到熟悉的菜，说不定能想起些什么？想不起来也没关系，香喷喷的美食下肚，心情总会变好的！我希望每个人都开开心心的，特别是你。",
+      "source": "zh/chixia_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 22.875,
+      "event": "play_favor_word_chixia_to_player04",
+      "text": "飞檐赛、英雄戏、城郊的秘密基地……还有好多好多地方想和你一起去。唉，认识你之后，我第一次期盼起休息日——没办法，我也不明白，为什么和你在一起的时间总是过得那么快！",
+      "source": "zh/chixia_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 31.415,
+      "event": "play_favor_word_chixia_to_player05",
+      "text": "就算是我也知道，你和我们不一样……你以后应该会去很远的地方吧？嗯……那到时候，你一定要带上这个火焰英雄的贴纸、这条我亲手编的手绳、这罐我亲手做的冠军辣酱……东西太多了？可，可是，我想让你在别的地方，也能想起我嘛！",
+      "source": "zh/chixia_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 炽霞的喜好.ogg",
+      "category": "日常语音",
+      "title": "炽霞的喜好",
+      "duration": 13.144,
+      "event": "play_favor_word_chixia_taste",
+      "text": "剧院的英雄戏可好看啦！特别是过年的时候，大家热热闹闹坐在一块儿看戏，每个人的脸上都带着笑呢。",
+      "source": "zh/chixia_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 炽霞的烦恼.ogg",
+      "category": "日常语音",
+      "title": "炽霞的烦恼",
+      "duration": 24.144,
+      "event": "play_favor_word_chixia_worry",
+      "text": "戏里的英雄只要“哐哐”两下，就能搞定坏蛋。现实中可没这么简单，坏蛋一茬一茬的，东边打完又从西边冒出来……城郊的残象啦、不怀好意的流寇啦、红衣服的神秘人啦……哼，无论重来多少次，我都会把他们打倒！",
+      "source": "zh/chixia_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 5.208,
+      "event": "play_favor_word_chixia_food_favor",
+      "text": "冠军辣酱，煮鞋底都好吃。",
+      "source": "zh/chixia_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 4.666,
+      "event": "play_favor_word_chixia_food_hate",
+      "text": "挑啥挑嘛，有的吃就不错咯。",
+      "source": "zh/chixia_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 7.907,
+      "event": "play_favor_word_chixia_dream",
+      "text": "成为英雄！成为和飞羽侠、火焰英雄并列的，能帮大家驱散黑暗和恐惧的英雄！",
+      "source": "zh/chixia_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 9.694,
+      "event": "play_favor_word_chixia_story_obj",
+      "text": "以前是火，现在是枪。无论哪种东西，只要能保护大家，我都会紧紧握在手里！",
+      "source": "zh/chixia_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 14.335,
+      "event": "play_favor_word_chixia_story_exp",
+      "text": "小时候我很怕黑，“火焰英雄”总会及时出现驱散黑暗。后来我就不怕了，毕竟，火把就在我自己手中嘛！",
+      "source": "zh/chixia_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 13.985,
+      "event": "play_favor_word_chixia_about_yangyang",
+      "text": "秧秧又温柔又漂亮，说的话也很好听！就是有时候她会说一些我听不懂的漂亮句子，叫什么来着，诗？",
+      "source": "zh/chixia_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/14 关于白芷.ogg",
+      "category": "日常语音",
+      "title": "关于白芷",
+      "duration": 15.07,
+      "event": "play_favor_word_chixia_about_baizhi",
+      "text": "白芷啊，她不太爱说话……但请不要误会，她绝对不是冷冰冰的人！你多和她相处就会明白，她有她自己表达热情的方式。",
+      "source": "zh/chixia_about_baizhi.ogg"
+    },
+    {
+      "file": "日常语音/15 关于吟霖.ogg",
+      "category": "日常语音",
+      "title": "关于吟霖",
+      "duration": 18.807,
+      "event": "play_favor_word_chixia_about_yinlin",
+      "text": "划破夜空的闪电曾经照亮了我前进的方向……后来我明白了，不是每个人都能成为闪电的。那么，做一株小小的火苗也好，也能驱散黑暗，照亮夜空。",
+      "source": "zh/chixia_about_yinlin.ogg"
+    },
+    {
+      "file": "日常语音/16 关于凌阳.ogg",
+      "category": "日常语音",
+      "title": "关于凌阳",
+      "duration": 14.888,
+      "event": "play_favor_word_chixia_about_lingyang",
+      "text": "看英雄戏的剧场里，偶尔会有狮子舞表演。领头的小个子凌阳跳得可好了，那一摆一动，就像活生生的狮子呢！",
+      "source": "zh/chixia_about_lingyang.ogg"
+    },
+    {
+      "file": "日常语音/17 关于漂泊者.ogg",
+      "category": "日常语音",
+      "title": "关于漂泊者",
+      "duration": 11.362,
+      "event": "play_favor_word_chixia_about_zhujue",
+      "text": "人又厉害，话又少。瑝珑有句谚语“会捉鼠的猫不叫”，说的就是你吧！",
+      "source": "zh/chixia_about_zhujue.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 15.824,
+      "event": "play_favor_word_chixia_birthcele",
+      "text": "生日快乐！喏，这是我亲手做的冒菜，特意加了好多好多冠军辣酱哦。赶紧趁热吃了，别怕辣嘛，辣才好啊，红红火火！",
+      "source": "zh/chixia_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 2.794,
+      "event": "play_favor_word_chixia_idle01",
+      "text": "今天，也有好好行侠仗义！",
+      "source": "zh/chixia_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 6.336,
+      "event": "play_favor_word_chixia_idle02",
+      "text": "只要大家都平平安安的，我这枪就算没白耍。",
+      "source": "zh/chixia_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 3.732,
+      "event": "play_favor_word_chixia_idle03",
+      "text": "今巡尉炽霞，时刻准备着！",
+      "source": "zh/chixia_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 5.299,
+      "event": "play_favor_word_chixia_introduction",
+      "text": "今巡尉炽霞，要是遇到什么需要帮忙的事儿，就找我吧！",
+      "source": "zh/chixia_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 4.866,
+      "event": "play_favor_word_chixia_get_card",
+      "text": "正义伙伴炽霞，回应呼唤前来！",
+      "source": "zh/chixia_get_card.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.983,
+      "event": "play_favor_word_chixia_join_team_01",
+      "text": "放心交给我吧！",
+      "source": "zh/chixia_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.136,
+      "event": "play_favor_word_chixia_join_team_02",
+      "text": "来，并肩作战吧！",
+      "source": "zh/chixia_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.955,
+      "event": "play_favor_word_chixia_join_team_03",
+      "text": "闪亮登场！",
+      "source": "zh/chixia_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 2.751,
+      "event": "play_favor_word_chixia_rankup01",
+      "text": "嘿嘿，你还挺够意思嘛！",
+      "source": "zh/chixia_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 7.469,
+      "event": "play_favor_word_chixia_rankup02",
+      "text": "嘿——浑身起劲儿，状态绝佳！让火苗燃烧得更旺盛一些吧！",
+      "source": "zh/chixia_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 8.737,
+      "event": "play_favor_word_chixia_rankup03",
+      "text": "照这个势头下去，很快就能成为闻名今州……哦不，闻名整个瑝珑的大英雄了吧？",
+      "source": "zh/chixia_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 10.753,
+      "event": "play_favor_word_chixia_rankup04",
+      "text": "浑身燃起了热烈又温暖的火焰，一股温和的力量充盈全身……这就是你的力量吗！",
+      "source": "zh/chixia_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 20.133,
+      "event": "play_favor_word_chixia_rankup05",
+      "text": "哦哦！变得比我想象的还要厉害，终于成为大英雄了呢！而指引我前进至此的你，是我最想要保护的人！",
+      "source": "zh/chixia_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.445,
+      "event": "play_favor_word_chixia_skill_01",
+      "text": "看我的！",
+      "source": "zh/chixia_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.026,
+      "event": "play_favor_word_chixia_skill_02",
+      "text": "砰砰砰——！",
+      "source": "zh/chixia_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.689,
+      "event": "play_favor_word_chixia_skill_03",
+      "text": "（语气词）",
+      "source": "zh/chixia_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.888,
+      "event": "play_favor_word_chixia_skill_04",
+      "text": "（语气词）",
+      "source": "zh/chixia_skill_04.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.359,
+      "event": "play_favor_word_chixia_skill_05",
+      "text": "弹无虚发！",
+      "source": "zh/chixia_skill_05.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 2.08,
+      "event": "play_favor_word_chixia_skill_06",
+      "text": "轻轻松松！",
+      "source": "zh/chixia_skill_06.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 1,
+      "event": "play_favor_word_chixia_skill_07",
+      "text": "看招！",
+      "source": "zh/chixia_skill_07.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 1.908,
+      "event": "play_favor_word_chixia_skill_08",
+      "text": "燃起来了！",
+      "source": "zh/chixia_skill_08.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 0.66,
+      "event": "play_favor_word_chixia_skill_09",
+      "text": "（语气词）",
+      "source": "zh/chixia_skill_09.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·十.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十",
+      "duration": 1.728,
+      "event": "play_favor_word_chixia_skill_10",
+      "text": "一击制胜！",
+      "source": "zh/chixia_skill_10.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·十一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十一",
+      "duration": 1.696,
+      "event": "play_favor_word_chixia_skill_11",
+      "text": "正中要害！",
+      "source": "zh/chixia_skill_11.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·十二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十二",
+      "duration": 0.932,
+      "event": "play_favor_word_chixia_skill_12",
+      "text": "（语气词）",
+      "source": "zh/chixia_skill_12.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·十三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十三",
+      "duration": 1,
+      "event": "play_favor_word_chixia_skill_13",
+      "text": "biubiubiu——！",
+      "source": "zh/chixia_skill_13.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·十四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十四",
+      "duration": 1.651,
+      "event": "play_favor_word_chixia_skill_14",
+      "text": "算你倒霉！",
+      "source": "zh/chixia_skill_14.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·十五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十五",
+      "duration": 1.649,
+      "event": "play_favor_word_chixia_skill_15",
+      "text": "热身运动！",
+      "source": "zh/chixia_skill_15.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.123,
+      "event": "play_favor_word_chixia_burst_skill_01",
+      "text": "看好了！",
+      "source": "zh/chixia_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.421,
+      "event": "play_favor_word_chixia_burst_skill_02",
+      "text": "火力全开！",
+      "source": "zh/chixia_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.082,
+      "event": "play_favor_word_chixia_burst_skill_03",
+      "text": "状态绝佳！",
+      "source": "zh/chixia_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 成功闪避.ogg",
+      "category": "战斗语音",
+      "title": "成功闪避",
+      "duration": 1.542,
+      "event": "play_favor_word_chixia_evasion_success",
+      "text": "好险！",
+      "source": "zh/chixia_evasion_success.ogg"
+    },
+    {
+      "file": "战斗语音/20 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.585,
+      "event": "play_favor_word_chixia_behit_fly_01",
+      "text": "（语气词）",
+      "source": "zh/chixia_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/21 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.204,
+      "event": "play_favor_word_chixia_behit_fly_02",
+      "text": "哼，大意了。",
+      "source": "zh/chixia_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/22 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 2.438,
+      "event": "play_favor_word_chixia_behit_fly_03",
+      "text": "轻点嘛！",
+      "source": "zh/chixia_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/23 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.543,
+      "event": "play_favor_word_chixia_hp70",
+      "text": "嘁……区区小伤！",
+      "source": "zh/chixia_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/24 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.97,
+      "event": "play_favor_word_chixia_hp50",
+      "text": "没事啦！",
+      "source": "zh/chixia_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/25 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.875,
+      "event": "play_favor_word_chixia_hp30",
+      "text": "别小看我！",
+      "source": "zh/chixia_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/26 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.999,
+      "event": "play_favor_word_chixia_die_01",
+      "text": "要......保护大家......",
+      "source": "zh/chixia_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 0.999,
+      "event": "play_favor_word_chixia_die_02",
+      "text": "呃啊——",
+      "source": "zh/chixia_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/28 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.698,
+      "event": "play_favor_word_chixia_die_03",
+      "text": "本英雄……才不会……",
+      "source": "zh/chixia_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/29 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 2.276,
+      "event": "play_favor_word_chixia_hx_summon",
+      "text": "正义伙伴！",
+      "source": "zh/chixia_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/30 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.972,
+      "event": "play_favor_word_chixia_hx_change",
+      "text": "英雄变身！",
+      "source": "zh/chixia_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/31 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.676,
+      "event": "play_favor_word_chixia_qte",
+      "text": "该我上场了！",
+      "source": "zh/chixia_qte.ogg"
+    },
+    {
+      "file": "战斗语音/32 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.42,
+      "event": "play_favor_word_chixia_enter_battle",
+      "text": "一口气上吧！",
+      "source": "zh/chixia_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/33 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.851,
+      "event": "play_favor_word_chixia_fly",
+      "text": "飞咯——",
+      "source": "zh/chixia_fly.ogg"
+    },
+    {
+      "file": "战斗语音/34 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.704,
+      "event": "play_favor_word_chixia_hook",
+      "text": "咻——！",
+      "source": "zh/chixia_hook.ogg"
+    },
+    {
+      "file": "战斗语音/35 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.526,
+      "event": "play_favor_word_chixia_scan",
+      "text": "哦？什么什么！",
+      "source": "zh/chixia_scan.ogg"
+    },
+    {
+      "file": "战斗语音/36 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 1.181,
+      "event": "play_favor_word_chixia_dash",
+      "text": "能跟上吗？",
+      "source": "zh/chixia_dash.ogg"
+    },
+    {
+      "file": "战斗语音/37 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 1.602,
+      "event": "play_favor_word_chixia_fast_run",
+      "text": "飞檐走壁！",
+      "source": "zh/chixia_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/38 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 4.262,
+      "event": "play_favor_word_chixia_chest_01",
+      "text": "有啥好东西，我看看？",
+      "source": "zh/chixia_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.637,
+      "event": "play_favor_word_chixia_chest_02",
+      "text": "运气不错嘛！",
+      "source": "zh/chixia_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.531,
+      "event": "play_favor_word_chixia_chest_03",
+      "text": "这次一定能开出好东西！",
+      "source": "zh/chixia_chest_03.ogg"
+    }
+  ]
+}

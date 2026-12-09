@@ -1,0 +1,644 @@
+{
+  "id": "fuluoluo",
+  "name": "弗洛洛",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "3b9a8058c491",
+  "updatedAt": "2026-12-09T07:52:04.477Z",
+  "counts": {
+    "daily": 30,
+    "battle": 40
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 36.475,
+      "event": "play_favor_word_fuluoluo_sys_toplayer01",
+      "text": "别急着离开，这场演出还没有结束。崔克城的深夜属于狂欢的篝火，演出的后半场将在夜半时分开始。甩起手臂，跳起舞步吧，和这座城市一起展现热烈疯狂的一面，在指挥中释放，让音符永远印刻下今夜浓郁而忘情的一切。小心了，我可能会在任意时刻，将指挥棒抛掷出来。",
+      "source": "zh/fuluoluo_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 40.693,
+      "event": "play_favor_word_fuluoluo_sys_toplayer02",
+      "text": "我知道，那首乐曲的不同一定会被发现。即兴发挥的灵感是佩列罗这座城市的馈赠。城里那处叮咚泉的声音，纯粹、清澈，带着些许温暖，第一次听到时我就感觉有些熟悉，指挥时忍不住想着，那就像是……见到了一位许久未见的老友。要去感受一下吗？就当是这次演出的独特续章。",
+      "source": "zh/fuluoluo_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 35.388,
+      "event": "play_favor_word_fuluoluo_sys_toplayer03",
+      "text": "想知道这次演奏的乐曲结构为什么那么有意思吗？我看到了斯科布西边那个巨大的摩天轮。互相平行的两圈小舱彼此追逐、对位精准，就像一首出色的赋格。它们永远有下一次相见，或许彼此还想要更靠近些，却始终无法触碰到对方……一起去成为这首无声乐曲的一部分，怎么样？",
+      "source": "zh/fuluoluo_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 40.014,
+      "event": "play_favor_word_fuluoluo_sys_toplayer04",
+      "text": "多洛利斯的风比想象中的还要凛冽，听众们的不苟言笑与疾风带来的紧张感如出一辙。我在指挥台上听到了风声，我仿佛真的走了出去。我站在风中，让风把所有的发丝吹散，把所有不该存在的思绪、把我一起吹走……哈哈，那个音乐厅老板的话或许没错，我大概是有些疯了吧。",
+      "source": "zh/fuluoluo_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 38.558,
+      "event": "play_favor_word_fuluoluo_sys_toplayer05",
+      "text": "好了，全部说出来了……别想太多，这些话已经存在很久了。以前在心里排演过无数遍这些话说出口时的情景，可其实，它们早就没有了存在的必要。至于为什么现在说了出来……永远不说，太亏了。这些话，相信与否，随你心意。",
+      "source": "zh/fuluoluo_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 弗洛洛的喜好.ogg",
+      "category": "日常语音",
+      "title": "弗洛洛的喜好",
+      "duration": 28.965,
+      "event": "play_favor_word_fuluoluo_sys_taste",
+      "text": "用双手的起落去掌控乐曲的分句、力度的平衡，将音符转为我想要的声音，推动乐团在痛苦和愉悦的波浪中走向动人的极致，谁都无法落后一步，谁也无法逃离其中，直到……直到，得到我心中完美的乐章。",
+      "source": "zh/fuluoluo_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 弗洛洛的烦恼.ogg",
+      "category": "日常语音",
+      "title": "弗洛洛的烦恼",
+      "duration": 8.005,
+      "event": "play_favor_word_fuluoluo_sys_worry",
+      "text": "失败的次数足够多时，就会失去面对失败的情感，也就不再拥有烦恼。",
+      "source": "zh/fuluoluo_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 16.188,
+      "event": "play_favor_word_fuluoluo_sys_foodlike",
+      "text": "红醋栗的味道……只有它在我脑海中留下了印象。又酸又涩？我倒是觉得还好。或许是吃习惯了……",
+      "source": "zh/fuluoluo_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 10.247,
+      "event": "play_favor_word_fuluoluo_sys_foodhate",
+      "text": "肉经过烟熏火烤之后，味道有点像……没什么。",
+      "source": "zh/fuluoluo_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 5.249,
+      "event": "play_favor_word_fuluoluo_sys_dream",
+      "text": "为领悟生生不息，一次次经历。",
+      "source": "zh/fuluoluo_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 69.102,
+      "event": "play_favor_word_fuluoluo_sys_storyobj",
+      "text": "赫卡忒一直站在彼世的分岔路口上，它等在那里，似乎知道有一天我一定会看到它。看清它的那一天，我知道了它的名字，明白了它所代表的界限与选择。它无声地站在那里，提醒我，该在这处转折中做出决定了。我把手放到它的手心里时才终于发现，它也是我。彼世的我，此世的我，自由穿梭于两者之间的我……从那之后，“我”为我把守彼世与此世的边界，为我洞悉一切，看清两个世界中任何极为遥远的地方。",
+      "source": "zh/fuluoluo_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 45.098,
+      "event": "play_favor_word_fuluoluo_sys_storyexp",
+      "text": "超频对残星会的人来说早已习以为常。我目睹着一批又一批的人主动走向它，掌控它，利用它，即便知道它会带来危险与死亡。别急着反驳，换一个角度看，它带来的不只是无望的死路，还有别样的新生。瞧，人是活在安全之下的生物，被恐惧威胁着，依附一切而苟存，拒绝死亡。可我们，应掌握活着和死亡后去活着。",
+      "source": "zh/fuluoluo_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于残星会会长.ogg",
+      "category": "日常语音",
+      "title": "关于残星会会长",
+      "duration": 16.325,
+      "event": "play_favor_word_fuluoluo_sys_about_huizhang",
+      "text": "一个特殊的存在，一个真实存活着的目标和参照……呵，在此基础上，心知肚明的互相利用，反而会让人心安，不是吗？",
+      "source": "zh/fuluoluo_sys_about_huizhang.ogg"
+    },
+    {
+      "file": "日常语音/14 关于克里斯托弗.ogg",
+      "category": "日常语音",
+      "title": "关于克里斯托弗",
+      "duration": 24.005,
+      "event": "play_favor_word_fuluoluo_sys_about_kelisituofu",
+      "text": "想要激发人类真正的、能够与世界真相相抗衡的自由意志是个有意思的事。可惜，脱离生存谈意志，一切就都不过是昙花一现。剧本狭缝间那些不可控的过程和不完美的结局，难道不是在为他时时敲响警钟？",
+      "source": "zh/fuluoluo_sys_about_kelisituofu.ogg"
+    },
+    {
+      "file": "日常语音/15 关于伤痕.ogg",
+      "category": "日常语音",
+      "title": "关于伤痕",
+      "duration": 16.674,
+      "event": "play_favor_word_fuluoluo_sys_about_shanghen",
+      "text": "不按常理出牌的疯子总是即兴的毫无美感，轻易毁掉精心编排好的一切。我不在乎他真正想要的是什么，只希望他能永远离我足够远。",
+      "source": "zh/fuluoluo_sys_about_shanghen.ogg"
+    },
+    {
+      "file": "日常语音/16 关于卡提希娅.ogg",
+      "category": "日常语音",
+      "title": "关于卡提希娅",
+      "duration": 21.332,
+      "event": "play_favor_word_fuluoluo_sys_about_katixiya",
+      "text": "并非人类却能拥有完整的人的意志，神明捏造的出色造物让我向往。如果能在她身上挖掘出成功背后的普世共性，彼岸的回响或许会变得更加动听。",
+      "source": "zh/fuluoluo_sys_about_katixiya.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 22.294,
+      "event": "play_favor_word_fuluoluo_sys_birthcele",
+      "text": "你的生日？今天？哦。\n……\n如果你在期待礼物或者祝福，就在这里继续安心等待吧，漫长的等待也可算是一份礼物。",
+      "source": "zh/fuluoluo_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 20.36,
+      "event": "play_favor_word_fuluoluo_idle_idle01",
+      "text": "（语气词）",
+      "source": "zh/fuluoluo_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 17.358,
+      "event": "play_favor_word_fuluoluo_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/fuluoluo_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 21.521,
+      "event": "play_favor_word_fuluoluo_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/fuluoluo_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 19.747,
+      "event": "play_favor_word_fuluoluo_sys_introduction",
+      "text": "不要对残星会会监感到恐惧，静下心来，把脑海中那些聒噪的杂音去掉，才能留在这里，好好欣赏回荡在彼岸花海的完美旋律，和那即将到来的真正乐土。",
+      "source": "zh/fuluoluo_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 14.818,
+      "event": "play_favor_word_fuluoluo_sys_gacha",
+      "text": "来吧，让我们一起，完成这场万众期待的演奏。",
+      "source": "zh/fuluoluo_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.854,
+      "event": "play_favor_word_fuluoluo_sys_jointeam_01",
+      "text": "邀请……我？",
+      "source": "zh/fuluoluo_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4.064,
+      "event": "play_favor_word_fuluoluo_sys_jointeam_02",
+      "text": "喏，没忘记指挥棒的手感吧？",
+      "source": "zh/fuluoluo_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.975,
+      "event": "play_favor_word_fuluoluo_sys_jointeam_03",
+      "text": "与我合奏？你确定？",
+      "source": "zh/fuluoluo_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 18.855,
+      "event": "play_favor_word_fuluoluo_sys_rankup01",
+      "text": "温馨而伤感的第一乐章隐藏在暗夜中，孤独、寂寞。现在，那些难以忘怀的、幽灵般的低声哭泣却渐渐停了下来。",
+      "source": "zh/fuluoluo_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 15.406,
+      "event": "play_favor_word_fuluoluo_sys_rankup02",
+      "text": "阴暗、悲戚的第二乐章深藏着不安与险恶。不害怕吗，它将有力地举起匕首，刺破生与死的面纱。",
+      "source": "zh/fuluoluo_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 14.168,
+      "event": "play_favor_word_fuluoluo_sys_rankup03",
+      "text": "明快又活泼的第三乐章拥有了幻想中的谐谑气氛，即便悬浮于虚假与不安之上，它也能让音符继续跳下去。",
+      "source": "zh/fuluoluo_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 14.965,
+      "event": "play_favor_word_fuluoluo_sys_rankup04",
+      "text": "果断而有力的第四乐章降下酣畅淋漓的战斗颂歌，在激流的承托下，在广阔无垠的土地上，永远奔腾向前，荡涤一切。",
+      "source": "zh/fuluoluo_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 22.496,
+      "event": "play_favor_word_fuluoluo_sys_rankup05",
+      "text": "这是……最后的华彩。你赋予了它改变，真是出人意料……既然如此，不如坐下来，听我把这首完整的曲子演奏完成。这次有时间了吗？",
+      "source": "zh/fuluoluo_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 1.584,
+      "event": "play_favor_word_fuluoluo_atk_atk04_01",
+      "text": "一同干枯……",
+      "source": "zh/fuluoluo_atk_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 1.851,
+      "event": "play_favor_word_fuluoluo_atk_atk04_02",
+      "text": "完美的徒劳……",
+      "source": "zh/fuluoluo_atk_atk04_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 2.401,
+      "event": "play_favor_word_fuluoluo_atk_atk04_03",
+      "text": "就这样落下……",
+      "source": "zh/fuluoluo_atk_atk04_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 2.599,
+      "event": "play_favor_word_fuluoluo_atk_heavyatk02_01",
+      "text": "聆听回响。",
+      "source": "zh/fuluoluo_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 2.167,
+      "event": "play_favor_word_fuluoluo_atk_heavyatk02_02",
+      "text": "缠绕，生死之间。",
+      "source": "zh/fuluoluo_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 2.783,
+      "event": "play_favor_word_fuluoluo_atk_heavyatk02_03",
+      "text": "哀嚎，欢唱！",
+      "source": "zh/fuluoluo_atk_heavyatk02_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.699,
+      "event": "play_favor_word_fuluoluo_skill_skill01_01",
+      "text": "无谓的噪音。",
+      "source": "zh/fuluoluo_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.894,
+      "event": "play_favor_word_fuluoluo_skill_skill01_02",
+      "text": "抹除吧。",
+      "source": "zh/fuluoluo_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.787,
+      "event": "play_favor_word_fuluoluo_skill_skill01_03",
+      "text": "碍事。",
+      "source": "zh/fuluoluo_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.501,
+      "event": "play_favor_word_fuluoluo_skill_skill01_sp_01",
+      "text": "预备拍，起。",
+      "source": "zh/fuluoluo_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.773,
+      "event": "play_favor_word_fuluoluo_skill_skill01_sp_02",
+      "text": "合拍，准备。",
+      "source": "zh/fuluoluo_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.663,
+      "event": "play_favor_word_fuluoluo_skill_skill01_sp_03",
+      "text": "终止音，收。",
+      "source": "zh/fuluoluo_skill_skill01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣解放·一 (1).ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一 (1)",
+      "duration": 3.053,
+      "event": "play_favor_word_fuluoluo_burst_burst01or02_random_01",
+      "text": "咏叹，往日余音。",
+      "source": "zh/fuluoluo_burst_burst01or02_random_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣解放·一 (2).ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一 (2)",
+      "duration": 3.314,
+      "event": "play_favor_word_fuluoluo_burst_burst01or02_random_01",
+      "text": "咏叹，往日余音。",
+      "source": "zh/fuluoluo_burst_burst01or02_random_01_2.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·二 (1).ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二 (1)",
+      "duration": 3.047,
+      "event": "play_favor_word_fuluoluo_burst_burst01or02_random_02",
+      "text": "这是，枯萎中的绽放。",
+      "source": "zh/fuluoluo_burst_burst01or02_random_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·二 (2).ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二 (2)",
+      "duration": 3.337,
+      "event": "play_favor_word_fuluoluo_burst_burst01or02_random_02",
+      "text": "这是，枯萎中的绽放。",
+      "source": "zh/fuluoluo_burst_burst01or02_random_02_2.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·三 (1).ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三 (1)",
+      "duration": 3.379,
+      "event": "play_favor_word_fuluoluo_burst_burst01or02_random_03",
+      "text": "心灵，不可化为坟墓。",
+      "source": "zh/fuluoluo_burst_burst01or02_random_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·三 (2).ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三 (2)",
+      "duration": 3.228,
+      "event": "play_favor_word_fuluoluo_burst_burst01or02_random_03",
+      "text": "心灵，不可化为坟墓。",
+      "source": "zh/fuluoluo_burst_burst01or02_random_03_2.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 0.682,
+      "event": "play_favor_word_fuluoluo_burst_burst03_01",
+      "text": "嘘……",
+      "source": "zh/fuluoluo_burst_burst03_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 1.194,
+      "event": "play_favor_word_fuluoluo_burst_burst04_01",
+      "text": "湮没。",
+      "source": "zh/fuluoluo_burst_burst04_01.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 0.971,
+      "event": "play_favor_word_fuluoluo_burst_burst04_02",
+      "text": "重奏。",
+      "source": "zh/fuluoluo_burst_burst04_02.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·七",
+      "duration": 0.83,
+      "event": "play_favor_word_fuluoluo_burst_burst04_03",
+      "text": "覆灭。",
+      "source": "zh/fuluoluo_burst_burst04_03.ogg"
+    },
+    {
+      "file": "战斗语音/20 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.423,
+      "event": "play_favor_word_fuluoluo_skill_qte_01",
+      "text": "为我伴奏吧。",
+      "source": "zh/fuluoluo_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1.603,
+      "event": "play_favor_word_fuluoluo_skill_qte_02",
+      "text": "有趣的协奏曲。",
+      "source": "zh/fuluoluo_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/22 变奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·三",
+      "duration": 0.527,
+      "event": "play_favor_word_fuluoluo_skill_qte_03",
+      "text": "跟上。",
+      "source": "zh/fuluoluo_skill_qte_03.ogg"
+    },
+    {
+      "file": "战斗语音/23 受击.ogg",
+      "category": "战斗语音",
+      "title": "受击",
+      "duration": 1.528,
+      "event": "play_favor_word_fuluoluo_com_behitfly_03",
+      "text": "漏了一拍。",
+      "source": "zh/fuluoluo_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/24 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.341,
+      "event": "play_favor_word_fuluoluo_com_hpdown02",
+      "text": "不痛不痒。",
+      "source": "zh/fuluoluo_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/25 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.284,
+      "event": "play_favor_word_fuluoluo_com_hpdown03",
+      "text": "没关系，都一样。",
+      "source": "zh/fuluoluo_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/26 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.803,
+      "event": "play_favor_word_fuluoluo_com_die_01",
+      "text": "再靠近一些，也好……",
+      "source": "zh/fuluoluo_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.795,
+      "event": "play_favor_word_fuluoluo_com_die_02",
+      "text": "我回来了……",
+      "source": "zh/fuluoluo_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/28 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.597,
+      "event": "play_favor_word_fuluoluo_com_die_03",
+      "text": "这里并非终章……",
+      "source": "zh/fuluoluo_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/29 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.744,
+      "event": "play_favor_word_fuluoluo_com_hxsummon",
+      "text": "展现你的意志。",
+      "source": "zh/fuluoluo_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/30 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.66,
+      "event": "play_favor_word_fuluoluo_com_hxchange",
+      "text": "生命的交响。",
+      "source": "zh/fuluoluo_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/31 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 4.233,
+      "event": "play_favor_word_fuluoluo_com_engage",
+      "text": "即将到来的声音，是否足够美妙……",
+      "source": "zh/fuluoluo_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/32 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.299,
+      "event": "play_favor_word_fuluoluo_com_fly_01",
+      "text": "抵达的前奏。",
+      "source": "zh/fuluoluo_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.045,
+      "event": "play_favor_word_fuluoluo_com_scan",
+      "text": "不去看看？",
+      "source": "zh/fuluoluo_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/34 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 1.678,
+      "event": "play_favor_word_fuluoluo_com_accelerate",
+      "text": "还有多远……",
+      "source": "zh/fuluoluo_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/35 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.504,
+      "event": "play_favor_word_fuluoluo_com_openbox_01",
+      "text": "美妙的音色。",
+      "source": "zh/fuluoluo_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/36 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.352,
+      "event": "play_favor_word_fuluoluo_com_openbox_02",
+      "text": "不可或缺。",
+      "source": "zh/fuluoluo_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/37 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.567,
+      "event": "play_favor_word_fuluoluo_com_openbox_03",
+      "text": "你将赋予它们什么意义？",
+      "source": "zh/fuluoluo_com_openbox_03.ogg"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+.cache/
+.uploads/
+.trae-html-share-packages/
+*.log
+
+# 本地抓取脚本不进入公开仓库（语音素材随仓库分发，见 README）
+tools/fetch-voices.mjs

@@ -1,0 +1,905 @@
+{
+  "id": "katixiya",
+  "name": "卡提希娅",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "efdbf26a21b4",
+  "updatedAt": "2026-12-09T07:52:02.908Z",
+  "counts": {
+    "daily": 31,
+    "battle": 68
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 40.377,
+      "event": "play_favor_word_katixiya_sys_toplayer01",
+      "text": "呼、呼……来，这个给你。小心些，刚烤好的栗子面包很烫，但此刻撕开吃最美味！这可是我的独家诀窍，我们关系好才告诉你的噢。回家的感觉真奇妙，虽然我家的屋子早就空了，但小镇这家面包店却还是原来的味道。上次吃到，是我作为圣女夺得桂冠时，那时镇子上到处都是绘制着我在狂欢节上跳舞景象的海报。那支舞，你想看看吗？",
+      "source": "zh/katixiya_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 40.012,
+      "event": "play_favor_word_katixiya_sys_toplayer02",
+      "text": "……虽然在塔中听你说的时候，就觉得很不自在了……但亲耳听到传唱自己故事的戏剧，果然还是让人坐立不安。如果不是你摁住了我，我早就从椅子上跳起来逃离了！年少时候我倒是常常幻想，未来自己也能变成浪漫的冒险故事的主角……但这一刻真的到来时，却不是我预想的那样。拉古那的诗人们添加了太多修饰，如果他们查一下我在神学院时的经文成绩，绝不会给我加上这样一段词藻华丽的独白。",
+      "source": "zh/katixiya_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 38.232,
+      "event": "play_favor_word_katixiya_sys_toplayer03",
+      "text": "又见面了，义人。呵呵……怎么样，我的配合有帮助吗？我不再是那个无力迷茫、只能等待你拯救的少女了，现在的我已能和你并肩而战，为你提供助益了。这是我对你许下的承诺，我会为之将这把剑磨砺得更加锋锐。尽管或许永远也不会兑现，但在命运的螺旋中，如果真有那么一天，我会如承诺的那样击败你……拉住你。",
+      "source": "zh/katixiya_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 63.611,
+      "event": "play_favor_word_katixiya_sys_toplayer04",
+      "text": "在融合了作为「芙露德莉斯」存在的记忆后，我终于明白，那时的“我”为何在水面上见到你时恍惚了片刻。在你刚到达黎那汐塔时，“我”就隐隐感知到了你的存在。一种奇妙的欣喜从心中荡漾开，“我”在高塔最深处想象着你的样子……一个能毁灭“我”的人，一个将为“我”带来解脱的人，会是什么样的？你会像是故事中的正义骑士那样，以长剑斩杀“我”吗？尽管“我”无法选择自己的诞生，却能决定自己因何而死，这依然是幸福的。是你给了“我”这个机会，“弑神者”……而最终的结局，比我想象过的一切都更美好。",
+      "source": "zh/katixiya_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 41.256,
+      "event": "play_favor_word_katixiya_sys_toplayer05",
+      "text": "黎那汐塔的风波尚未结束。诞生于文明的心魔，利维亚坦或许仍会在人们的心灵之海中浮出……我无法离开这片土地太远。每个人都有自己的限制，往往囿于责任，无法追求完全的自由。你和我都一样。但你佩戴的这把剑，由我们联系的频率凝聚而成。它是一种证明，也是我力量的一部分具现化。只要你带着它，我也永远会作为你的剑与你相伴，长久停留在你的……眼瞳深处。",
+      "source": "zh/katixiya_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 卡提希娅的喜好.ogg",
+      "category": "日常语音",
+      "title": "卡提希娅的喜好",
+      "duration": 22.105,
+      "event": "play_favor_word_katixiya_sys_taste",
+      "text": "我喜欢人们的笑容！所以我喜欢狂欢节，也喜欢其他热闹的日子，我喜欢沉浸在快活中的人们，喜欢就连空气都充满甜蜜和笑声的时刻。每当这时候，我就想悄悄走入熙攘的人群中，和大家一起唱，一起跳，一起手拉着手转圈……",
+      "source": "zh/katixiya_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 卡提希娅的烦恼.ogg",
+      "category": "日常语音",
+      "title": "卡提希娅的烦恼",
+      "duration": 16.731,
+      "event": "play_favor_word_katixiya_sys_worry",
+      "text": "…………每次为了战斗使用「芙露德莉斯」的形态时，总是要在心里反复提醒自己，话语呀，动作呀，都得看起来稳重、有气势……啊！总之很难啦！这个真的很难！",
+      "source": "zh/katixiya_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 18.696,
+      "event": "play_favor_word_katixiya_sys_foodlike",
+      "text": "当然是青枝月桂沙拉。它不仅清甜美味，还很有营养，我可以连续三顿都吃沙拉。嗯？不会腻啊，酱汁裹着的青枝果脆脆的、甜甜的，烹饪起来也很方便快捷，就连我也能做得很美味。",
+      "source": "zh/katixiya_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 22.051,
+      "event": "play_favor_word_katixiya_sys_foodhate",
+      "text": "我不太喜欢吃鱼。不知为何，每次想要尝试时，就觉得连手指尖都在抗拒……因为这个，小时候父母总说我挑食。毕竟住在海边，不爱吃鱼就少了很多选择，但我至今还是无法克服这种本能的厌恶感。",
+      "source": "zh/katixiya_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 39.603,
+      "event": "play_favor_word_katixiya_sys_dream",
+      "text": "现在吗？我想当个自由自在的流浪骑士，就像埃格拉小镇流传的骑士故事那样，心怀正义，路见不平就拔剑相助，再帅气地离开！在被修会选为圣女前，这就是我最初的愿望。而现在，这顶冠冕已经不再是我的责任，也不能再是我的责任……我必须远离那些憧憬的目光，做一个无名的守护者。所以，最近我正在复习巡礼骑士时期的野外生存知识~对了，你也帮我想想作为骑士的新代号吧？",
+      "source": "zh/katixiya_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 36.776,
+      "event": "play_favor_word_katixiya_sys_story_obj",
+      "text": "「奥特尔」，我的配剑，我最初的同伴。镇子流传的故事中，好骑士总是有一把心爱的配剑，因此在我得到它时，立刻就被满足的狂喜淹没了。尽管后来我所用的剑越来越多，我仍旧最为珍爱它。每当握住剑柄时，我便能感觉到……我的心没有改变过。即便那是被捏造的心，我也知道，我永远会在被询问的那一刻选择“拯救”。",
+      "source": "zh/katixiya_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 63.317,
+      "event": "play_favor_word_katixiya_sys_story_exp",
+      "text": "我的诞生由鸣式的诅咒和毁灭而来，祂的意志让我戴上冠冕，以圣女的身份披戴荣光、被无数教众追逐与敬爱的目光簇拥。后来，我为了磨灭祂来自信仰的力量，日复一日与之战斗……在被潮水包裹的长梦中，那些熟稔的祈祷声不再温暖，而变成了一种冰冷的悲哀。我曾以为我再也不想听到它们了。但在你将我救出塔后，我又悄悄去到拉古那城旁……啊，我于是知道了，我仍旧不讨厌人们渴望幸福的祈祷。为了不让这些纯粹的声音被扭曲，我仍旧还有许多事需要做、能够做。",
+      "source": "zh/katixiya_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于坎特蕾拉.ogg",
+      "category": "日常语音",
+      "title": "关于坎特蕾拉",
+      "duration": 30.263,
+      "event": "play_favor_word_katixiya_sys_about_kanteleila",
+      "text": "我……夺走了她作为岁主所选圣女的光辉未来。信众们赠给我的好意，我承载的期望与拥有的力量，本该都属于坎特蕾拉——尽管她表现得毫不在意。心性成熟的她，一定早已在翡萨烈家找到了自己的方向。但我永远会记得，是我亏欠了她许多、许多。",
+      "source": "zh/katixiya_sys_about_kanteleila.ogg"
+    },
+    {
+      "file": "日常语音/14 关于菲比.ogg",
+      "category": "日常语音",
+      "title": "关于菲比",
+      "duration": 31.543,
+      "event": "play_favor_word_katixiya_sys_about_feibi",
+      "text": "那女孩有一颗虔诚温柔的心，一直作为修会的圣职者尽力帮助他人，要是论对教义的熟稔，我应该是不如菲比教士的。正因为有许多这样单纯的信众存在，我无法立刻向拉古那人揭示真相……人们出于各种各样的原因需要信仰——不仅仅出于对岁主的虔诚。剥开这层信仰，要面临的考量和困境……",
+      "source": "zh/katixiya_sys_about_feibi.ogg"
+    },
+    {
+      "file": "日常语音/15 关于珂莱塔.ogg",
+      "category": "日常语音",
+      "title": "关于珂莱塔",
+      "duration": 27.624,
+      "event": "play_favor_word_katixiya_sys_about_kelaita",
+      "text": "莫塔里家的二小姐，给城中带来了不少有趣的新商品。这片岛屿如果一直保持闭塞，空气也会变沉闷，拉古那人的确需要能够去往其他地方的新航船、新浪潮。我不太擅长商业上的事，修会的嬷嬷总说我连砍价都不懂……有机会的话，我想和珂莱塔小姐讨教一下其中的诀窍！",
+      "source": "zh/katixiya_sys_about_kelaita.ogg"
+    },
+    {
+      "file": "日常语音/16 关于夏空.ogg",
+      "category": "日常语音",
+      "title": "关于夏空",
+      "duration": 27.562,
+      "event": "play_favor_word_katixiya_sys_about_xiakong",
+      "text": "孩提时的我，总喜欢缠着那些途径小镇的诗人多唱些骑士的故事。有天，离开高塔的我途径一片原野，风为我送来了那美妙的琴声。我站在远处的树下，听夏空轻声吟诵着一首带着埃格拉小镇民歌调子的新诗歌……一眨眼，正午就已经走到黄昏。",
+      "source": "zh/katixiya_sys_about_xiakong.ogg"
+    },
+    {
+      "file": "日常语音/17 关于露帕.ogg",
+      "category": "日常语音",
+      "title": "关于露帕",
+      "duration": 27.389,
+      "event": "play_favor_word_katixiya_sys_about_lupa",
+      "text": "鸣式“融合”的性质，往往会让战斗后的我看起来危险而异常。但露帕从始至终都没有因此与我保持距离，既不小心捧高，也不畏惧远离。她坦率坚韧，也很擅长照顾朋友……虽然不使用「芙露德莉斯」形态的我要比她矮一些，但我还是觉得自己应该是“姐姐”的角色！",
+      "source": "zh/katixiya_sys_about_lupa.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 59.131,
+      "event": "play_favor_word_katixiya_sys_birthcele",
+      "text": "诞生日快乐，{PlayerName}！你不是想问，为什么我要带你来这里吗？看，云层、飞鸟、倒悬的高塔、熔金般的朝霞……只要牵着我的手，我就能带你这样浮在海面上，很有意思吧？等再晚一些的时候，落日就会从天上落入海中，那一刻的景色最为美丽。我曾在塔中日复一日地被迫凝望这风景，因此对它心生厌倦，但现在，一切都已因你而改变。尽管我不是真正的圣女，也并不拥有赐福的能力，但我仍旧想要祝福你——愿你内心最深处的渴望，能得偿所愿。",
+      "source": "zh/katixiya_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 16.435,
+      "event": "play_favor_word_katixiya_idle_idle01",
+      "text": "今天要讲的故事是……正义的骑士，大战邪恶的鸣式！骑士卡提希娅，获胜！",
+      "source": "zh/katixiya_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 14.255,
+      "event": "play_favor_word_katixiya_idle_idle02",
+      "text": "好香呀——",
+      "source": "zh/katixiya_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 28.711,
+      "event": "play_favor_word_katixiya_idle_idle03",
+      "text": "小睡一会儿……是梦啊。",
+      "source": "zh/katixiya_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 26.563,
+      "event": "play_favor_word_katixiya_sys_introduction",
+      "text": "卡提希娅，现在是一名流浪骑士。以恶念诞生的鸣式造物，懵懂前行的修会桂冠，沉眠于风潮中的忤逆者……模仿诗人和作家腔调报出的这些头衔，都已离我远去。未来……就让我们一起探寻吧！“持剑之人”。",
+      "source": "zh/katixiya_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 10.84,
+      "event": "play_favor_word_katixiya_sys_gacha",
+      "text": "流风冠冕，已没入汪洋。你，就是呼唤这把剑的人吗？",
+      "source": "zh/katixiya_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.772,
+      "event": "play_favor_word_katixiya_sys_jointeam_01",
+      "text": "属于骑士的故事开始了！",
+      "source": "zh/katixiya_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.522,
+      "event": "play_favor_word_katixiya_sys_jointeam_02",
+      "text": "这把剑，将循你的意志而动。",
+      "source": "zh/katixiya_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.969,
+      "event": "play_favor_word_katixiya_sys_jointeam_03",
+      "text": "要和我结伴冒险吗？",
+      "source": "zh/katixiya_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 1.258,
+      "event": "play_favor_word_katixiya_sys_rankup01",
+      "text": "我的剑术又精进了！",
+      "source": "zh/katixiya_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 6.004,
+      "event": "play_favor_word_katixiya_sys_rankup02",
+      "text": "感觉到了吗？属于风的频率……正回荡在你我的联结之间。",
+      "source": "zh/katixiya_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 10.614,
+      "event": "play_favor_word_katixiya_sys_rankup03",
+      "text": "在神学院学习时我就知道，如果想要坚守自己的正义，就要付出更多努力与汗水，才能胜过那些意图毁灭正义的幽影。",
+      "source": "zh/katixiya_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 15.837,
+      "event": "play_favor_word_katixiya_sys_rankup04",
+      "text": "躯体中蕴藏的力量，曾让我感到恐惧。如果被它吞噬，我将成为怎样可怖的怪物？……这些噩梦，因你在身侧而逐渐消失。",
+      "source": "zh/katixiya_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 35.219,
+      "event": "play_favor_word_katixiya_sys_rankup05",
+      "text": "命运的涡流将一切席卷，在水中浮浮沉沉时，我也有片刻曾感到不甘。我曾取得的一切成就，得到的一切信赖，都成为了鸣式的食粮……为守护人们获取的力量哺育了敌人，多讽刺。但我知道，不能因这份担忧而驻足不前，岁主延续了我的生命，我必须代替祂守护被留下的一切。",
+      "source": "zh/katixiya_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.843,
+      "event": "play_favor_word_fuludelisi_atk_atk04_pro_01",
+      "text": "赦罪。",
+      "source": "zh/fuludelisi_atk_atk04_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.819,
+      "event": "play_favor_word_fuludelisi_atk_atk04_pro_02",
+      "text": "救济。",
+      "source": "zh/fuludelisi_atk_atk04_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 0.891,
+      "event": "play_favor_word_fuludelisi_atk_atk04_pro_03",
+      "text": "偿赎。",
+      "source": "zh/fuludelisi_atk_atk04_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 1.117,
+      "event": "play_favor_word_fuludelisi_atk_atk05_pro_01",
+      "text": "终抵尾音。",
+      "source": "zh/fuludelisi_atk_atk05_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 1.134,
+      "event": "play_favor_word_fuludelisi_atk_atk05_pro_02",
+      "text": "静候溃灭。",
+      "source": "zh/fuludelisi_atk_atk05_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 1.035,
+      "event": "play_favor_word_fuludelisi_atk_atk05_pro_03",
+      "text": "就此消逝！",
+      "source": "zh/fuludelisi_atk_atk05_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.74,
+      "event": "play_favor_word_katixiya_atk_heavyatk01_02",
+      "text": "别想逃离！",
+      "source": "zh/katixiya_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.517,
+      "event": "play_favor_word_fuludelisi_atk_heavyatk01_02",
+      "text": "破灭。",
+      "source": "zh/fuludelisi_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.62,
+      "event": "play_favor_word_fuludelisi_atk_heavyatk01_01",
+      "text": "止境。",
+      "source": "zh/fuludelisi_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 0.636,
+      "event": "play_favor_word_fuludelisi_atk_heavyatk02_01",
+      "text": "已至！",
+      "source": "zh/fuludelisi_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 0.526,
+      "event": "play_favor_word_fuludelisi_atk_heavyatk02_02",
+      "text": "降临！",
+      "source": "zh/fuludelisi_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 0.924,
+      "event": "play_favor_word_fuludelisi_atk_heavyatk01_pro_01",
+      "text": "踏足深洋。",
+      "source": "zh/fuludelisi_atk_heavyatk01_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 重击·七.ogg",
+      "category": "战斗语音",
+      "title": "重击·七",
+      "duration": 1.08,
+      "event": "play_favor_word_fuludelisi_atk_heavyatk01_pro_02",
+      "text": "浸没涡流。",
+      "source": "zh/fuludelisi_atk_heavyatk01_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 0.348,
+      "event": "play_favor_word_katixiya_atk_fallingatk_end04_01",
+      "text": "斩！",
+      "source": "zh/katixiya_atk_fallingatk_end04_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 0.304,
+      "event": "play_favor_word_katixiya_atk_fallingatk_end04_02",
+      "text": "落！",
+      "source": "zh/katixiya_atk_fallingatk_end04_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 0.346,
+      "event": "play_favor_word_katixiya_atk_fallingatk_end04_03",
+      "text": "破！",
+      "source": "zh/katixiya_atk_fallingatk_end04_03.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.807,
+      "event": "play_favor_word_katixiya_skill_skill01_01",
+      "text": "涤除不净。",
+      "source": "zh/katixiya_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.268,
+      "event": "play_favor_word_katixiya_skill_skill01_02",
+      "text": "坠落吧，恶徒！",
+      "source": "zh/katixiya_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.211,
+      "event": "play_favor_word_katixiya_skill_skill01_03",
+      "text": "高天沉垂。",
+      "source": "zh/katixiya_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.119,
+      "event": "play_favor_word_fuludelisi_skill_skill01_01",
+      "text": "凛风濯洗！",
+      "source": "zh/fuludelisi_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.241,
+      "event": "play_favor_word_fuludelisi_skill_skill01_02",
+      "text": "裁罚净罪！",
+      "source": "zh/fuludelisi_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.334,
+      "event": "play_favor_word_fuludelisi_skill_skill01_03",
+      "text": "涛澜无恕！",
+      "source": "zh/fuludelisi_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 1.51,
+      "event": "play_favor_word_fuludelisi_skill_skill02_01",
+      "text": "毁灭，敲响。",
+      "source": "zh/fuludelisi_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/24 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 1.396,
+      "event": "play_favor_word_fuludelisi_skill_skill02_02",
+      "text": "潮涌，覆落。",
+      "source": "zh/fuludelisi_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/25 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.933,
+      "event": "play_favor_word_katixiya_burst_burst01_01",
+      "text": "汪洋，没向我身。",
+      "source": "zh/katixiya_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.067,
+      "event": "play_favor_word_katixiya_burst_burst01_02",
+      "text": "真容，于此展露。",
+      "source": "zh/katixiya_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.112,
+      "event": "play_favor_word_katixiya_burst_burst01_03",
+      "text": "悔罪，寂然伊始。",
+      "source": "zh/katixiya_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/28 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 3.187,
+      "event": "play_favor_word_fuludelisi_burst_burst01_01",
+      "text": "风潮，吹尽一切！",
+      "source": "zh/fuludelisi_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 2.956,
+      "event": "play_favor_word_fuludelisi_burst_burst01_02",
+      "text": "此剑，斩灭诸恶！",
+      "source": "zh/fuludelisi_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 3.097,
+      "event": "play_favor_word_fuludelisi_burst_burst01_03",
+      "text": "狂澜，分割天地！",
+      "source": "zh/fuludelisi_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/31 共鸣解放·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·七",
+      "duration": 3.294,
+      "event": "play_favor_word_fuludelisi_burst_burst02_01",
+      "text": "堕落，迈向末路。",
+      "source": "zh/fuludelisi_burst_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 共鸣解放·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·八",
+      "duration": 3.224,
+      "event": "play_favor_word_fuludelisi_burst_burst02_02",
+      "text": "亵渎，领受裁决。",
+      "source": "zh/fuludelisi_burst_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 共鸣解放·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·九",
+      "duration": 3.186,
+      "event": "play_favor_word_fuludelisi_burst_burst02_03",
+      "text": "悖德，赞颂陨灭。",
+      "source": "zh/fuludelisi_burst_burst02_03.ogg"
+    },
+    {
+      "file": "战斗语音/34 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 0.548,
+      "event": "play_favor_word_katixiya_skill_qte_01",
+      "text": "崩解！",
+      "source": "zh/katixiya_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/35 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 0.545,
+      "event": "play_favor_word_katixiya_skill_qte_02",
+      "text": "坍落！",
+      "source": "zh/katixiya_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/36 变奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·三",
+      "duration": 0.577,
+      "event": "play_favor_word_katixiya_skill_qte_03",
+      "text": "湮灭！",
+      "source": "zh/katixiya_skill_qte_03.ogg"
+    },
+    {
+      "file": "战斗语音/37 变奏技能·四.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·四",
+      "duration": 0.61,
+      "event": "play_favor_word_fuludelisi_skill_qte_01",
+      "text": "倾泻！",
+      "source": "zh/fuludelisi_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/38 变奏技能·五.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·五",
+      "duration": 0.637,
+      "event": "play_favor_word_fuludelisi_skill_qte_02",
+      "text": "飞散！",
+      "source": "zh/fuludelisi_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/39 变奏技能·六.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·六",
+      "duration": 0.709,
+      "event": "play_favor_word_fuludelisi_skill_qte_03",
+      "text": "消融！",
+      "source": "zh/fuludelisi_skill_qte_03.ogg"
+    },
+    {
+      "file": "战斗语音/40 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.054,
+      "event": "play_favor_word_katixiya_com_behitfly_01",
+      "text": "太莽撞了！",
+      "source": "zh/katixiya_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/41 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.83,
+      "event": "play_favor_word_katixiya_com_behitfly_02",
+      "text": "要发起决斗吗？",
+      "source": "zh/katixiya_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/42 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 0.812,
+      "event": "play_favor_word_fuludelisi_com_behitfly_01",
+      "text": "不值一提。",
+      "source": "zh/fuludelisi_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/43 受击·四.ogg",
+      "category": "战斗语音",
+      "title": "受击·四",
+      "duration": 0.996,
+      "event": "play_favor_word_fuludelisi_com_behitfly_02",
+      "text": "无礼之徒！",
+      "source": "zh/fuludelisi_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/44 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.063,
+      "event": "play_favor_word_katixiya_com_hpdown01",
+      "text": "试炼还在继续。",
+      "source": "zh/katixiya_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/45 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.316,
+      "event": "play_favor_word_katixiya_com_hpdown02",
+      "text": "我不会就此退却。",
+      "source": "zh/katixiya_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/46 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.35,
+      "event": "play_favor_word_katixiya_com_hpdown03",
+      "text": "这把剑，不能碎裂……！",
+      "source": "zh/katixiya_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/47 重伤·四.ogg",
+      "category": "战斗语音",
+      "title": "重伤·四",
+      "duration": 2.995,
+      "event": "play_favor_word_fuludelisi_com_hpdown01",
+      "text": "不过是剑身的擦痕。",
+      "source": "zh/fuludelisi_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/48 重伤·五.ogg",
+      "category": "战斗语音",
+      "title": "重伤·五",
+      "duration": 1.225,
+      "event": "play_favor_word_fuludelisi_com_hpdown02",
+      "text": "棘手的恶念。",
+      "source": "zh/fuludelisi_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/49 重伤·六.ogg",
+      "category": "战斗语音",
+      "title": "重伤·六",
+      "duration": 1.988,
+      "event": "play_favor_word_fuludelisi_com_hpdown03",
+      "text": "鱼影在天际环游……",
+      "source": "zh/fuludelisi_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/50 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 0.895,
+      "event": "play_favor_word_katixiya_com_die_01",
+      "text": "对不起。",
+      "source": "zh/katixiya_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/51 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.793,
+      "event": "play_favor_word_katixiya_com_die_02",
+      "text": "巡礼的终点……",
+      "source": "zh/katixiya_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/52 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.496,
+      "event": "play_favor_word_fuludelisi_com_die_01",
+      "text": "又一个昏暗的长梦。",
+      "source": "zh/fuludelisi_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/53 力竭·四.ogg",
+      "category": "战斗语音",
+      "title": "力竭·四",
+      "duration": 3.46,
+      "event": "play_favor_word_fuludelisi_com_die_02",
+      "text": "嘈杂的浪声在回荡……",
+      "source": "zh/fuludelisi_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/54 力竭·五.ogg",
+      "category": "战斗语音",
+      "title": "力竭·五",
+      "duration": 3.151,
+      "event": "play_favor_word_fuludelisi_com_die_03",
+      "text": "剑身，已然折断。",
+      "source": "zh/fuludelisi_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/55 声骸异能·召唤·一.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤·一",
+      "duration": 0.901,
+      "event": "play_favor_word_katixiya_skill_hxsummon",
+      "text": "祂的眷顾。",
+      "source": "zh/katixiya_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/56 声骸异能·召唤·二.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤·二",
+      "duration": 0.988,
+      "event": "play_favor_word_fuludelisi_skill_hxsummon",
+      "text": "随我共战。",
+      "source": "zh/fuludelisi_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/57 声骸异能·变身·一.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身·一",
+      "duration": 0.93,
+      "event": "play_favor_word_katixiya_skill_hxchange",
+      "text": "扮演“神使”？",
+      "source": "zh/katixiya_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/58 声骸异能·变身·二.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身·二",
+      "duration": 1.765,
+      "event": "play_favor_word_fuludelisi_skill_hxchange",
+      "text": "你期望怎样的姿态？",
+      "source": "zh/fuludelisi_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/59 进战提醒·一.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒·一",
+      "duration": 1.337,
+      "event": "play_favor_word_katixiya_com_engage",
+      "text": "骑士的对手出现了！",
+      "source": "zh/katixiya_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/60 进战提醒·二.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒·二",
+      "duration": 1.183,
+      "event": "play_favor_word_fuludelisi_com_engage",
+      "text": "必将歼灭幽影。",
+      "source": "zh/fuludelisi_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/61 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.863,
+      "event": "play_favor_word_katixiya_com_fly_01",
+      "text": "我也能飞哦。",
+      "source": "zh/katixiya_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/62 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.537,
+      "event": "play_favor_word_katixiya_com_scan",
+      "text": "骑士的直觉告诉我，在那边！",
+      "source": "zh/katixiya_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/63 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.435,
+      "event": "play_favor_word_katixiya_com_openbox_01",
+      "text": "是故事里常说的宝藏……！",
+      "source": "zh/katixiya_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/64 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.897,
+      "event": "play_favor_word_katixiya_com_openbox_02",
+      "text": "“干粮经费”增加了~",
+      "source": "zh/katixiya_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/65 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 4.592,
+      "event": "play_favor_word_katixiya_com_openbox_03",
+      "text": "这一章，就叫《骑士的大丰收》吧？",
+      "source": "zh/katixiya_com_openbox_03.ogg"
+    },
+    {
+      "file": "战斗语音/66 获得补给·四.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·四",
+      "duration": 1.321,
+      "event": "play_favor_word_fuludelisi_com_openbox_01",
+      "text": "想要得到什么？",
+      "source": "zh/fuludelisi_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/67 获得补给·五.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·五",
+      "duration": 0.83,
+      "event": "play_favor_word_fuludelisi_com_openbox_02",
+      "text": "很幸运。",
+      "source": "zh/fuludelisi_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/68 获得补给·六.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·六",
+      "duration": 2.114,
+      "event": "play_favor_word_fuludelisi_com_openbox_03",
+      "text": "此为祈求财富的回应。",
+      "source": "zh/fuludelisi_com_openbox_03.ogg"
+    }
+  ]
+}

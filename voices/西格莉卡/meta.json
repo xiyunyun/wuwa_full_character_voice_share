@@ -1,0 +1,671 @@
+{
+  "id": "xigelika",
+  "name": "西格莉卡",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "84fdd1acd48d",
+  "updatedAt": "2026-12-09T07:52:03.822Z",
+  "counts": {
+    "daily": 31,
+    "battle": 42
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 10.162,
+      "event": "play_favor_word_xigelika_sys_toplayer01",
+      "text": "前辈，下个周末有空吗？要不要和我一起回浮光林玩？我知道有个地方，有好多好多很好吃的黄昏蜜罐！",
+      "source": "zh/xigelika_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 17.499,
+      "event": "play_favor_word_xigelika_sys_toplayer02",
+      "text": "这些日灵是我的朋友。我知道它们总有一天要归于树中，化为小小的火星。朋友离开的时候当然会难过，但它们说过了，这是它们的选择。",
+      "source": "zh/xigelika_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 39.315,
+      "event": "play_favor_word_xigelika_sys_toplayer03",
+      "text": "从很小的时候起，我就开始研究这些符文。在我看来，它们是立体的，广阔的。它们代表一段历史、一个坐标，就像白铁木上的一条条记录过去的石缝。在解读它们的时候，我能看到一些未知的文明的投影……那些投影广阔而浩瀚，让我常常在想，也许我在解读这些符文的时候，符文也在解读我呢？",
+      "source": "zh/xigelika_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 53.769,
+      "event": "play_favor_word_xigelika_sys_toplayer04",
+      "text": "那件事后，我和妈妈通电话，把我们一起解谜的事情告诉了她。我说，其实我一直觉得自己不够好，也好几次想要放弃。每当这时，前辈都会安慰我，告诉我：即便失败也没关系。或许就是想到这些，我才能战胜暗面中的那个我……妈妈听了后好久没说话，我问她怎么了，她才和我说：一直以来辛苦了。我……我没想到她会这样说，但闭上眼睛，我想：真好啊。",
+      "source": "zh/xigelika_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 28.95,
+      "event": "play_favor_word_xigelika_sys_toplayer05",
+      "text": "现在，我想学习更多有意思的知识，还想去一些曾经没去过的地方看看。我不会无视大家的期待，但也会做更多只有自己才能去体验的事。前辈之前说过那么多有趣的地方，今州、七丘、拉古那……有机会的话，我也想去看看！到时候，可以叫上前辈，一起去逛逛吗？",
+      "source": "zh/xigelika_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 西格莉卡的喜好.ogg",
+      "category": "日常语音",
+      "title": "西格莉卡的喜好",
+      "duration": 39.095,
+      "event": "play_favor_word_xigelika_sys_taste",
+      "text": "在我们那，拥抱具有特殊的含义。离家的时候，我们会用拥抱为游子的旅途祝福；归家的时候，我们也会用拥抱表达喜悦。毕竟，冰原上那样冷，冷到空气都结冰。要在那样的天地里跋涉，最需要的就是一些像羽毛一样轻盈的温暖吧。所以呀，前辈，要来个拥抱吗？",
+      "source": "zh/xigelika_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 西格莉卡的烦恼.ogg",
+      "category": "日常语音",
+      "title": "西格莉卡的烦恼",
+      "duration": 9.311,
+      "event": "play_favor_word_xigelika_sys_worry",
+      "text": "可以的话，我想和大家一起做很久的朋友。但我知道，时间有自己的想法。",
+      "source": "zh/xigelika_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 26.614,
+      "event": "play_favor_word_xigelika_sys_foodlike",
+      "text": "每次从家里回学校，妈妈都会让我带上好大一罐喀拉喀拉。那些都是她亲手做的，每一颗都很甜。她每次会用冰块将罐子小心地包起来，这样等我吃到的时候，喀拉喀拉也还是脆脆的。所以每次我拿到的罐子都沉甸甸的，里面装满了我抱不下的温暖。",
+      "source": "zh/xigelika_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 37.972,
+      "event": "play_favor_word_xigelika_sys_foodhate",
+      "text": "你吃过烤蕨团吗？别吃，千万别吃！真的很苦，苦到我每次看到它都牙齿打架……要是一定要吃它的话，我宁愿去吃食堂！虽然食堂的那些东西根本不算食物……等等，你说食堂明天的菜单会是烤蕨团果冻？天哪，烤蕨团已经很恐怖了，连食物都不算的烤蕨团，我……",
+      "source": "zh/xigelika_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 16.323,
+      "event": "play_favor_word_xigelika_sys_dream",
+      "text": "现在，我还是想满足大家的期待！但我不会强迫自己，更不会因为可能的失败停步不前。因为我知道，这是我自己决定要做的事，我会尽自己的全力！",
+      "source": "zh/xigelika_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 29.815,
+      "event": "play_favor_word_xigelika_sys_storyobj",
+      "text": "我的这个发饰是爸爸送我的，他总是穿梭冰原，带回很多奇奇怪怪的东西。他说，我们的生活不该止于浮光林。嗯……以后有机会的话，我也会出去看看。然后呢……就给族里的弟弟妹妹们带回去一些有趣的故事吧。",
+      "source": "zh/xigelika_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 58.233,
+      "event": "play_favor_word_xigelika_sys_storyexp",
+      "text": "小时候，妈妈带我在冰原放牧隧群。晚上，我就躺在隧群的背上看天上一颗又一颗星星。妈妈说，每一颗星星都是谜题的端点，她将那些星星一颗一颗连起。那一瞬间，好像一切都不一样了！星星不再是无序散落在天幕上的金子，它们每一颗都有自己的意义——那就是我对“谜题”最初的理解。什么是谜题？什么是解，什么是答案？谜题是整片「星空」，解是找到其中的联系，而「答案」就藏在找出联系的那一个瞬间里。",
+      "source": "zh/xigelika_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于达妮娅.ogg",
+      "category": "日常语音",
+      "title": "关于达妮娅",
+      "duration": 38.576,
+      "event": "play_favor_word_xigelika_sys_about_daniya",
+      "text": "娅娅她虽然总说：做不完的事情就不要做了。把那些麻烦的、让人难过的事情丢掉，逃避一下就会轻松很多。虽然她这样说，但我每次坚持着忙到很晚的时候，她也只是在旁边陪着我。有时候我在想，其实她才是最不想逃掉的那个。不过，她从不说自己的事，我看不清楚她。但可以的话，我想和她做很久的朋友。",
+      "source": "zh/xigelika_sys_about_daniya.ogg"
+    },
+    {
+      "file": "日常语音/14 关于琳奈.ogg",
+      "category": "日常语音",
+      "title": "关于琳奈",
+      "duration": 14.666,
+      "event": "play_favor_word_xigelika_sys_about_linnai",
+      "text": "琳奈前辈经常就像风一样来，风一样去。在她走过的地方，总会留下一些绚丽的色彩。那些色彩是她留下的谜题，而她脸上的笑容就是谜底。",
+      "source": "zh/xigelika_sys_about_linnai.ogg"
+    },
+    {
+      "file": "日常语音/15 关于爱弥斯.ogg",
+      "category": "日常语音",
+      "title": "关于爱弥斯",
+      "duration": 13.796,
+      "event": "play_favor_word_xigelika_sys_about_aimisi",
+      "text": "我真的很喜欢飞行雪绒的歌！但她上次突然开歌友会的时候，我正在冰原考察……要、要是还有机会的话，我一定要去她的歌友会看看！",
+      "source": "zh/xigelika_sys_about_aimisi.ogg"
+    },
+    {
+      "file": "日常语音/16 关于陆·赫斯.ogg",
+      "category": "日常语音",
+      "title": "关于陆·赫斯",
+      "duration": 34.814,
+      "event": "play_favor_word_xigelika_sys_about_luhesi",
+      "text": "学院庆典的事情结束后，有几个同学说要一起送陆医生锦旗。似乎在大家感觉难过的时候，陆医生都陪在大家身边，照顾大家的状态，和每个人都聊了很久。有人说要在锦旗上写“星炬学院最好的心灵疗愈师”“最好的医生和最好的导师”……我想，要是我写的话，我就在上面写：“会随身带糖果的人”。",
+      "source": "zh/xigelika_sys_about_luhesi.ogg"
+    },
+    {
+      "file": "日常语音/17 关于洛瑟菈.ogg",
+      "category": "日常语音",
+      "title": "关于洛瑟菈",
+      "duration": 27.338,
+      "event": "play_favor_word_xigelika_sys_about_luosela",
+      "text": "洛瑟菈校长的课很有意思，之前她讲罗伊人服饰史的时候，还临时开了个穿搭讲座！想抢她的课可不那么容易，每次放出她的讲座消息，我都得盯着系统按，生怕错过！之前有个老师评价论坛，洛瑟菈校长的页面下面都是同学在哀嚎：明明校长什么都教，怎么课还那么难抢……",
+      "source": "zh/xigelika_sys_about_luosela.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 31.09,
+      "event": "play_favor_word_xigelika_sys_birthcele",
+      "text": "今天是前辈的生日吧！前辈，生日快乐！这一整箱礼物都是你的。你看！这是一整罐喀拉喀拉，这是织有祝福符文的围巾，这是毛绒绒的日灵玩偶……还有这个，这是我做的指日石，无论何时何地，它都能为你指引太阳的方向。我希望，阳光永远伴随你，你想要的都会实现！",
+      "source": "zh/xigelika_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 28.762,
+      "event": "play_favor_word_xigelika_idle_idle01",
+      "text": "来，看镜头……一、二、三……",
+      "source": "zh/xigelika_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 17.781,
+      "event": "play_favor_word_xigelika_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/xigelika_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 28.663,
+      "event": "play_favor_word_xigelika_idle_idle03",
+      "text": "喂。妈妈——嗯……我最近挺好的，还交了些新朋友……\n你们呢，还好吗？……嗯，我知道，你也照顾好自己。\n想吃家里做的喀拉喀拉……\n成绩……还好！你们就放心吧，嗯，嗯，好，我会的……",
+      "source": "zh/xigelika_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 7.545,
+      "event": "play_favor_word_xigelika_sys_introduction",
+      "text": "嗨，我是西格莉卡！想了解符文的含义？有事情需要帮忙？那找我就好啦！",
+      "source": "zh/xigelika_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 14.561,
+      "event": "play_favor_word_xigelika_sys_gacha",
+      "text": "我会把这些，全都珍藏在心里。",
+      "source": "zh/xigelika_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 0.901,
+      "event": "play_favor_word_xigelika_sys_jointeam_01",
+      "text": "金子一样的……",
+      "source": "zh/xigelika_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 1.205,
+      "event": "play_favor_word_xigelika_sys_jointeam_02",
+      "text": "我会找到谜底。",
+      "source": "zh/xigelika_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.12,
+      "event": "play_favor_word_xigelika_sys_jointeam_03",
+      "text": "符文会告诉我们方向。",
+      "source": "zh/xigelika_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 2.806,
+      "event": "play_favor_word_xigelika_sys_rankup01",
+      "text": "现在，我们画下一个起点……",
+      "source": "zh/xigelika_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 3.403,
+      "event": "play_favor_word_xigelika_sys_rankup02",
+      "text": "语义落下的时候，符文就会亮起来。",
+      "source": "zh/xigelika_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 7.321,
+      "event": "play_favor_word_xigelika_sys_rankup03",
+      "text": "我读到更多……原来一直纠结的，是这么一回事。",
+      "source": "zh/xigelika_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 10.753,
+      "event": "play_favor_word_xigelika_sys_rankup04",
+      "text": "从平面到立体，这些符文的含义在我眼前展开，它们是那样的浩瀚……",
+      "source": "zh/xigelika_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 26.406,
+      "event": "play_favor_word_xigelika_sys_rankup05",
+      "text": "我……哭了？我、我没想到，我居然真的能触及语义本身，它们是那样美、那样耀眼……我能走到这里，能看到这么多……谢谢你，前辈。",
+      "source": "zh/xigelika_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻.ogg",
+      "category": "战斗语音",
+      "title": "普攻",
+      "duration": 0.933,
+      "event": "play_favor_word_xigelika_skill_skill01_01",
+      "text": "我踢！",
+      "source": "zh/xigelika_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.513,
+      "event": "play_favor_word_xigelika_atk_heavyatk01_01",
+      "text": "嘿呀！",
+      "source": "zh/xigelika_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 2.221,
+      "event": "play_favor_word_xigelika_atk_heavyatk01_02",
+      "text": "就是这个。",
+      "source": "zh/xigelika_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/04 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.737,
+      "event": "play_favor_word_xigelika_atk_heavyatk01_03",
+      "text": "找到你了。",
+      "source": "zh/xigelika_atk_heavyatk01_03.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 0.58,
+      "event": "play_favor_word_xigelika_atk_heavyatk02_01",
+      "text": "帮帮忙！",
+      "source": "zh/xigelika_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 2.399,
+      "event": "play_favor_word_xigelika_atk_heavyatk02_02",
+      "text": "啾噜！",
+      "source": "zh/xigelika_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 0.726,
+      "event": "play_favor_word_xigelika_atk_heavyatk02_03",
+      "text": "滑——一下。",
+      "source": "zh/xigelika_atk_heavyatk02_03.ogg"
+    },
+    {
+      "file": "战斗语音/08 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 0.625,
+      "event": "play_favor_word_xigelika_atk_fallingatk_start_01",
+      "text": "咕噜噜——",
+      "source": "zh/xigelika_atk_fallingatk_start_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 0.699,
+      "event": "play_favor_word_xigelika_atk_fallingatk_start_02",
+      "text": "轻轻……",
+      "source": "zh/xigelika_atk_fallingatk_start_02.ogg"
+    },
+    {
+      "file": "战斗语音/10 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 0.694,
+      "event": "play_favor_word_xigelika_atk_fallingatk_end_01",
+      "text": "嘿！",
+      "source": "zh/xigelika_atk_fallingatk_end_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 空中攻击·四.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·四",
+      "duration": 0.472,
+      "event": "play_favor_word_xigelika_atk_fallingatk_end_02",
+      "text": "……落下！",
+      "source": "zh/xigelika_atk_fallingatk_end_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.928,
+      "event": "play_favor_word_xigelika_skill_skill02_01",
+      "text": "风的语义。",
+      "source": "zh/xigelika_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.943,
+      "event": "play_favor_word_xigelika_skill_skill02_02",
+      "text": "感受吹息。",
+      "source": "zh/xigelika_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.809,
+      "event": "play_favor_word_xigelika_skill_skill03_01",
+      "text": "小心啦——",
+      "source": "zh/xigelika_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.957,
+      "event": "play_favor_word_xigelika_skill_skill03_02",
+      "text": "一、二、三……",
+      "source": "zh/xigelika_skill_skill03_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.175,
+      "event": "play_favor_word_xigelika_skill_skill04_01",
+      "text": "你知道“爆炸”吗？",
+      "source": "zh/xigelika_skill_skill04_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.581,
+      "event": "play_favor_word_xigelika_skill_skill04_02",
+      "text": "嘭！",
+      "source": "zh/xigelika_skill_skill04_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 1.249,
+      "event": "play_favor_word_xigelika_skill_skill04_03",
+      "text": "好好炸开吧。",
+      "source": "zh/xigelika_skill_skill04_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 1.427,
+      "event": "play_favor_word_xigelika_skill_skill05_01",
+      "text": "给我记住！",
+      "source": "zh/xigelika_skill_skill05_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 1.017,
+      "event": "play_favor_word_xigelika_skill_skill05_02",
+      "text": "冷静下来！",
+      "source": "zh/xigelika_skill_skill05_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.928,
+      "event": "play_favor_word_xigelika_burst_burst01_01",
+      "text": "点亮语义！",
+      "source": "zh/xigelika_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.345,
+      "event": "play_favor_word_xigelika_burst_burst01_02",
+      "text": "要荡到星星上。",
+      "source": "zh/xigelika_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 4.914,
+      "event": "play_favor_word_xigelika_burst_burst01_03",
+      "text": "呼呀——",
+      "source": "zh/xigelika_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/24 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 0.567,
+      "event": "play_favor_word_xigelika_skill_qte",
+      "text": "让我来。",
+      "source": "zh/xigelika_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.496,
+      "event": "play_favor_word_xigelika_com_behitfly_01",
+      "text": "咦！好疼！",
+      "source": "zh/xigelika_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.047,
+      "event": "play_favor_word_xigelika_com_behitfly_02",
+      "text": "飞出去了！",
+      "source": "zh/xigelika_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.785,
+      "event": "play_favor_word_xigelika_com_behitfly_03",
+      "text": "小心一些。",
+      "source": "zh/xigelika_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.368,
+      "event": "play_favor_word_xigelika_com_hpdown01",
+      "text": "有些小失误。",
+      "source": "zh/xigelika_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.289,
+      "event": "play_favor_word_xigelika_com_hpdown02",
+      "text": "这样就可以吗？",
+      "source": "zh/xigelika_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/30 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.357,
+      "event": "play_favor_word_xigelika_com_hpdown03",
+      "text": "别想定义我。",
+      "source": "zh/xigelika_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.737,
+      "event": "play_favor_word_xigelika_com_die_01",
+      "text": "没托住那些……期望……",
+      "source": "zh/xigelika_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.231,
+      "event": "play_favor_word_xigelika_com_die_02",
+      "text": "星星也会坠落……",
+      "source": "zh/xigelika_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.028,
+      "event": "play_favor_word_xigelika_com_die_03",
+      "text": "是我错了吗……",
+      "source": "zh/xigelika_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.816,
+      "event": "play_favor_word_xigelika_com_hxsummon",
+      "text": "多一些朋友。",
+      "source": "zh/xigelika_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/35 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.994,
+      "event": "play_favor_word_xigelika_com_hxchange",
+      "text": "我也是日灵啦。",
+      "source": "zh/xigelika_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/36 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.103,
+      "event": "play_favor_word_xigelika_com_engage",
+      "text": "我会解开谜题。",
+      "source": "zh/xigelika_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/37 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.141,
+      "event": "play_favor_word_xigelika_com_fly_01",
+      "text": "就像鸟儿一样……",
+      "source": "zh/xigelika_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/38 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.628,
+      "event": "play_favor_word_xigelika_com_scan",
+      "text": "谜底就藏在附近呀。",
+      "source": "zh/xigelika_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/39 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.973,
+      "event": "play_favor_word_xigelika_com_accelerate",
+      "text": "比兔子更快。",
+      "source": "zh/xigelika_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3.264,
+      "event": "play_favor_word_xigelika_com_openbox_01",
+      "text": "像星星一样！",
+      "source": "zh/xigelika_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.512,
+      "event": "play_favor_word_xigelika_com_openbox_02",
+      "text": "这是解谜的奖励。",
+      "source": "zh/xigelika_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/42 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.167,
+      "event": "play_favor_word_xigelika_com_openbox_03",
+      "text": "收好收好。",
+      "source": "zh/xigelika_com_openbox_03.ogg"
+    }
+  ]
+}

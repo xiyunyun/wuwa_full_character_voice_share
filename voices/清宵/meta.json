@@ -1,0 +1,779 @@
+{
+  "id": "qingxiao",
+  "name": "清宵",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "74ad7d21f907",
+  "updatedAt": "2026-12-09T07:52:03.234Z",
+  "counts": {
+    "daily": 33,
+    "battle": 52
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 34.426,
+      "event": "play_favor_word_qingxiao_sys_toplayer01",
+      "text": "上回周游瑝珑已是数百年前，如今各州应有了不小的变化。等该做的事做成了，我想外出云游一段时日。也许，我可以去更远的地方，顺着你苏醒以来的行迹走走。听说黎那汐塔还有位从海潮中领悟剑道的圣女？若能拜访交流一番，想必会有不少新体悟。",
+      "source": "zh/qingxiao_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 33.618,
+      "event": "play_favor_word_qingxiao_sys_toplayer02",
+      "text": "我惯常在琴中温养剑意，剑意本就因心念而生，久而久之，我的琴音里便混入了不少心音。但我此前从未想过，有人能直接从琴音中读出我的心绪。高山流水，知音难觅。待到云开月明，再听我为你抚一曲吧。",
+      "source": "zh/qingxiao_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 37.207,
+      "event": "play_favor_word_qingxiao_sys_toplayer03",
+      "text": "之前的那场守城战，来晚的我在高处俯视满目疮痍的战场，望见了奋战其中的你。那一刻，我们的位置与当年互换了，我也理解了你那时的心情。从过去到现在，你总会为了不确定的未来尽心竭力。即使我们所做的一切，最终只是将潮水推迟了片刻，也绝非徒劳。",
+      "source": "zh/qingxiao_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 29.095,
+      "event": "play_favor_word_qingxiao_sys_toplayer04",
+      "text": "这个起手式，你可认得？嗯，这就是我踏上修行前惯用的剑招，也是我当初习剑的契机。接下来的比剑无关共鸣力，仅仅是剑法和心力的较量。谁输了，谁就负责扫道馆门前的落叶吧。徒儿，看剑。",
+      "source": "zh/qingxiao_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 54.423,
+      "event": "play_favor_word_qingxiao_sys_toplayer05",
+      "text": "徒儿，玄方地界只是你漫长旅途的暂歇之地，不久后，你想必会再度远行。这段相处的时日，于我已是难得可贵。下次重逢，会是相隔数月，相隔数年，还是如曾经那般，相隔百年？嗯……来日方长，总有相见的机会。待到那时，你我只需将一路的见闻，尽数交托给手中的剑。仅是剑意相接，便胜过千言万语了。",
+      "source": "zh/qingxiao_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 清宵的喜好.ogg",
+      "category": "日常语音",
+      "title": "清宵的喜好",
+      "duration": 29.983,
+      "event": "play_favor_word_qingxiao_sys_taste",
+      "text": "修行的间歇，我会记述当下的见闻和体悟。自习得凌空书字后，我就很少使用纸笔，更多时候，是用剑气在内景中铭刻旧事。刻下来了，便难忘记。世事如过眼云烟，但只要仍有人记得，便不算完全消散。",
+      "source": "zh/qingxiao_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 清宵的烦恼.ogg",
+      "category": "日常语音",
+      "title": "清宵的烦恼",
+      "duration": 29.328,
+      "event": "play_favor_word_qingxiao_sys_worry",
+      "text": "我头顶的双角与共鸣力相伴而生，维持如今形态已逾百年。近来，它竟隐隐有生长的趋势。如果它将来再往上延伸几寸，多少会有些不适应。若真如此，或许我可以用剑削……没什么。",
+      "source": "zh/qingxiao_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 33.555,
+      "event": "play_favor_word_qingxiao_sys_foodlike",
+      "text": "我对饮食没有偏好，修行本就要节制口腹之欲，乃至常年服气辟谷。若说有什么印象深刻的，便是当年渊城朝月会期间，在渊中鲜里尝过的那些菜肴了。尽管渊城已经逝去，它们的味道仍然传承至今。",
+      "source": "zh/qingxiao_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 19.672,
+      "event": "play_favor_word_qingxiao_sys_foodhate",
+      "text": "重州菜大多用料浓厚，口味辛辣，我吃不习惯。心知道了，便在请我品尝的糕点里偷偷加了些产自重州的辣酱。当时我虽然不动声色，还是忍不住喝了不少茶水……",
+      "source": "zh/qingxiao_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 36.053,
+      "event": "play_favor_word_qingxiao_sys_dream",
+      "text": "成仙得道……？那是大多数修行者所希求的终点，我也曾想过。但大道无垠，翻过高山之后，所见的仍是高山。我们总是行在路上，无非是谁走得更远一些。事到如今，我潜心修行，磨砺剑道，不过是……图个心安。",
+      "source": "zh/qingxiao_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 53.728,
+      "event": "play_favor_word_qingxiao_sys_storyobj",
+      "text": "当初我拜师修行，却很难静下心，便瞒着师父在身上缠了不少据说有清心效力的丝带。此举果然有了成效，随着修为精进，我便一根根解了下来，只留了左手上这些。后来我才得知，师父从一开始就知道，只是当面没戳穿。她说这些丝带其实没什么神奇功效，我不过是借此得了些信心，少了些杂念。现在我留着它，也是为了提醒自己——修行贵在心诚。",
+      "source": "zh/qingxiao_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 42.389,
+      "event": "play_favor_word_qingxiao_sys_storyexp",
+      "text": "我在玄方地界这些年，偶尔会下山助人。久而久之，山下便有了不少关于我的传闻，其中夸张的成分总要多些。有人奉我为行满功成的仙人，在家中供奉香火，也有人将镇玄司骑当做无所不能的象征。起初我还会否认，后来便听之任之了。毕竟，“玄方地界有仙人坐镇”，这种说法总会让人们安心一些。",
+      "source": "zh/qingxiao_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于心.ogg",
+      "category": "日常语音",
+      "title": "关于心",
+      "duration": 42.256,
+      "event": "play_favor_word_qingxiao_sys_about_xin",
+      "text": "心随性自由，情感丰沛，与瑝珑其他岁主性情全然不同。当初，便是祂邀请我在玄方城挂名“镇玄司骑”一职的。那时祂常常上山，和我讲玄方地界的逸闻琐事，一开口便难停下。唯有我弹琴时，祂才会安静片刻。聆听琴音时，心偶尔会流露些许落寞的神色……祂一直以为在我面前掩饰得很好。",
+      "source": "zh/qingxiao_sys_about_xin.ogg"
+    },
+    {
+      "file": "日常语音/14 关于长离.ogg",
+      "category": "日常语音",
+      "title": "关于长离",
+      "duration": 34.899,
+      "event": "play_favor_word_qingxiao_sys_about_changli",
+      "text": "离火确实是世间罕见的凶险之物。我的清心术法也仅能做到缓和她所受的灼痛。若想不焚及自身，唯有修持心境，掌控共鸣力的流动。如今她已能将离火运用自如，先前损耗的寿数固然难以追还，但只要她不再过度消耗自己，今后应无大碍。这，也是得益于你的影响。",
+      "source": "zh/qingxiao_sys_about_changli.ogg"
+    },
+    {
+      "file": "日常语音/15 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 31.976,
+      "event": "play_favor_word_qingxiao_sys_about_yangyang",
+      "text": "初见她时，我一度以为是玄翎回来了。她能看清世间冷暖，听见他人心声，剑意看似温和，却带着不输他人的坚韧。冥冥之中，有什么事物一直在追着她，甚至催促她踏上远行。或许，不是她像玄翎，而是玄翎像她。",
+      "source": "zh/qingxiao_sys_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/16 关于卜灵.ogg",
+      "category": "日常语音",
+      "title": "关于卜灵",
+      "duration": 45.644,
+      "event": "play_favor_word_qingxiao_sys_about_buling",
+      "text": "这孩子天赋异禀，悟性极佳，雷法已有小成，在旁人面前却极少显山露水。当初我对她严加考校，是想试一试她的潜能。如若她虔于道法修行，或许不用多少年，便能追上她师父的境界，但这条路显然不适合她。前些时日，她给我寄来一柄会发光的骑士佩剑，说是在黎那汐塔淘来的旅行纪念品。嗯……也算她有心吧。",
+      "source": "zh/qingxiao_sys_about_buling.ogg"
+    },
+    {
+      "file": "日常语音/17 关于景燃.ogg",
+      "category": "日常语音",
+      "title": "关于景燃",
+      "duration": 40.479,
+      "event": "play_favor_word_qingxiao_sys_about_jingran",
+      "text": "早些年，他师父碰见我后，随口向我问起那次蜃境之行的吉凶。我虽不精卜算，却也替他占了一卦……大凶。他咧嘴一笑便去了。后来，这少年披上他师父的行头，脸上笑容比之他师父又多上几分不羁。哪怕前路诡谲、福浅命薄，但求恩仇快意、无拘无缚……也不算枉了此生。",
+      "source": "zh/qingxiao_sys_about_jingran.ogg"
+    },
+    {
+      "file": "日常语音/18 关于若云.ogg",
+      "category": "日常语音",
+      "title": "关于若云",
+      "duration": 41.295,
+      "event": "play_favor_word_qingxiao_sys_about_ruoyun",
+      "text": "若云是从小吃百家饭长大的，总想着要用机关术为家乡做些什么。如今的玄方地界，有许多事物能追溯到她昔日的研究。她早逝的父母为她取这个名字，是希望她能像天边的流云一样轻松自由地活着，但她最后的选择远没有那么轻盈……她当年寻得的那名剑仙，也终究没能照拂到她。",
+      "source": "zh/qingxiao_sys_about_ruoyun.ogg"
+    },
+    {
+      "file": "日常语音/19 关于静微.ogg",
+      "category": "日常语音",
+      "title": "关于静微",
+      "duration": 28.836,
+      "event": "play_favor_word_qingxiao_sys_about_jingwei",
+      "text": "师父在大道上走得极远，她了却尘缘，超脱因果，已然是仙人之姿。她是教我吐纳修行之法，授我清心琴艺的恩师，但我并未怎么听她话。嗯，她老人家仍健在。若你有一天见到她本尊，代我向她问好吧。",
+      "source": "zh/qingxiao_sys_about_jingwei.ogg"
+    },
+    {
+      "file": "日常语音/20 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 57.18,
+      "event": "play_favor_word_qingxiao_sys_birthcele",
+      "text": "今日是你的生辰。坐吧，听我为你抚一曲。你为这世间奔走，平日少有闲暇，现在也该歇一歇了。桌上这碗面？嗯，是长寿面。面团是我亲手揉制，面条则是用飞剑削出来的……第一次试着做，也不知道味道如何，你不妨先尝尝？徒儿，这世上并无赐福的仙法，但我由衷地祝福你，在漫长的人生中万事顺遂，得偿所愿。",
+      "source": "zh/qingxiao_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 0.701,
+      "event": "play_favor_word_qingxiao_idle_idle01",
+      "text": "（语气词）",
+      "source": "zh/qingxiao_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 5.473,
+      "event": "play_favor_word_qingxiao_idle_idle02",
+      "text": "分形散影，化虚凝实……收。",
+      "source": "zh/qingxiao_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/23 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 19.5,
+      "event": "play_favor_word_qingxiao_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/qingxiao_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/24 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 13.278,
+      "event": "play_favor_word_qingxiao_sys_introduction",
+      "text": "镇玄司骑，清宵，一介修行之人。岁月迢迢，既在此间重逢，便携剑同行吧。",
+      "source": "zh/qingxiao_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/25 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 8.015,
+      "event": "play_favor_word_qingxiao_sys_gacha",
+      "text": "弦凝千古寂，剑起满天清。",
+      "source": "zh/qingxiao_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.189,
+      "event": "play_favor_word_qingxiao_sys_jointeam_01",
+      "text": "再次同行吧。",
+      "source": "zh/qingxiao_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.583,
+      "event": "play_favor_word_qingxiao_sys_jointeam_02",
+      "text": "前路难测，别离我太远。",
+      "source": "zh/qingxiao_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/28 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 3.704,
+      "event": "play_favor_word_qingxiao_sys_jointeam_03",
+      "text": "临行前，不妨听我抚琴一曲。",
+      "source": "zh/qingxiao_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 5.033,
+      "event": "play_favor_word_qingxiao_sys_rankup01",
+      "text": "修行不必急于一时，持之以恒，便可精进。",
+      "source": "zh/qingxiao_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 9.205,
+      "event": "play_favor_word_qingxiao_sys_rankup02",
+      "text": "这缕剑意已将你我的身心相连，既然承了你的恩惠，今后便让我反哺于你吧。",
+      "source": "zh/qingxiao_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 10.513,
+      "event": "play_favor_word_qingxiao_sys_rankup03",
+      "text": "心湖变得愈发明静……正因有你在身侧，我才能没有后顾之忧地直面心中的执妄。",
+      "source": "zh/qingxiao_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 12.478,
+      "event": "play_favor_word_qingxiao_sys_rankup04",
+      "text": "虽说“师不必贤于弟子”，但终究是我获益多，你获益少。徒儿，我该如何补偿你？",
+      "source": "zh/qingxiao_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/33 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 33.21,
+      "event": "play_favor_word_qingxiao_sys_rankup05",
+      "text": "当年我云游世间，纵横山海，自忖剑法已可通神，想来真是心境浅薄。天高地迥，剑无止境。手中剑能守住珍视之物，护住珍视之人，方能称为真神通。徒儿，今后若有人想伤你……先问过为师的剑。",
+      "source": "zh/qingxiao_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.537,
+      "event": "play_favor_word_qingxiao_atk_atk03_01",
+      "text": "流光。",
+      "source": "zh/qingxiao_atk_atk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.585,
+      "event": "play_favor_word_qingxiao_atk_atk04_01",
+      "text": "破阵。",
+      "source": "zh/qingxiao_atk_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 0.6,
+      "event": "play_favor_word_qingxiao_atk_atk04_02",
+      "text": "裂空。",
+      "source": "zh/qingxiao_atk_atk04_02.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.5,
+      "event": "play_favor_word_qingxiao_atk_atk03_sp_01",
+      "text": "化剑。",
+      "source": "zh/qingxiao_atk_atk03_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 0.902,
+      "event": "play_favor_word_qingxiao_atk_atk03_sp_02",
+      "text": "分光掠影。",
+      "source": "zh/qingxiao_atk_atk03_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 1.012,
+      "event": "play_favor_word_qingxiao_atk_atk04_sp_01",
+      "text": "灭迹除形。",
+      "source": "zh/qingxiao_atk_atk04_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 普攻·七.ogg",
+      "category": "战斗语音",
+      "title": "普攻·七",
+      "duration": 0.904,
+      "event": "play_favor_word_qingxiao_atk_atk04_sp_02",
+      "text": "诛邪镇煞。",
+      "source": "zh/qingxiao_atk_atk04_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.237,
+      "event": "play_favor_word_qingxiao_atk_heavyatk01_01",
+      "text": "凝神定心。",
+      "source": "zh/qingxiao_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.18,
+      "event": "play_favor_word_qingxiao_atk_heavyatk01_02",
+      "text": "心剑合一。",
+      "source": "zh/qingxiao_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 1.329,
+      "event": "play_favor_word_qingxiao_atk_heavyatk01_03",
+      "text": "尽快做个了断。",
+      "source": "zh/qingxiao_atk_heavyatk01_03.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 3.053,
+      "event": "play_favor_word_qingxiao_atk_heavyatk02_01",
+      "text": "弦音碎玉，剑起坤舆。",
+      "source": "zh/qingxiao_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 3.019,
+      "event": "play_favor_word_qingxiao_atk_heavyatk02_02",
+      "text": "素影清光，可撼沧溟。",
+      "source": "zh/qingxiao_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/13 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 1.567,
+      "event": "play_favor_word_qingxiao_atk_heavyatk02_03",
+      "text": "不知能接我几剑？",
+      "source": "zh/qingxiao_atk_heavyatk02_03.ogg"
+    },
+    {
+      "file": "战斗语音/14 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 0.667,
+      "event": "play_favor_word_qingxiao_atk_airatk01_01",
+      "text": "罡风。",
+      "source": "zh/qingxiao_atk_airatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 0.772,
+      "event": "play_favor_word_qingxiao_atk_airatk01_02",
+      "text": "朔雨。",
+      "source": "zh/qingxiao_atk_airatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 0.916,
+      "event": "play_favor_word_qingxiao_atk_airatk02_01",
+      "text": "行云。",
+      "source": "zh/qingxiao_atk_airatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 空中攻击·四.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·四",
+      "duration": 0.781,
+      "event": "play_favor_word_qingxiao_atk_airatk02_02",
+      "text": "贯虹。",
+      "source": "zh/qingxiao_atk_airatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.094,
+      "event": "play_favor_word_qingxiao_skill_skill01_01",
+      "text": "追星逐月。",
+      "source": "zh/qingxiao_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.082,
+      "event": "play_favor_word_qingxiao_skill_skill01_02",
+      "text": "排空驭气。",
+      "source": "zh/qingxiao_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.145,
+      "event": "play_favor_word_qingxiao_skill_skill01_03",
+      "text": "御剑乘风。",
+      "source": "zh/qingxiao_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.279,
+      "event": "play_favor_word_qingxiao_skill_skill02_01",
+      "text": "代天行罚。",
+      "source": "zh/qingxiao_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.27,
+      "event": "play_favor_word_qingxiao_skill_skill02_02",
+      "text": "飞星坠云。",
+      "source": "zh/qingxiao_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.328,
+      "event": "play_favor_word_qingxiao_skill_skill03_01",
+      "text": "穿。",
+      "source": "zh/qingxiao_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/24 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 0.349,
+      "event": "play_favor_word_qingxiao_skill_skill03_02",
+      "text": "散。",
+      "source": "zh/qingxiao_skill_skill03_02.ogg"
+    },
+    {
+      "file": "战斗语音/25 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.295,
+      "event": "play_favor_word_qingxiao_burst_burst01_01",
+      "text": "清音，涤荡浊岁。",
+      "source": "zh/qingxiao_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.131,
+      "event": "play_favor_word_qingxiao_burst_burst01_02",
+      "text": "寒光，渡尽寰尘。",
+      "source": "zh/qingxiao_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.215,
+      "event": "play_favor_word_qingxiao_burst_burst01_03",
+      "text": "万念证心，一剑清平。",
+      "source": "zh/qingxiao_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/28 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 0.979,
+      "event": "play_favor_word_qingxiao_skill_qte_01",
+      "text": "由我荡除。",
+      "source": "zh/qingxiao_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1.022,
+      "event": "play_favor_word_qingxiao_skill_qte_02",
+      "text": "移宫换羽。",
+      "source": "zh/qingxiao_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 极限闪避.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避",
+      "duration": 0.918,
+      "event": "play_favor_word_qingxiao_com_limitdodge_01",
+      "text": "不难探知。",
+      "source": "zh/qingxiao_com_limitdodge_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 逆势回击·一.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击·一",
+      "duration": 0.7,
+      "event": "play_favor_word_qingxiao_com_parry_01",
+      "text": "化劫。",
+      "source": "zh/qingxiao_com_parry_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 逆势回击·二.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击·二",
+      "duration": 0.309,
+      "event": "play_favor_word_qingxiao_com_parry_02",
+      "text": "破。",
+      "source": "zh/qingxiao_com_parry_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 闪避反击·一.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·一",
+      "duration": 1.092,
+      "event": "play_favor_word_qingxiao_atk_dodgeatk_01",
+      "text": "换我出剑了。",
+      "source": "zh/qingxiao_atk_dodgeatk_01.ogg"
+    },
+    {
+      "file": "战斗语音/34 闪避反击·二.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击·二",
+      "duration": 0.563,
+      "event": "play_favor_word_qingxiao_atk_dodgeatk_02",
+      "text": "……聒噪。",
+      "source": "zh/qingxiao_atk_dodgeatk_02.ogg"
+    },
+    {
+      "file": "战斗语音/35 受击.ogg",
+      "category": "战斗语音",
+      "title": "受击",
+      "duration": 0.691,
+      "event": "play_favor_word_qingxiao_com_behitfly_01",
+      "text": "大意了。",
+      "source": "zh/qingxiao_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/36 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.948,
+      "event": "play_favor_word_qingxiao_com_hpdown01",
+      "text": "因势而为，随机应变。",
+      "source": "zh/qingxiao_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/37 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.591,
+      "event": "play_favor_word_qingxiao_com_hpdown02",
+      "text": "无妨，只需调息片刻。",
+      "source": "zh/qingxiao_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/38 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.777,
+      "event": "play_favor_word_qingxiao_com_hpdown03",
+      "text": "接下来，剑得更快些了。",
+      "source": "zh/qingxiao_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/39 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.139,
+      "event": "play_favor_word_qingxiao_com_die_01",
+      "text": "剑出……无悔……",
+      "source": "zh/qingxiao_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/40 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.547,
+      "event": "play_favor_word_qingxiao_com_die_02",
+      "text": "终究还是……晚了……",
+      "source": "zh/qingxiao_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/41 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.221,
+      "event": "play_favor_word_qingxiao_com_die_03",
+      "text": "……弦断……缘尽……",
+      "source": "zh/qingxiao_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/42 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.88,
+      "event": "play_favor_word_qingxiao_com_hxsummon",
+      "text": "听我敕令。",
+      "source": "zh/qingxiao_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/43 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.232,
+      "event": "play_favor_word_qingxiao_com_hxchange",
+      "text": "随念化形。",
+      "source": "zh/qingxiao_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/44 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.14,
+      "event": "play_favor_word_qingxiao_com_engage",
+      "text": "当心，有邪祟。",
+      "source": "zh/qingxiao_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/45 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.324,
+      "event": "play_favor_word_qingxiao_com_fly_01",
+      "text": "……还是御剑快些。",
+      "source": "zh/qingxiao_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/46 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.931,
+      "event": "play_favor_word_qingxiao_com_scan",
+      "text": "……我已探知。",
+      "source": "zh/qingxiao_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/47 冲刺·一.ogg",
+      "category": "战斗语音",
+      "title": "冲刺·一",
+      "duration": 0.826,
+      "event": "play_favor_word_qingxiao_com_accelerate",
+      "text": "该快些了。",
+      "source": "zh/qingxiao_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/48 冲刺·二.ogg",
+      "category": "战斗语音",
+      "title": "冲刺·二",
+      "duration": 1.458,
+      "event": "play_favor_word_qingxiao_skill_swordride_01",
+      "text": "凌波绝尘。",
+      "source": "zh/qingxiao_skill_swordride_01.ogg"
+    },
+    {
+      "file": "战斗语音/49 冲刺·三.ogg",
+      "category": "战斗语音",
+      "title": "冲刺·三",
+      "duration": 1.319,
+      "event": "play_favor_word_qingxiao_skill_swordride_02",
+      "text": "遁光神行。",
+      "source": "zh/qingxiao_skill_swordride_02.ogg"
+    },
+    {
+      "file": "战斗语音/50 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.502,
+      "event": "play_favor_word_qingxiao_com_openbox_01",
+      "text": "也算是一份机缘。",
+      "source": "zh/qingxiao_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/51 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.379,
+      "event": "play_favor_word_qingxiao_com_openbox_02",
+      "text": "收下吧，于你有益。",
+      "source": "zh/qingxiao_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/52 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.597,
+      "event": "play_favor_word_qingxiao_com_openbox_03",
+      "text": "嗯……无心之得。",
+      "source": "zh/qingxiao_com_openbox_03.ogg"
+    }
+  ]
+}

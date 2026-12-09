@@ -1,0 +1,662 @@
+{
+  "id": "mone",
+  "name": "莫宁",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "ba522cab298c",
+  "updatedAt": "2026-12-09T07:52:01.655Z",
+  "counts": {
+    "daily": 31,
+    "battle": 41
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 27.684,
+      "event": "play_favor_word_moning_sys_toplayer01",
+      "text": "我是从星炬学院的隧者工学部毕业的，毕业课题是“能量输出管理与隧群材料循环的关联性研究”。深空联合注意到了这个方案，并最终完善为“换日仪式”计划。具体内容为利用多相态能量转换模块，经过超导传输网络……\n抱歉，我以后会找一些你更有兴趣的话题的。",
+      "source": "zh/moning_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 38.855,
+      "event": "play_favor_word_moning_sys_toplayer02",
+      "text": "岩绒沙拉和奶油浓汤味的“午夜妙妙杯面”，你喜欢哪一种？\n……我最近在下课后观察学生，发现这是除“本堂课重点划线”外，他们谈论频率最高的话题。我想，既然你现在也是星炬学院的学生，应该会感兴趣。\n抱歉，我这里没有“午夜妙妙杯面”，只有营养剂……但你想吃的话，我们可以现在就去学院里买。要去吗？",
+      "source": "zh/moning_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 48.995,
+      "event": "play_favor_word_moning_sys_toplayer03",
+      "text": "这双腿吗？它是深空联合研发的义肢。在接受手术前，我因为名叫先天性腰骶神经发育不全的疾病，必须依靠轮椅行动。\n但，我其实不太记得那时的事了。没人的家，安静的教室，从轮椅上摔下来的疼痛，我虽然知道它们都存在过，却无法回想起具体的感受。有时，我会困扰……是不是因为这样，我才会不明白，心中的有些感觉是什么呢。",
+      "source": "zh/moning_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 29.707,
+      "event": "play_favor_word_moning_sys_toplayer04",
+      "text": "我有一些想验证的工程设想，需要进行实地勘察。我想邀请你和我一起去。\n……不是的，考察申请已经正式提交了，这次不是需要你帮我作掩护，那里也没有危险。但那是一个事关拉海洛前沿技术的项目，也是我负责主导的工程，我想向你……介绍一下。",
+      "source": "zh/moning_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 86.283,
+      "event": "play_favor_word_moning_sys_toplayer05",
+      "text": "拉海洛的大气拟造阵列，重现了很久以前有关星空的记录。天顶附近最亮的那颗白色星体，是天燕座α，一颗A型主序星。在它右边，是南十字双星，是两颗恒星在相互引力的作用下共同运行。再高一点的地方，是指极星，狐狸座δ，天蝎星团……\n不，请不要看我，继续抬头看向星空就好。在拉海洛的很多年里，每次看到星空，我都会回忆起一个有关星辰大海的理想，还有……不知如何言说的，空荡荡的心情。\n很多年前，在星空下没能说出口的话……我想现在，告诉你。",
+      "source": "zh/moning_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 莫宁的喜好.ogg",
+      "category": "日常语音",
+      "title": "莫宁的喜好",
+      "duration": 17.946,
+      "event": "play_favor_word_moning_sys_taste",
+      "text": "前几天，读到了一篇来自瑝珑华胥研究所的论文，标题是《基于近场动力学的黑石微观组织演化与析出行为研究》，全文一共167页，写得很好，读起来会感觉身心愉快。",
+      "source": "zh/moning_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 莫宁的烦恼.ogg",
+      "category": "日常语音",
+      "title": "莫宁的烦恼",
+      "duration": 14.91,
+      "event": "play_favor_word_moning_sys_worry",
+      "text": "有时候，我不明白学生的行为动机。比如，期末试卷是有评分标准的，为什么会想到来求我“捞一下”呢？我并不能改变规则啊……",
+      "source": "zh/moning_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 16.938,
+      "event": "play_favor_word_moning_sys_foodlike",
+      "text": "农学部研发的“速醒能量补充胶”，对原料的能量提取率超过95%，是深空联合的骄傲。\n……味道？我觉得还不错啊。一口就可以尝到所有原料的味道，很方便的。",
+      "source": "zh/moning_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 6.233,
+      "event": "play_favor_word_moning_sys_foodhate",
+      "text": "吃起来麻烦的东西，因为吃起来麻烦……",
+      "source": "zh/moning_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 46.497,
+      "event": "play_favor_word_moning_sys_dream",
+      "text": "早在人类诞生之前，星空就存在着，当我们仰望它的光芒，看到的，不过是时间在宇宙深处投下的小小碎片。\n但渺小如我们，却妄想跨越那时空的鸿沟，宣告我们能以转瞬即逝的血肉，向那片亘古的沉默宣战。我们会证明那片彼岸并非遥不可及，终有一天，人类能以自己的双手触碰星辰大海。\n我想与你们去那样的未来。",
+      "source": "zh/moning_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 20.228,
+      "event": "play_favor_word_moning_sys_storyobj",
+      "text": "这副义肢使用了深空联合最新的医疗技术，并允许我用共鸣能力对它进行改装，使它能够短暂浮空，超频预警，快速供暖，夜间照明……对于功能而言，好就是多，多就是好，你也这么想吧？",
+      "source": "zh/moning_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 37.609,
+      "event": "play_favor_word_moning_sys_storyexp",
+      "text": "双腿无法行动，对开展理论研究的影响很小，所以，在家乡上学的那段时间，我不断地阅读、研究、积累理论、写成报告。这样，我就会感觉好一点，感觉自己……是和别人一样有价值的人。\n不，我不觉得难过。因为，对现在而言，这些都是有用的事。",
+      "source": "zh/moning_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于琳奈.ogg",
+      "category": "日常语音",
+      "title": "关于琳奈",
+      "duration": 11.961,
+      "event": "play_favor_word_moning_sys_about_linnai",
+      "text": "我也想像她一样，不受束缚地去做自己想做的事。特别是课程表的束缚。可是老师是不能逃课的……",
+      "source": "zh/moning_sys_about_linnai.ogg"
+    },
+    {
+      "file": "日常语音/14 关于西格莉卡.ogg",
+      "category": "日常语音",
+      "title": "关于西格莉卡",
+      "duration": 17.339,
+      "event": "play_favor_word_moning_sys_about_xigelika",
+      "text": "她是一个认真的学生，但她执着的一些东西，只会消耗她自己。\n比如，对试卷上不会的题目，就算用无关的公式把空格填满，也是不得分的。",
+      "source": "zh/moning_sys_about_xigelika.ogg"
+    },
+    {
+      "file": "日常语音/15 关于达妮娅.ogg",
+      "category": "日常语音",
+      "title": "关于达妮娅",
+      "duration": 20.299,
+      "event": "play_favor_word_moning_sys_about_daniya",
+      "text": "每次公开讲座上，都能看到她装作懂了的样子头一点一点，直到因为睡着栽下去，惊醒，然后再睡过去……后来我知道，是因为参加讲座可以有学分。",
+      "source": "zh/moning_sys_about_daniya.ogg"
+    },
+    {
+      "file": "日常语音/16 关于陆·赫斯.ogg",
+      "category": "日常语音",
+      "title": "关于陆·赫斯",
+      "duration": 24.625,
+      "event": "play_favor_word_moning_sys_about_luhesi",
+      "text": "还是学生的时候，我经常需要去医务室，赫斯医生让我每天喝一种新联邦进口的、10点前睡觉才能生效的药。一个月后，我的身体的确变好了。后来我才发现，那些药只是普通的拉海洛植物奶……",
+      "source": "zh/moning_sys_about_luhesi.ogg"
+    },
+    {
+      "file": "日常语音/17 关于千咲.ogg",
+      "category": "日常语音",
+      "title": "关于千咲",
+      "duration": 25.183,
+      "event": "play_favor_word_moning_sys_about_qianxiao",
+      "text": "消失在虚质磁暴中的一年级新生——我记得这件事。那时候我刚在星炬学院开始担任助教，还曾经收到过她提交的论文。是一篇结构严谨、验证充分、格式正确的很好的论文。\n现在，她已经是我论文写得最好的学生了。",
+      "source": "zh/moning_sys_about_qianxiao.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 54.115,
+      "event": "play_favor_word_moning_sys_birthcele",
+      "text": "今天是你的生日，我知道。\n在宏观的尺度，宇宙的熵不断增加，时间的流转不可逆转，万物都会走向热寂。生日，是我们为自己留下的坐标，以此证明就算渺小如我们，也能在这道洪流里，创造并守护住一份微小的秩序。\n这些……是我“知道”的事。但在你身边的时候，我其实会忘记这些。\n当我看向你的眼睛，我只能“感受”到……能在今天和你一起，好开心。",
+      "source": "zh/moning_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 32.065,
+      "event": "play_favor_word_moning_idle_idle02",
+      "text": "能量补充完毕。",
+      "source": "zh/moning_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 25.53,
+      "event": "play_favor_word_moning_idle_idle01",
+      "text": "唔，要充电了……",
+      "source": "zh/moning_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 24.663,
+      "event": "play_favor_word_moning_idle_idle03",
+      "text": "好了。",
+      "source": "zh/moning_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 10.387,
+      "event": "play_favor_word_moning_sys_introduction",
+      "text": "我是莫宁，深空联合研究院的工程师，星炬学院的教授。如果你有需要，我会为你留出时间。",
+      "source": "zh/moning_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 14.903,
+      "event": "play_favor_word_moning_sys_gacha",
+      "text": "我不必等待繁星之夜，不必引颈仰望。我已将天空置于颈后、手边和眼睑上。",
+      "source": "zh/moning_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.279,
+      "event": "play_favor_word_moning_sys_jointeam_01",
+      "text": "嗯，义肢已充能完毕。",
+      "source": "zh/moning_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 3.181,
+      "event": "play_favor_word_moning_sys_jointeam_02",
+      "text": "现在，我能和你并肩而行了。",
+      "source": "zh/moning_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 4.076,
+      "event": "play_favor_word_moning_sys_jointeam_03",
+      "text": "验算结果……抱歉，我这就来。",
+      "source": "zh/moning_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 1.342,
+      "event": "play_favor_word_moning_sys_rankup01",
+      "text": "拓展了新的可能性。",
+      "source": "zh/moning_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 5.516,
+      "event": "play_favor_word_moning_sys_rankup02",
+      "text": "为积累的理论构建现实映射。请放心，我很擅长这个。",
+      "source": "zh/moning_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 7.646,
+      "event": "play_favor_word_moning_sys_rankup03",
+      "text": "变量参数，实证数据，潜在概率……我会把这些都考虑进去，提升我们的行动效率。",
+      "source": "zh/moning_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 12.524,
+      "event": "play_favor_word_moning_sys_rankup04",
+      "text": "我……因为你带给我的东西，变得和以前不一样了。我的成长，会让你觉得开心吗？",
+      "source": "zh/moning_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 22.235,
+      "event": "play_favor_word_moning_sys_rankup05",
+      "text": "我想到第一次去雪原上的感受。风夹杂雪粒擦过脸颊，一直以来坐在轮椅上的我，第一次感到自己活在这个世界。谢谢你，再次将这样的感受……带给我。",
+      "source": "zh/moning_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.347,
+      "event": "play_favor_word_moning_atk_atk03_01",
+      "text": "列阵。",
+      "source": "zh/moning_atk_atk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.421,
+      "event": "play_favor_word_moning_atk_atk03_02",
+      "text": "发射。",
+      "source": "zh/moning_atk_atk03_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 0.964,
+      "event": "play_favor_word_moning_atk_atk04_01",
+      "text": "精准打击。",
+      "source": "zh/moning_atk_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.499,
+      "event": "play_favor_word_moning_atk_atk04_02",
+      "text": "聚焦！",
+      "source": "zh/moning_atk_atk04_02.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.898,
+      "event": "play_favor_word_moning_atk_heavyatk01_01",
+      "text": "功率强化。",
+      "source": "zh/moning_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.025,
+      "event": "play_favor_word_moning_atk_heavyatk01_pro_01",
+      "text": "浮控就绪",
+      "source": "zh/moning_atk_heavyatk01_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.9,
+      "event": "play_favor_word_moning_atk_heavyatk01_pro_02",
+      "text": "指挥模式。",
+      "source": "zh/moning_atk_heavyatk01_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 1.076,
+      "event": "play_favor_word_moning_atk_heavyatk01_pro_03",
+      "text": "这样更清楚。",
+      "source": "zh/moning_atk_heavyatk01_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 0.428,
+      "event": "play_favor_word_moning_atk_heavyatk02_pro_01",
+      "text": "确认！",
+      "source": "zh/moning_atk_heavyatk02_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 0.724,
+      "event": "play_favor_word_moning_atk_heavyatk02_pro_02",
+      "text": "执行！",
+      "source": "zh/moning_atk_heavyatk02_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·七.ogg",
+      "category": "战斗语音",
+      "title": "重击·七",
+      "duration": 0.92,
+      "event": "play_favor_word_moning_atk_heavyatk02_pro_03",
+      "text": "推演完成！",
+      "source": "zh/moning_atk_heavyatk02_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 0.528,
+      "event": "play_favor_word_moning_atk_airatk02_01",
+      "text": "锁定。",
+      "source": "zh/moning_atk_airatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 0.478,
+      "event": "play_favor_word_moning_atk_airatk02_02",
+      "text": "制导。",
+      "source": "zh/moning_atk_airatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.895,
+      "event": "play_favor_word_moning_skill_skill01_01",
+      "text": "应力消解。",
+      "source": "zh/moning_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.852,
+      "event": "play_favor_word_moning_skill_skill01_02",
+      "text": "立场展开。",
+      "source": "zh/moning_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.937,
+      "event": "play_favor_word_moning_skill_skill01_sp_01",
+      "text": "势能转化。",
+      "source": "zh/moning_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.578,
+      "event": "play_favor_word_moning_skill_skill01_sp_02",
+      "text": "趁现在。",
+      "source": "zh/moning_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.985,
+      "event": "play_favor_word_moning_skill_skill02_01",
+      "text": "权限已确认！",
+      "source": "zh/moning_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.748,
+      "event": "play_favor_word_moning_skill_skill02_02",
+      "text": "由我处理！",
+      "source": "zh/moning_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 0.643,
+      "event": "play_favor_word_moning_skill_skill02_03",
+      "text": "齐射！",
+      "source": "zh/moning_skill_skill02_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.358,
+      "event": "play_favor_word_moning_burst_burst01_01",
+      "text": "最高功率授权！",
+      "source": "zh/moning_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.289,
+      "event": "play_favor_word_moning_burst_burst01_02",
+      "text": "启用临界协议！",
+      "source": "zh/moning_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.401,
+      "event": "play_favor_word_moning_burst_burst01_03",
+      "text": "我将诘问群星！",
+      "source": "zh/moning_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/24 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.161,
+      "event": "play_favor_word_moning_skill_qte",
+      "text": "全局已接管。",
+      "source": "zh/moning_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.574,
+      "event": "play_favor_word_moning_com_behitfly_01",
+      "text": "调整姿势……",
+      "source": "zh/moning_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 3.346,
+      "event": "play_favor_word_moning_com_behitfly_02",
+      "text": "只是摔倒了……",
+      "source": "zh/moning_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.14,
+      "event": "play_favor_word_moning_com_hpdown01",
+      "text": "调试一下就好……",
+      "source": "zh/moning_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.454,
+      "event": "play_favor_word_moning_com_hpdown02",
+      "text": "动力输出减弱……",
+      "source": "zh/moning_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.905,
+      "event": "play_favor_word_moning_com_hpdown03",
+      "text": "我还能，站起来……！",
+      "source": "zh/moning_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.789,
+      "event": "play_favor_word_moning_com_die_01",
+      "text": "不想，让你失望……",
+      "source": "zh/moning_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.825,
+      "event": "play_favor_word_moning_com_die_02",
+      "text": "我不害怕，只是……",
+      "source": "zh/moning_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.035,
+      "event": "play_favor_word_moning_com_die_03",
+      "text": "冰冷的，星海……",
+      "source": "zh/moning_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/33 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.783,
+      "event": "play_favor_word_moning_com_hxsummon",
+      "text": "建模完成。",
+      "source": "zh/moning_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.726,
+      "event": "play_favor_word_moning_com_hxchange",
+      "text": "结构覆写。",
+      "source": "zh/moning_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/35 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.914,
+      "event": "play_favor_word_moning_com_engage",
+      "text": "检测到危险。",
+      "source": "zh/moning_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/36 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.936,
+      "event": "play_favor_word_moning_com_fly_01",
+      "text": "安全性能……确认。",
+      "source": "zh/moning_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.342,
+      "event": "play_favor_word_moning_com_scan",
+      "text": "已建立环境模型。",
+      "source": "zh/moning_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/38 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.906,
+      "event": "play_favor_word_moning_com_accelerate",
+      "text": "能耗提升……",
+      "source": "zh/moning_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.613,
+      "event": "play_favor_word_moning_com_openbox_01",
+      "text": "具备少量实用价值。",
+      "source": "zh/moning_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.561,
+      "event": "play_favor_word_moning_com_openbox_02",
+      "text": "你喜欢这个吧，都给你。",
+      "source": "zh/moning_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.443,
+      "event": "play_favor_word_moning_com_openbox_03",
+      "text": "已同步到考察记录。",
+      "source": "zh/moning_com_openbox_03.ogg"
+    }
+  ]
+}

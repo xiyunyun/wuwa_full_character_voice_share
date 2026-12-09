@@ -1,0 +1,482 @@
+{
+  "id": "nvzhu",
+  "name": "漂泊者·衍射 ♀",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "d86109d40c3a",
+  "updatedAt": "2026-12-09T07:52:03.197Z",
+  "counts": {
+    "daily": 11,
+    "battle": 41
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 3.084,
+      "event": "play_favor_word_nvzhu_idle01",
+      "text": "（语气词）",
+      "source": "zh/nvzhu_idle01.ogg"
+    },
+    {
+      "file": "日常语音/02 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 3.946,
+      "event": "play_favor_word_nvzhu_idle02",
+      "text": "它是我与这世界的连结，见证我所经历的一切。",
+      "source": "zh/nvzhu_idle02.ogg"
+    },
+    {
+      "file": "日常语音/03 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 6.424,
+      "event": "play_favor_word_nvzhu_idle03",
+      "text": "（语气词）",
+      "source": "zh/nvzhu_idle03.ogg"
+    },
+    {
+      "file": "日常语音/04 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.505,
+      "event": "play_favor_word_nvzhu_join_team_01",
+      "text": "路途还很遥远，继续前进吧。",
+      "source": "zh/nvzhu_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/05 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 0.786,
+      "event": "play_favor_word_nvzhu_join_team_02",
+      "text": "新的发现吗？",
+      "source": "zh/nvzhu_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/06 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 5.402,
+      "event": "play_favor_word_nvzhu_join_team_03",
+      "text": "我想留在大家身边……从过去，一同迈向明天。",
+      "source": "zh/nvzhu_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/07 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 3.327,
+      "event": "play_favor_word_nvzhu_rankup01",
+      "text": "世界……似乎变得更加清晰。",
+      "source": "zh/nvzhu_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/08 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 4.149,
+      "event": "play_favor_word_nvzhu_rankup02",
+      "text": "这股力量虽有些不可思议，却让我感到十分的安心。",
+      "source": "zh/nvzhu_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/09 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 3.773,
+      "event": "play_favor_word_nvzhu_rankup03",
+      "text": "我还需要更多的时间去了解、熟悉这陌生的世界。",
+      "source": "zh/nvzhu_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/10 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 8.388,
+      "event": "play_favor_word_nvzhu_rankup04",
+      "text": "又是新的旅途吗？新的声音，新的故事，还有……碎片般的记忆。",
+      "source": "zh/nvzhu_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/11 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 5.976,
+      "event": "play_favor_word_nvzhu_rankup05",
+      "text": "陆止于此，海始于斯，我们的旅途还远未结束。",
+      "source": "zh/nvzhu_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.708,
+      "event": "play_favor_word_dark_nvzhu_burst_start",
+      "text": "揭开帷幕。",
+      "source": "zh/dark_nvzhu_burst_start.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.889,
+      "event": "play_favor_word_dark_nvzhu_burst_heavyatk",
+      "text": "就此消失！",
+      "source": "zh/dark_nvzhu_burst_heavyatk.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.271,
+      "event": "play_favor_word_nvzhu_skill_01",
+      "text": "破！",
+      "source": "zh/nvzhu_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.658,
+      "event": "play_favor_word_nvzhu_skill_02",
+      "text": "消散吧。",
+      "source": "zh/nvzhu_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.867,
+      "event": "play_favor_word_nvzhu_skill_03",
+      "text": "声形回束。",
+      "source": "zh/nvzhu_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.828,
+      "event": "play_favor_word_nvzhu_skill_04",
+      "text": "破绽百出。",
+      "source": "zh/nvzhu_skill_04.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.598,
+      "event": "play_favor_word_nvzhu_skill_05",
+      "text": "不要犹豫。",
+      "source": "zh/nvzhu_skill_05.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.83,
+      "event": "play_favor_word_nvzhu_skill_06",
+      "text": "和光尘影。",
+      "source": "zh/nvzhu_skill_06.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 0.858,
+      "event": "play_favor_word_dark_nvzhu_skill_01",
+      "text": "随影而来。",
+      "source": "zh/dark_nvzhu_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 0.78,
+      "event": "play_favor_word_dark_nvzhu_skill_02",
+      "text": "胜负已定。",
+      "source": "zh/dark_nvzhu_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 0.635,
+      "event": "play_favor_word_dark_nvzhu_skill_03",
+      "text": "不再犹豫！",
+      "source": "zh/dark_nvzhu_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·十.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十",
+      "duration": 0.788,
+      "event": "play_favor_word_dark_nvzhu_skill_burst_01",
+      "text": "无所遁形。",
+      "source": "zh/dark_nvzhu_skill_burst_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·十一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十一",
+      "duration": 0.965,
+      "event": "play_favor_word_dark_nvzhu_skill_burst_02",
+      "text": "从未破灭。",
+      "source": "zh/dark_nvzhu_skill_burst_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·十二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十二",
+      "duration": 0.926,
+      "event": "play_favor_word_dark_nvzhu_skill_burst_03",
+      "text": "随影而去。",
+      "source": "zh/dark_nvzhu_skill_burst_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.902,
+      "event": "play_favor_word_nvzhu_burst_skill_01",
+      "text": "回声，于此共鸣。",
+      "source": "zh/nvzhu_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 0.8,
+      "event": "play_favor_word_nvzhu_burst_skill_02",
+      "text": "弥光之际。",
+      "source": "zh/nvzhu_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 0.97,
+      "event": "play_favor_word_nvzhu_burst_skill_03",
+      "text": "已至终时。",
+      "source": "zh/nvzhu_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 1.903,
+      "event": "play_favor_word_dark_nvzhu_burst_skill_01",
+      "text": "化羽，湮灭万律。",
+      "source": "zh/dark_nvzhu_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 0.817,
+      "event": "play_favor_word_dark_nvzhu_burst_skill_02",
+      "text": "为我所用。",
+      "source": "zh/dark_nvzhu_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 2.126,
+      "event": "play_favor_word_dark_nvzhu_burst_skill_03",
+      "text": "熄灭，残响之音。",
+      "source": "zh/dark_nvzhu_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 0.584,
+      "event": "play_favor_word_nvzhu_behit_fly_01",
+      "text": "（语气词）",
+      "source": "zh/nvzhu_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.364,
+      "event": "play_favor_word_nvzhu_behit_fly_02",
+      "text": "唔……找准时机。",
+      "source": "zh/nvzhu_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.435,
+      "event": "play_favor_word_nvzhu_behit_fly_03",
+      "text": "再来一次。",
+      "source": "zh/nvzhu_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/24 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.051,
+      "event": "play_favor_word_nvzhu_hp70",
+      "text": "呼……",
+      "source": "zh/nvzhu_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/25 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 0.713,
+      "event": "play_favor_word_nvzhu_hp50",
+      "text": "保持冷静。",
+      "source": "zh/nvzhu_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/26 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.645,
+      "event": "play_favor_word_nvzhu_hp30",
+      "text": "最后的机会……",
+      "source": "zh/nvzhu_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/27 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.142,
+      "event": "play_favor_word_nvzhu_die_01",
+      "text": "还不能……结束",
+      "source": "zh/nvzhu_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/28 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.097,
+      "event": "play_favor_word_nvzhu_die_02",
+      "text": "到极限了吗……",
+      "source": "zh/nvzhu_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/29 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 1.794,
+      "event": "play_favor_word_nvzhu_die_03",
+      "text": "声音在消逝……",
+      "source": "zh/nvzhu_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/30 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.933,
+      "event": "play_favor_word_nvzhu_hx_summon",
+      "text": "希望这个有用。",
+      "source": "zh/nvzhu_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/31 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.739,
+      "event": "play_favor_word_nvzhu_hx_change",
+      "text": "声形合一。",
+      "source": "zh/nvzhu_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/32 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 0.782,
+      "event": "play_favor_word_nvzhu_qte",
+      "text": "速战速决。",
+      "source": "zh/nvzhu_qte.ogg"
+    },
+    {
+      "file": "战斗语音/33 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.588,
+      "event": "play_favor_word_nvzhu_enter_battle",
+      "text": "交给我吧。",
+      "source": "zh/nvzhu_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/34 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.041,
+      "event": "play_favor_word_nvzhu_fly",
+      "text": "跟随风的方向。",
+      "source": "zh/nvzhu_fly.ogg"
+    },
+    {
+      "file": "战斗语音/35 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.333,
+      "event": "play_favor_word_nvzhu_hook",
+      "text": "（语气词）",
+      "source": "zh/nvzhu_hook.ogg"
+    },
+    {
+      "file": "战斗语音/36 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.628,
+      "event": "play_favor_word_nvzhu_scan",
+      "text": "旅途中总是充满惊喜。",
+      "source": "zh/nvzhu_scan.ogg"
+    },
+    {
+      "file": "战斗语音/37 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.23,
+      "event": "play_favor_word_nvzhu_dash",
+      "text": "（语气词）",
+      "source": "zh/nvzhu_dash.ogg"
+    },
+    {
+      "file": "战斗语音/38 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 0.184,
+      "event": "play_favor_word_nvzhu_fast_run",
+      "text": "（语气词）",
+      "source": "zh/nvzhu_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 0.86,
+      "event": "play_favor_word_nvzhu_chest_01",
+      "text": "意外的发现。",
+      "source": "zh/nvzhu_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.187,
+      "event": "play_favor_word_nvzhu_chest_02",
+      "text": "过去留存的证明。",
+      "source": "zh/nvzhu_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.864,
+      "event": "play_favor_word_nvzhu_chest_03",
+      "text": "珍惜好旅途中每一份收获。",
+      "source": "zh/nvzhu_chest_03.ogg"
+    }
+  ]
+}

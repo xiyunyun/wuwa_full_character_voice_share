@@ -1,0 +1,653 @@
+{
+  "id": "suoming",
+  "name": "锁暝",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "a75a16a65f4c",
+  "updatedAt": "2026-12-09T07:52:02.561Z",
+  "counts": {
+    "daily": 30,
+    "battle": 41
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 22.538,
+      "event": "play_favor_word_suoming_sys_toplayer01",
+      "text": "百年来，谛天鉴代心月狐传话于历任令尹。梦州危难之际，他们一代一代，尽力支撑局势，我很敬佩。如今，有御者帮助心月狐完成大业，岁主归位。余孽虽未尽，但梦州的未来，令人神往。",
+      "source": "zh/suoming_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 25.216,
+      "event": "play_favor_word_suoming_sys_toplayer02",
+      "text": "谛天鉴除了处理岁主事务，也掌管天文、历法。各州分鉴各有职责，梦州也有自己——唔……先前御者说对谛天鉴了解不多，不知不觉话多了些。总之，谛天鉴为岁主尽责，那自然，御者若有所求，无论缘由，我都会回应。",
+      "source": "zh/suoming_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 21.898,
+      "event": "play_favor_word_suoming_sys_toplayer03",
+      "text": "受心月狐授意，我加入谛天鉴，清除蛇菰遗患，重整旧局，明晰了前进的方向。当我在谛天鉴的类书读到「御者」二字时，不禁想象，引导「岁主」之人会是何等人物？今日相见，果然名不虚传。",
+      "source": "zh/suoming_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 28.05,
+      "event": "play_favor_word_suoming_sys_toplayer04",
+      "text": "过去禁锁十契的成员多抱有执念，为誓、为亲，亦或为我。他们说是被我吸引，愿随我前行。但……其实是他们为心中所求，竭尽所能的模样，触动了我，也推动着我。御者，我在你身上……也有相似的感受。",
+      "source": "zh/suoming_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 36.209,
+      "event": "play_favor_word_suoming_sys_toplayer05",
+      "text": "御者，若你处在我当年的境地，会作何抉择？故乡遭难，孤立无援。迎难而上或许能赢得生机，却要令友人殒命。抱歉，当我没开口吧，只是我永远放不下，只是知道你会认同我，只是……想有人能亲口说。",
+      "source": "zh/suoming_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 锁暝的喜好.ogg",
+      "category": "日常语音",
+      "title": "锁暝的喜好",
+      "duration": 21.181,
+      "event": "play_favor_word_suoming_sys_taste",
+      "text": "午后凉风拂过，雨云渐聚，细雨敲在屋檐上。我坐在窗边听雨，拭去玄朱锁上的薄尘。这确实是有些凄迷的场景，但……我很喜欢。",
+      "source": "zh/suoming_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 锁暝的烦恼.ogg",
+      "category": "日常语音",
+      "title": "锁暝的烦恼",
+      "duration": 20.991,
+      "event": "play_favor_word_suoming_sys_worry",
+      "text": "若说大的担忧，无非是梦州前路，“蛇菰”去向。其余的……也不知是不是错觉，自心月狐回归后，梦州的晴日似乎变多了。我的双眼本就有些畏光，这倒成了切身的烦恼。",
+      "source": "zh/suoming_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 23.852,
+      "event": "play_favor_word_suoming_sys_foodlike",
+      "text": "过去华亭在那般苦境中物资匮乏，自然没什么美食可言。唯有华亭自产的白茶，可称绝品。后来到了谛天鉴，我仍时常回味，每每品尝，总会回想起他们，好像那段回忆……都融在那茶色中。",
+      "source": "zh/suoming_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 19.693,
+      "event": "play_favor_word_suoming_sys_foodhate",
+      "text": "倒也没有什么称得上讨厌的。只是先前无意间透露过不擅苦味，此后桌上便时常冒出各式甜点，还听他们称这是“投喂”。呵，年轻人的玩闹，就随他们去吧。",
+      "source": "zh/suoming_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 28.116,
+      "event": "play_favor_word_suoming_sys_dream",
+      "text": "我始终想着，有一日能回到华亭，住进一间小屋。若这里需要我，我便出手相助；若不需要，便与九契他们一同，看小城在风平浪静中日来月往，如此便足够了。当然，那还是很遥远的事，眼下，心月狐与梦州大局为先。",
+      "source": "zh/suoming_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 40.513,
+      "event": "play_favor_word_suoming_sys_storyobj",
+      "text": "“若是身陨，契主便锁入我们的频率吧。”他们知道我的共鸣能力，所以这么说着。我没有拒绝，和二契打造了玄朱锁。锁成之时，他们仍围着笑闹，说它好看，说二老爷手艺不凡，又说颜色很衬我，仿佛这只是一件珍藏，而非为他们身后事所备……我所能做的，也唯有不辜负他们。",
+      "source": "zh/suoming_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 11.814,
+      "event": "play_favor_word_suoming_sys_storyexp",
+      "text": "我的过去吗？嗯……也好，我已经很久没跟人细细说过这些，便等一个合适的雨天，再讲与你听吧。",
+      "source": "zh/suoming_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于心月狐.ogg",
+      "category": "日常语音",
+      "title": "关于心月狐",
+      "duration": 30.211,
+      "event": "play_favor_word_suoming_sys_about_xinyuehu",
+      "text": "华亭惨胜「恶瘴」后，我曾恨过「岁主」，恨祂在黑雨流淌时不曾现身。可当我从华亭走到祂面前，见过梦州那时的模样，又见祂身负重伤，却仍竭力制衡敌人，又如何还能恨祂呢？最终，也不过是接过谛天鉴之名，为祂与梦州再尽力罢了。",
+      "source": "zh/suoming_sys_about_xinyuehu.ogg"
+    },
+    {
+      "file": "日常语音/14 关于心.ogg",
+      "category": "日常语音",
+      "title": "关于心",
+      "duration": 20.343,
+      "event": "play_favor_word_suoming_sys_about_xin",
+      "text": "若论诞生年岁，心月狐还比我小些，加之我协助「岁主」已久，见祂走到今日，难免心生欣慰。无论是昔日独自重塑「文明之匣」，还是如今真正成为「岁主」，心月狐都未曾辜负「岁主」的期望。",
+      "source": "zh/suoming_sys_about_xin.ogg"
+    },
+    {
+      "file": "日常语音/15 关于蛇菰.ogg",
+      "category": "日常语音",
+      "title": "关于蛇菰",
+      "duration": 18.503,
+      "event": "play_favor_word_suoming_sys_about_shegu",
+      "text": "接过州监印绶时，「岁主」曾与我约定，会找到「恶瘴」孽生的根源，并由我亲手了结。而如今我已知晓，一切皆源于蛇菰重伤「岁主」。那么……她的结局已经注定。",
+      "source": "zh/suoming_sys_about_shegu.ogg"
+    },
+    {
+      "file": "日常语音/16 关于九契.ogg",
+      "category": "日常语音",
+      "title": "关于九契",
+      "duration": 25.717,
+      "event": "play_favor_word_suoming_sys_about_jiuqi",
+      "text": "她是个可怜孩子，被「恶瘴」害得要在街上偷东西吃，还偏偏有那隐藏身形的能力，再撞上了我。再说什么如果没遇到我，她能活得更久之类的话，她要不开心了……又想听她叫我锁暝姐姐了。",
+      "source": "zh/suoming_sys_about_jiuqi.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 25.925,
+      "event": "play_favor_word_suoming_sys_birthcele",
+      "text": "原先还在纠结我身为州监，要向御者送上怎样的祝福才妥当。但又想来……今日送出真心诚意的话语，那便是最好。\n御者，生日快乐。梦州谛天鉴，将永远在你身后。愿你心驭万全，前路皆安。",
+      "source": "zh/suoming_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 21.002,
+      "event": "play_favor_word_suoming_idle_idle01",
+      "text": "九契：锁暝姐姐!\n锁暝：嗯。\n九契：哇!\n锁暝：你看。\n锁暝：嗯……",
+      "source": "zh/suoming_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 14.552,
+      "event": "play_favor_word_suoming_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/suoming_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 34.461,
+      "event": "play_favor_word_suoming_idle_idle03",
+      "text": "嗯？你甚至不愿叫我一声契主？呵呵，说笑罢了。",
+      "source": "zh/suoming_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 9.063,
+      "event": "play_favor_word_suoming_sys_introduction",
+      "text": "禁锁十契契主，梦州谛天鉴州监，锁暝。若是有人与梦州为敌，交给我便好。",
+      "source": "zh/suoming_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 8.418,
+      "event": "play_favor_word_suoming_sys_gacha",
+      "text": "凄雨瘴雷散去后，只留下……锁中执念。",
+      "source": "zh/suoming_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.653,
+      "event": "play_favor_word_suoming_sys_jointeam_01",
+      "text": "出战吗？好，心驭万全。",
+      "source": "zh/suoming_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 1.725,
+      "event": "play_favor_word_suoming_sys_jointeam_02",
+      "text": "嗯，开始吧。",
+      "source": "zh/suoming_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.538,
+      "event": "play_favor_word_suoming_sys_jointeam_03",
+      "text": "九方故影……准备好了。",
+      "source": "zh/suoming_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 3.728,
+      "event": "play_favor_word_suoming_sys_rankup01",
+      "text": "久违的感受，我似乎又精进许多。",
+      "source": "zh/suoming_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 8.085,
+      "event": "play_favor_word_suoming_sys_rankup02",
+      "text": "九方故影多般变化，皆需要练习后才能掌握，回想起那段日子了。",
+      "source": "zh/suoming_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 6.79,
+      "event": "play_favor_word_suoming_sys_rankup03",
+      "text": "三契授我剑术，七契教我枪法，如今又从你这里，得到了新的历练。",
+      "source": "zh/suoming_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 15.009,
+      "event": "play_favor_word_suoming_sys_rankup04",
+      "text": "这是……心如止水的安宁。御者，我好似有一瞬，感受不到那些沉重执念，但只有那一瞬。",
+      "source": "zh/suoming_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 17.615,
+      "event": "play_favor_word_suoming_sys_rankup05",
+      "text": "我清楚禁锁十契确是为「恶瘴」所害，可我始终难以摆脱自责，终归是我的弱小，才酿成那般结局。自此以后，我绝不再重蹈覆辙。",
+      "source": "zh/suoming_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.971,
+      "event": "play_favor_word_suoming_atk_atk03_01",
+      "text": "三碎。",
+      "source": "zh/suoming_atk_atk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 1.277,
+      "event": "play_favor_word_suoming_atk_atk02_pro_01",
+      "text": "散击！",
+      "source": "zh/suoming_atk_atk02_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 1.162,
+      "event": "play_favor_word_suoming_atk_atk02_pro_02",
+      "text": "五斩。",
+      "source": "zh/suoming_atk_atk02_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.387,
+      "event": "play_favor_word_suoming_atk_atk03_pro_01",
+      "text": "七闪！",
+      "source": "zh/suoming_atk_atk03_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 1.123,
+      "event": "play_favor_word_suoming_atk_atk04_pro_01",
+      "text": "六崩！",
+      "source": "zh/suoming_atk_atk04_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.922,
+      "event": "play_favor_word_suoming_atk_heavyatk01_01",
+      "text": "八旋。",
+      "source": "zh/suoming_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.048,
+      "event": "play_favor_word_suoming_atk_heavyatk02_01",
+      "text": "旋斩！",
+      "source": "zh/suoming_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.926,
+      "event": "play_favor_word_suoming_atk_heavyatk_sp_01",
+      "text": "九方故影！",
+      "source": "zh/suoming_atk_heavyatk_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 1.476,
+      "event": "play_favor_word_suoming_atk_heavyatk_sp_02",
+      "text": "九方——故影！",
+      "source": "zh/suoming_atk_heavyatk_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 1.914,
+      "event": "play_favor_word_suoming_atk_heavyatk_sp_03",
+      "text": "伞中机巧，全解！",
+      "source": "zh/suoming_atk_heavyatk_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/11 空中攻击.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击",
+      "duration": 0.502,
+      "event": "play_favor_word_suoming_atk_fallingatk_pro_01",
+      "text": "二坠！",
+      "source": "zh/suoming_atk_fallingatk_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.401,
+      "event": "play_favor_word_suoming_skill_skill01_01",
+      "text": "一震。",
+      "source": "zh/suoming_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.185,
+      "event": "play_favor_word_suoming_skill_skill02_01",
+      "text": "四切。",
+      "source": "zh/suoming_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.306,
+      "event": "play_favor_word_suoming_skill_skill03_02",
+      "text": "终结……",
+      "source": "zh/suoming_skill_skill03_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.233,
+      "event": "play_favor_word_suoming_skill_skill03_03",
+      "text": "雷动……",
+      "source": "zh/suoming_skill_skill03_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.791,
+      "event": "play_favor_word_suoming_burst_burst01_01",
+      "text": "极雷千嶂，禁锁恶雨。",
+      "source": "zh/suoming_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.542,
+      "event": "play_favor_word_suoming_burst_burst01_02",
+      "text": "步入……那凄雨中。",
+      "source": "zh/suoming_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.418,
+      "event": "play_favor_word_suoming_burst_burst01_03",
+      "text": "哼。九方故影……开伞！",
+      "source": "zh/suoming_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 0.861,
+      "event": "play_favor_word_suoming_skill_qte_01",
+      "text": "以身入局！",
+      "source": "zh/suoming_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 0.791,
+      "event": "play_favor_word_suoming_skill_qte_sp_01",
+      "text": "同力协契！",
+      "source": "zh/suoming_skill_qte_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·三",
+      "duration": 2.005,
+      "event": "play_favor_word_suoming_skill_exitskill_sp",
+      "text": "玄朱锁，开！",
+      "source": "zh/suoming_skill_exitskill_sp.ogg"
+    },
+    {
+      "file": "战斗语音/22 极限闪避.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避",
+      "duration": 1.018,
+      "event": "play_favor_word_suoming_com_limitdodge01_01",
+      "text": "简单的招式。",
+      "source": "zh/suoming_com_limitdodge01_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 逆势回击.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击",
+      "duration": 0.438,
+      "event": "play_favor_word_suoming_com_parry_01",
+      "text": "看到了！",
+      "source": "zh/suoming_com_parry_01.ogg"
+    },
+    {
+      "file": "战斗语音/24 闪避反击.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击",
+      "duration": 1.168,
+      "event": "play_favor_word_suoming_atk_dodgeatk02_01",
+      "text": "绽裂！",
+      "source": "zh/suoming_atk_dodgeatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 0.289,
+      "event": "play_favor_word_suoming_com_behit_01",
+      "text": "啧。",
+      "source": "zh/suoming_com_behit_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.84,
+      "event": "play_favor_word_suoming_com_behitfly_01",
+      "text": "没防住？",
+      "source": "zh/suoming_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.008,
+      "event": "play_favor_word_suoming_com_hpdown01",
+      "text": "只是伤了衣角。",
+      "source": "zh/suoming_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.962,
+      "event": "play_favor_word_suoming_com_hpdown02",
+      "text": "呼……小心行事。",
+      "source": "zh/suoming_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 3.244,
+      "event": "play_favor_word_suoming_com_hpdown03",
+      "text": "绝不重蹈覆辙……",
+      "source": "zh/suoming_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.994,
+      "event": "play_favor_word_suoming_com_die_01",
+      "text": "终于……要见面了。",
+      "source": "zh/suoming_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.24,
+      "event": "play_favor_word_suoming_com_die_02",
+      "text": "我们，只能走到这了……",
+      "source": "zh/suoming_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.67,
+      "event": "play_favor_word_suoming_com_die_03",
+      "text": "雨……停了吗？",
+      "source": "zh/suoming_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/33 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.828,
+      "event": "play_favor_word_suoming_com_hxsummon",
+      "text": "随我出战。",
+      "source": "zh/suoming_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.026,
+      "event": "play_favor_word_suoming_com_hxchange",
+      "text": "这万般变化。",
+      "source": "zh/suoming_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/35 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.865,
+      "event": "play_favor_word_suoming_com_engage",
+      "text": "开伞，由我来动手。",
+      "source": "zh/suoming_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/36 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.073,
+      "event": "play_favor_word_suoming_com_fly_01",
+      "text": "随着风落下。",
+      "source": "zh/suoming_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.62,
+      "event": "play_favor_word_suoming_com_scan",
+      "text": "看见了。",
+      "source": "zh/suoming_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/38 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.52,
+      "event": "play_favor_word_suoming_com_accelerate",
+      "text": "快些吧。",
+      "source": "zh/suoming_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 0.937,
+      "event": "play_favor_word_suoming_com_openbox_01",
+      "text": "不错的收获。",
+      "source": "zh/suoming_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.295,
+      "event": "play_favor_word_suoming_com_openbox_02",
+      "text": "九儿也喜欢这些。",
+      "source": "zh/suoming_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.132,
+      "event": "play_favor_word_suoming_com_openbox_03",
+      "text": "嗯，你会需要的。",
+      "source": "zh/suoming_com_openbox_03.ogg"
+    }
+  ]
+}

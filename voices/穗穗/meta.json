@@ -1,0 +1,716 @@
+{
+  "id": "suisui",
+  "name": "穗穗",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "9d34483ad9a8",
+  "updatedAt": "2026-12-09T07:52:01.101Z",
+  "counts": {
+    "daily": 32,
+    "battle": 46
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 61.19,
+      "event": "play_favor_word_suisui_sys_toplayer01",
+      "text": "云青青兮欲雨，水澹澹兮生烟……你看，今日这烟雨色如何？我在梦州城中行商时，常见这样的天气，与玄方城处有细微的差别，和我故乡的景致更是不一样……或许这世间的雨，也各有各的脾气呢。但就是这样的细雨，落在青石板上溅起水花，亦落在数十载以前的我身上，我听到了它呼唤我的声音，自此水随我意，或流或息，轻轻拨弄时，它便会应我而来。\n如今走在雨中，不必撑伞，也不必躲。雨丝识得我，我也识得它们。",
+      "source": "zh/suisui_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 38.14,
+      "event": "play_favor_word_suisui_sys_toplayer02",
+      "text": "说到故乡，不由想起小时身在明庭的那段时间。三月里草长莺飞，天色一日比一日轻快，我常拉着秧秧去院里放纸鸢，风一起，线便绷得直直的，迢迢牵着天边的云。我嫌它飞得不够高，总要多跑几步，非要让它压过别人的才甘心。院中鸟雀啁啾，树影婆娑，日光从枝叶间筛下来，碎金似的铺了一身……那就是我记忆中最好看的光景。",
+      "source": "zh/suisui_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 50.254,
+      "event": "play_favor_word_suisui_sys_toplayer03",
+      "text": "那时候的春天，和风柔软，天色澄蓝，院墙中偶有琴声悠悠地飘来。你知道，我们家当然是不缺乐声的，堂前屋后，丝竹管弦终日不绝，流水似地淌过我耳边。当然啦~父母都由着我的性子，从不逼我坐在琴凳上规规矩矩地练指法。秧秧不一样，她打小就能安安静静地听完整支曲子，小手学着大人的样儿在膝头点拍子……相比之下，我还是更爱跑到敞亮的地方去跳跳舞。脚下一点，衣袖一转，借风势起落，像是把整片天光都揽进怀中，没有比这更惬意的事了。",
+      "source": "zh/suisui_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 50.333,
+      "event": "play_favor_word_suisui_sys_toplayer04",
+      "text": "至于院外呢，那是另一个世界。我喜欢去码头边，听货船靠岸时缆绳勒进木桩的闷声，商贩扯着嗓子叫卖的吆喝，算盘珠子噼里啪啦的脆响……这些声音比任何乐曲都让我着迷。我常蹲在货摊前看账本，有模有样地替人家算几笔账，又或是摊开舆图，指着某处说“这条路绕远了，走水路能省两天”。大人们起初只当我是小孩胡闹，转头才发现我说得竟有几分道理，母亲后来跟父亲提起，笑说穗穗兴许是有从商的天赋呢……嗯，你觉得呢？",
+      "source": "zh/suisui_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 73.078,
+      "event": "play_favor_word_suisui_sys_toplayer05",
+      "text": "那时候我只是觉得热闹，直到后来，经历了一些事、见证了一些事，才逐渐懂得，所谓“太平盛世”并非理所当然，而是需要人去努力维系的脆弱之物——而我，想成为这样的人。我爱这大好河山，更爱这世间烟火，既如此，自然不能只守一隅之安。可我也知道，一人的力量终究有限，我见过灾后的村庄，见过流离失所的人，见过再多货物也填不满的缺口……那并非是我一己之力能改变的现状。\n你说……倘若这万里山河真有一日要押上一注，有没有人，能同我一起织就理想中的光景？\n我想要的是生机与盛世。而在你眼里，我看到了它得以流转的可能。\n所以这条路，若你愿意……就与我一同吧。",
+      "source": "zh/suisui_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 穗穗的喜好.ogg",
+      "category": "日常语音",
+      "title": "穗穗的喜好",
+      "duration": 21.767,
+      "event": "play_favor_word_suisui_sys_taste",
+      "text": "啊……那可多了去了，近来尤其沉迷这些古玩字画，哪怕只是坊间仿作也有趣得很——有些门道，得亲眼看过才知道，原来坊间会用这种工艺去实现啊~其实我自己也画了些，还挺像样的，要不要看看？",
+      "source": "zh/suisui_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 穗穗的烦恼.ogg",
+      "category": "日常语音",
+      "title": "穗穗的烦恼",
+      "duration": 13.224,
+      "event": "play_favor_word_suisui_sys_worry",
+      "text": "烦恼吗……大部分烦恼都可以靠钱解决啦，唯有一件事：妹妹长大了怎么办？唉，你说，她怎么就不需要我牵着了呢？",
+      "source": "zh/suisui_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 23.417,
+      "event": "play_favor_word_suisui_sys_foodlike",
+      "text": "当然是各类点心！什么豌豆磨的黄玉糕，芸豆裹的豆沙卷，还有软乎乎的金粉糍团，甜而不腻，入口即化……还有梦州这儿的“满轮映雪”我也喜欢，软糯里带点儿清香，和故乡的风味全然不同，总有一天我得带回去给家人尝尝。",
+      "source": "zh/suisui_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 15.271,
+      "event": "play_favor_word_suisui_sys_foodhate",
+      "text": "虽然来了梦州这带很久，不过至今还习惯不了腌菜呢……唉，很是可惜，每每看到那晶莹剔透精致绝伦的菜肴我却居然没法下口，实难不让人扼腕。",
+      "source": "zh/suisui_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 9.882,
+      "event": "play_favor_word_suisui_sys_dream",
+      "text": "我要的并非一方富庶。我要的是物畅其流，人畅其所，我要此地灯火长明，岁岁不熄。",
+      "source": "zh/suisui_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 17.317,
+      "event": "play_favor_word_suisui_sys_storyobj",
+      "text": "水饺，过来~喏，你看它，很好玩儿吧？它很喜欢水，每当我用共鸣能力调和水流时，水饺就会欢喜地在周遭打转……嗯，小鸟就是很好哄的。",
+      "source": "zh/suisui_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 36.509,
+      "event": "play_favor_word_suisui_sys_storyexp",
+      "text": "虽然家里一直由着我的性子，但真走上商道，也不是仅凭一时冲动的事。起初不过是去街上听听，看商贩们是怎么定规矩、怎么谈生意，再自己逐步去尝试，看着账本上的数字渐渐变化，看着一条条商路从无到有，看着那些经由我手的货物变成别人手里的粮食、布料、药材……这比什么都更有成就感。商道嘛，说到底不是算计，是让人活下去的路。",
+      "source": "zh/suisui_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 42.963,
+      "event": "play_favor_word_suisui_sys_about_yangyang",
+      "text": "从小身边的人就说，我和秧秧，只有这张脸生得相像，性格却全然不同。我爱往外跑，见什么都要凑一眼，她则温柔内敛，久而久之，旁人就爱拿这事打趣，问我们当真是亲姐妹吗？我和秧秧都不会为这种话不满，毕竟我们都心知，世上再找不出第二个能与彼此如此相似的人。我妹妹看着温软，可骨子里比谁都勇敢和坚韧，她是能带来风的人，也是能替身后人挡住风的人。这些，我一直都知道。",
+      "source": "zh/suisui_sys_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/14 关于心.ogg",
+      "category": "日常语音",
+      "title": "关于心",
+      "duration": 18.567,
+      "event": "play_favor_word_suisui_sys_about_xin",
+      "text": "与瑝珑其他处的的岁主不同，心给人的感觉……并非遥不可及的神明，相反，我能从她身上窥见属于“人”的一部分。或许正是知道她对这世间的喜爱，我才敢怀抱笃信，走至她眼前。",
+      "source": "zh/suisui_sys_about_xin.ogg"
+    },
+    {
+      "file": "日常语音/15 关于清宵.ogg",
+      "category": "日常语音",
+      "title": "关于清宵",
+      "duration": 27.267,
+      "event": "play_favor_word_suisui_sys_about_qingxiao",
+      "text": "我手下曾有商队报告，他们在玄方地界附近遭遇残象围困，却有幸得到了一位“仙人”的帮助。前不久，我备了些薄礼找到了清宵司骑，想连着守城战的份好好感谢她。她什么也没收，倒是喝了几杯我亲手泡的茶。哎，这么说起来，仙人喝了都说好的茶饮，会不会很有卖点？",
+      "source": "zh/suisui_sys_about_qingxiao.ogg"
+    },
+    {
+      "file": "日常语音/16 关于景燃.ogg",
+      "category": "日常语音",
+      "title": "关于景燃",
+      "duration": 32.532,
+      "event": "play_favor_word_suisui_sys_about_jingran",
+      "text": "「鬼猫挈灯」……坊间传得神乎其神，说他提一盏幽灯，着一身玄衣，来去如影，出入间总带着几分幽冥之气。我与他不过寥寥数面，只觉他年纪虽轻，眼底却不像是没见过风浪的样子，这般不羁出格之人，反倒让我有了几分好奇——不知这样的人，会不会有什么在意的、能够掣肘他的东西呢？",
+      "source": "zh/suisui_sys_about_jingran.ogg"
+    },
+    {
+      "file": "日常语音/17 关于母亲.ogg",
+      "category": "日常语音",
+      "title": "关于母亲",
+      "duration": 25.872,
+      "event": "play_favor_word_suisui_sys_about_muqin",
+      "text": "外人谈及她，总要先称一句“制曲名家”，不过对我而言，她就是那个会雨天坐在廊下，怀抱着我和秧秧给我们讲些天南海北故事的母亲。我总是急急地问后面的剧情，比我还小一点的秧秧则似懂非懂，只乖乖仰头望着她……哎，我们就是这样长大的啊~",
+      "source": "zh/suisui_sys_about_muqin.ogg"
+    },
+    {
+      "file": "日常语音/18 关于父亲.ogg",
+      "category": "日常语音",
+      "title": "关于父亲",
+      "duration": 32.152,
+      "event": "play_favor_word_suisui_sys_about_fuqin",
+      "text": "我总觉得，这世上再难有比他更开明的父亲了。明明是教书先生，可从不见他摆什么长辈架子，说话风趣得很，信手拈来的典故也能讲得像在说书，每次收到他寄来的家书，总要被逗笑几回——明明千里之外的事，经他一写，就像是邻家的热闹一般。怎么样，等空了要去明庭坐坐吗？那边的风光也很美，我们家有最好的茶。",
+      "source": "zh/suisui_sys_about_fuqin.ogg"
+    },
+    {
+      "file": "日常语音/19 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 54.878,
+      "event": "play_favor_word_suisui_sys_birthcele",
+      "text": "今日是你的生辰，我可记着呢。\n本想替你张罗一场盛大筵席，菜肴摆满，谁都走不开的那种——可转念一想，这样的热闹什么时候都能有，至于今日，便留你依照自己的心意来吧。想热闹便去热闹，想清净也无人敢打扰，难得这样的好日子，自然要偏着自己一点。\n我这人向来贪心，好日子要慢慢过，好的相逢，自然也不会只有一时热闹。天下之大，时日之长，珍馐满堂也好，独一盏茶也罢，尽管向我开口便是。\n愿你年年有今日，岁岁有今朝。此行从心，所至皆明。",
+      "source": "zh/suisui_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 17.821,
+      "event": "play_favor_word_suisui_idle_idle01",
+      "text": "看好了哦，水饺……如何？栩栩如生。",
+      "source": "zh/suisui_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 25.271,
+      "event": "play_favor_word_suisui_idle_idle02",
+      "text": "但愿民康物阜，海晏河清。",
+      "source": "zh/suisui_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 20.163,
+      "event": "play_favor_word_suisui_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/suisui_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/23 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 5.728,
+      "event": "play_favor_word_suisui_sys_nature",
+      "text": "若这还不够铺平前路，那就以这万里河山，来为我的心作注。",
+      "source": "zh/suisui_sys_nature.ogg"
+    },
+    {
+      "file": "日常语音/24 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 10.89,
+      "event": "play_favor_word_suisui_sys_gacha",
+      "text": "清流往复处，自有春山可望。",
+      "source": "zh/suisui_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 0.876,
+      "event": "play_favor_word_suisui_sys_jointeam_01",
+      "text": "正合我意。",
+      "source": "zh/suisui_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 3.612,
+      "event": "play_favor_word_suisui_sys_jointeam_02",
+      "text": "这阵仗……有几分意思。",
+      "source": "zh/suisui_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.657,
+      "event": "play_favor_word_suisui_sys_jointeam_03",
+      "text": "嗯，正是时候。",
+      "source": "zh/suisui_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 16.903,
+      "event": "play_favor_word_suisui_sys_rankup01",
+      "text": "水声……我听见了。不只是溪流抑或雨落，而是更深的……从万物深处里渗出的共鸣，唤醒山涧，唤醒江河。",
+      "source": "zh/suisui_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 21.652,
+      "event": "play_favor_word_suisui_sys_rankup02",
+      "text": "细雨蒙蒙的梦州，多数人出门总要撑一把油纸伞，或是匆匆躲进屋檐下。而我无妨，只慢悠悠走在雨里便好，雨丝会绕过我肩头，轻巧地落去别处……嗯，靠近我一些，便无需打伞了。",
+      "source": "zh/suisui_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 40.229,
+      "event": "play_favor_word_suisui_sys_rankup03",
+      "text": "我想，这世间最动人的，莫过于抬眼便能望见的好光景。晨光初透时，江面上浮着碎金，渔船三三两两，橹声咿哑。待市集开了，热气腾腾的包子笼屉一掀，白雾裹着香气散开，混着不远处茶楼的丝竹声，以及孩童追逐的笑闹声……而如今，我不仅能听见它们，还能感受到它们背后的脉络，这些声音交织在一起，便是我最舍不下的人间。",
+      "source": "zh/suisui_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 43.635,
+      "event": "play_favor_word_suisui_sys_rankup04",
+      "text": "商道二字，说来无非是买进卖出，可细细看去，每一条商路的尽头，都连着寻常人家。北方的粮，南方的茶，山里的药材，水边的布匹——总得有人把它们串起来，像穿针引线一般，将这头的丰盈补到那头的短缺。那些看不见的货物往来，其实是一双双手，在托着这世间烟火气，令它生生不息……水能穿石，也能润物；商能逐利，亦能济世。这就是我想做的事。",
+      "source": "zh/suisui_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 22.713,
+      "event": "play_favor_word_suisui_sys_rankup05",
+      "text": "这山河如此历历如画，人间如此熙来攘往，一个人看难免寂寞，多一人在身侧，一切便刚刚正好。所以……往后那些光景，就一同去看吧，这天下之大，还多的是未曾见过的无边风月，等着你我。",
+      "source": "zh/suisui_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.923,
+      "event": "play_favor_word_suisui_atk_atk04_01",
+      "text": "东风入律。",
+      "source": "zh/suisui_atk_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 1.217,
+      "event": "play_favor_word_suisui_atk_atk04_02",
+      "text": "霞卷云舒。",
+      "source": "zh/suisui_atk_atk04_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 1.455,
+      "event": "play_favor_word_suisui_atk_atk04_03",
+      "text": "盈盈一水间。",
+      "source": "zh/suisui_atk_atk04_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 1.007,
+      "event": "play_favor_word_suisui_atk_atk03_pro_01",
+      "text": "烟雨霁。",
+      "source": "zh/suisui_atk_atk03_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 0.862,
+      "event": "play_favor_word_suisui_atk_atk04_pro_01",
+      "text": "棹歌轻。",
+      "source": "zh/suisui_atk_atk04_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 1.058,
+      "event": "play_favor_word_suisui_atk_atk03_pro_02",
+      "text": "云归岫。",
+      "source": "zh/suisui_atk_atk03_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/07 普攻·七.ogg",
+      "category": "战斗语音",
+      "title": "普攻·七",
+      "duration": 0.819,
+      "event": "play_favor_word_suisui_atk_atk04_pro_02",
+      "text": "月满汀。",
+      "source": "zh/suisui_atk_atk04_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 普攻·八.ogg",
+      "category": "战斗语音",
+      "title": "普攻·八",
+      "duration": 0.919,
+      "event": "play_favor_word_suisui_atk_atk03_pro_03",
+      "text": "舟一叶。",
+      "source": "zh/suisui_atk_atk03_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/09 普攻·九.ogg",
+      "category": "战斗语音",
+      "title": "普攻·九",
+      "duration": 0.883,
+      "event": "play_favor_word_suisui_atk_atk04_pro_03",
+      "text": "载山青。",
+      "source": "zh/suisui_atk_atk04_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.222,
+      "event": "play_favor_word_suisui_atk_heavyatk03_01",
+      "text": "疏钟渡水。",
+      "source": "zh/suisui_atk_heavyatk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.368,
+      "event": "play_favor_word_suisui_atk_heavyatk03_02",
+      "text": "浮岚漾碧。",
+      "source": "zh/suisui_atk_heavyatk03_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 1.12,
+      "event": "play_favor_word_suisui_atk_heavyatk03_03",
+      "text": "澄江如练。",
+      "source": "zh/suisui_atk_heavyatk03_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 1.203,
+      "event": "play_favor_word_suisui_atk_fallingatk_pro_end_01",
+      "text": "空翠湿衣。",
+      "source": "zh/suisui_atk_fallingatk_pro_end_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 1.219,
+      "event": "play_favor_word_suisui_atk_fallingatk_pro_end_02",
+      "text": "飞鸢衔青。",
+      "source": "zh/suisui_atk_fallingatk_pro_end_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 1.197,
+      "event": "play_favor_word_suisui_atk_fallingatk_pro_end_03",
+      "text": "较若画一。",
+      "source": "zh/suisui_atk_fallingatk_pro_end_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.412,
+      "event": "play_favor_word_suisui_skill_skill01_sp_01",
+      "text": "粼粼盛景。",
+      "source": "zh/suisui_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.319,
+      "event": "play_favor_word_suisui_skill_skill01_sp_02",
+      "text": "一碧万顷。",
+      "source": "zh/suisui_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 2.355,
+      "event": "play_favor_word_suisui_skill_skill01_sp_03",
+      "text": "浸染……山川水色。",
+      "source": "zh/suisui_skill_skill01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.767,
+      "event": "play_favor_word_suisui_burst_burst01_01",
+      "text": "万顷琉璃镜，一色水云清。",
+      "source": "zh/suisui_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.908,
+      "event": "play_favor_word_suisui_burst_burst01_02",
+      "text": "浮云若朝露，过眼即空明。",
+      "source": "zh/suisui_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3.838,
+      "event": "play_favor_word_suisui_burst_burst01_03",
+      "text": "葱茏烟渚外，空濛山雨行。",
+      "source": "zh/suisui_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.014,
+      "event": "play_favor_word_suisui_skill_qte_01",
+      "text": "顺流而行。",
+      "source": "zh/suisui_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1.06,
+      "event": "play_favor_word_suisui_skill_qte_02",
+      "text": "山水为引！",
+      "source": "zh/suisui_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 变奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·三",
+      "duration": 0.923,
+      "event": "play_favor_word_suisui_skill_qte_03",
+      "text": "一程入画。",
+      "source": "zh/suisui_skill_qte_03.ogg"
+    },
+    {
+      "file": "战斗语音/25 变奏技能·四.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·四",
+      "duration": 1.07,
+      "event": "play_favor_word_suisui_skill_qte02_01",
+      "text": "该我了，秧秧。",
+      "source": "zh/suisui_skill_qte02_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 变奏技能·五.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·五",
+      "duration": 0.922,
+      "event": "play_favor_word_suisui_skill_qte02_02",
+      "text": "乘风而至。",
+      "source": "zh/suisui_skill_qte02_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 极限闪避·一.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避·一",
+      "duration": 0.558,
+      "event": "play_favor_word_suisui_com_limitdodge01_01",
+      "text": "慢了呀。",
+      "source": "zh/suisui_com_limitdodge01_01.ogg"
+    },
+    {
+      "file": "战斗语音/28 极限闪避·二.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避·二",
+      "duration": 1.026,
+      "event": "play_favor_word_suisui_skill_dodge01_01",
+      "text": "水流如此。",
+      "source": "zh/suisui_skill_dodge01_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 极限闪避·三.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避·三",
+      "duration": 0.775,
+      "event": "play_favor_word_suisui_com_limitdodge02_01",
+      "text": "看明白了么？",
+      "source": "zh/suisui_com_limitdodge02_01.ogg"
+    },
+    {
+      "file": "战斗语音/30 闪避反击.ogg",
+      "category": "战斗语音",
+      "title": "闪避反击",
+      "duration": 1.117,
+      "event": "play_favor_word_suisui_atk_dodgeatk_01",
+      "text": "未免心急了点。",
+      "source": "zh/suisui_atk_dodgeatk_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.858,
+      "event": "play_favor_word_suisui_com_behit_01",
+      "text": "算我失手。",
+      "source": "zh/suisui_com_behit_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.097,
+      "event": "play_favor_word_suisui_com_behitfly_01",
+      "text": "……一着不慎。",
+      "source": "zh/suisui_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.205,
+      "event": "play_favor_word_suisui_com_hpdown01",
+      "text": "……差点弄乱衣裳。",
+      "source": "zh/suisui_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/34 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.219,
+      "event": "play_favor_word_suisui_com_hpdown03",
+      "text": "这一笔……我记下了。",
+      "source": "zh/suisui_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/35 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.607,
+      "event": "play_favor_word_suisui_com_die_01",
+      "text": "这世间烟火……终是没看尽。",
+      "source": "zh/suisui_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/36 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.375,
+      "event": "play_favor_word_suisui_com_die_02",
+      "text": "这般光景……竟也有尽时。",
+      "source": "zh/suisui_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/37 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.857,
+      "event": "play_favor_word_suisui_com_die_03",
+      "text": "这一程……便到这里罢。",
+      "source": "zh/suisui_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/38 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 2.034,
+      "event": "play_favor_word_suisui_com_hxsummon",
+      "text": "来吧~替我分担一程。",
+      "source": "zh/suisui_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/39 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.935,
+      "event": "play_favor_word_suisui_com_hxchange",
+      "text": "还未尽兴呢？",
+      "source": "zh/suisui_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/40 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.781,
+      "event": "play_favor_word_suisui_com_engage",
+      "text": "呵，有什么新花样呢？",
+      "source": "zh/suisui_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/41 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.222,
+      "event": "play_favor_word_suisui_com_fly_01",
+      "text": "世间烟火，皆在眼中。",
+      "source": "zh/suisui_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/42 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.681,
+      "event": "play_favor_word_suisui_com_scan",
+      "text": "看穿咯。",
+      "source": "zh/suisui_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/43 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.919,
+      "event": "play_favor_word_suisui_com_accelerate",
+      "text": "势正宜行。",
+      "source": "zh/suisui_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/44 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.468,
+      "event": "play_favor_word_suisui_com_openbox_01",
+      "text": "品相上乘。",
+      "source": "zh/suisui_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/45 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.025,
+      "event": "play_favor_word_suisui_com_openbox_02",
+      "text": "看来，今日手气不错？",
+      "source": "zh/suisui_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/46 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.853,
+      "event": "play_favor_word_suisui_com_openbox_03",
+      "text": "嗯，成色极好。",
+      "source": "zh/suisui_com_openbox_03.ogg"
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "id": "linnai",
+  "name": "琳奈",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "876b53b82336",
+  "updatedAt": "2026-12-09T07:52:03.813Z",
+  "counts": {
+    "daily": 31,
+    "battle": 33
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 36.006,
+      "event": "play_favor_word_linnai_sys_toplayer01",
+      "text": "你好啊！喏，给你带了点零食，今天天气不错，要不要一起去兜个风？对了，听说食堂上了新的菜式，味道特别怪，中午一起去试试吧？噢！突然想起电影研究部今天下午会放那部我在新联邦一直没机会看的电影，你感兴趣吗？想不想一起去看看？还有晚上……呃，抱歉……要不……你再睡一会？",
+      "source": "zh/linnai_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 47.992,
+      "event": "play_favor_word_linnai_sys_toplayer02",
+      "text": "新的喷罐、给学姐的零件、从西格莉卡那里收到的糖果、学院活动的时候买的纪念品……啊，我在整理屋子！稍微不注意，这些东西就不知不觉堆满了房间的各个角落，完全舍不得丢。是从什么时候开始的呢……放在以前，我连一盆花都不敢摆，毕竟如果要离开的话，我什么都不能带走……对了，这个给你，是昨天刚涂装好的隧者模型，怎么样，还挺像那么回事的吧？",
+      "source": "zh/linnai_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 41.192,
+      "event": "play_favor_word_linnai_sys_toplayer03",
+      "text": "刚来星炬学院的时候，我经常会从梦中惊醒……我真的能一直这样无忧无虑吗？这种时光会在什么时候抵达尽头？我就这样在白天追逐着脆弱虚幻的自由，又夜夜在梦里被过去的自己追赶，等待着终将到来的代价。所以每每遇到抉择，我就会想，如果是在这里的最后一天，我会想怎么做？\n呃……从结果来看，的确几乎每次都会变成逃课啊……",
+      "source": "zh/linnai_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 45.962,
+      "event": "play_favor_word_linnai_sys_toplayer04",
+      "text": "不说我也能猜到，你背负着比看上去厚重得多的过往……啊，你愿意告诉我我当然会很高兴，但是我不是想追问什么，因为我认识的、想了解的是现在的你。只是……有时背负太多，也会很累吧？如果有一天，你想暂时放下身份和责任想好好放松一下……就告诉我吧！我多少知道一些能让人改头换面的渠道，不管你想体验什么样的身份，我都有办法帮你实现……嗯，只要不是太夸张……不过看你的表情，我大概已经知道你会怎么回答我了。",
+      "source": "zh/linnai_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 39.299,
+      "event": "play_favor_word_linnai_sys_toplayer05",
+      "text": "曾经的佣兵生活让我无法真正地在某个地方长久地停留，所以我一直觉得无论在哪里、是什么身份，都应该随心而行，活在当下，才能让每一刻都不留遗憾。现在嘛……我也是一样的想法！不同的是……不再有对失去归属的不安了，既然每天都这么幸福，当然要更加不遗余力地珍惜和享受每一刻才行，所以，现在我想说的是……下次一起出去兜风的时候，能不能换我载着你？就像我们第一次见面的时候那样！",
+      "source": "zh/linnai_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 琳奈的喜好.ogg",
+      "category": "日常语音",
+      "title": "琳奈的喜好",
+      "duration": 24.957,
+      "event": "play_favor_word_linnai_sys_taste",
+      "text": "机车涂装、轮滑跑酷、射击游戏……要说最喜欢的，果然还是在拉海洛的天空下自由自在地飙车吧。不过最近我发现让我感兴趣的事情越来越多了，所以爱好还在持续增加中……嗯？溢彩画？那是什么？快给我讲讲？",
+      "source": "zh/linnai_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 琳奈的烦恼.ogg",
+      "category": "日常语音",
+      "title": "琳奈的烦恼",
+      "duration": 17.112,
+      "event": "play_favor_word_linnai_sys_worry",
+      "text": "要说以前……那肯定是担心身份暴露，担心残星会又想搞什么幺蛾子，担心再次失去归属……但现在嘛……唉，我被扣掉的那些学分，该怎么补啊……",
+      "source": "zh/linnai_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 12.535,
+      "event": "play_favor_word_linnai_sys_foodlike",
+      "text": "悄悄告诉你哦，如果是在课堂上，就连杯面都会变得超级美味！就像这样，趁着老师转过去写板书的时候……",
+      "source": "zh/linnai_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 16.02,
+      "event": "play_favor_word_linnai_sys_foodhate",
+      "text": "寡淡无味的东西。倒也不至于讨厌，只是一吃到就会想起一些不好的回忆，感觉世界都灰暗了一点……不管是口味还是生活，都要缤纷多彩些才好啊。",
+      "source": "zh/linnai_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 16.742,
+      "event": "play_favor_word_linnai_sys_dream",
+      "text": "理想啊……真不可思议，我居然也能谈论这些了……让我想想，嗯——未来的每一天都能像今天这样，就够了吧？",
+      "source": "zh/linnai_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 35.801,
+      "event": "play_favor_word_linnai_sys_storyobj",
+      "text": "来到拉海洛的时候，除了那封本不属于我的录取通知书之外，我什么都没有带。它就像是开启梦境之门的钥匙，将绚烂的色彩和荒诞的命运同时带到了我的面前……可如果没有它，我又根本不能和大家、和你相遇，所以……我不会后悔我的选择，而且现在——就像你说的，我已经有属于自己的录取通知书了！",
+      "source": "zh/linnai_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 33.352,
+      "event": "play_favor_word_linnai_sys_storyexp",
+      "text": "新联邦啊……是个很无聊的地方，共鸣者不被允许从事重要工作，佣兵们拿钱办事，也谈不上什么忠诚和自我价值……唯一的乐趣，大概就是在完成任务的时候悄悄留下一个自己的小涂鸦？当然，也只能爽一下就抹掉……嗯，比起这个，我们还是聊聊载具的新涂装要什么风格吧？",
+      "source": "zh/linnai_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于莫宁.ogg",
+      "category": "日常语音",
+      "title": "关于莫宁",
+      "duration": 35.806,
+      "event": "play_favor_word_linnai_sys_about_moning",
+      "text": "要说莫宁教授和我有什么共同点，那大概是……我们都不喜欢上课！有次我带莫宁教授出去兜风，她虽然没什么表情，但总感觉挺乐在其中的……结果回学校的时候我们在门口被一大群研究员团团围住，花了老半天才搞明白是被误以为我偷偷带着教授逃课了……怎么可能啊！我还想在这儿继续上学呢，而且如果真要“偷偷”的话，我肯定能做得更滴水不漏。",
+      "source": "zh/linnai_sys_about_moning.ogg"
+    },
+    {
+      "file": "日常语音/14 关于西格莉卡.ogg",
+      "category": "日常语音",
+      "title": "关于西格莉卡",
+      "duration": 24.139,
+      "event": "play_favor_word_linnai_sys_about_xigelika",
+      "text": "我刚到学院的时候，一直是西格莉卡学姐帮我补课来着……她是个很认真的人，虽然她不说，但她对自己的要求有点太高了，而且总是把烦恼憋在自己心里，一直这样下去，总有一天会垮掉的……我们要不要想个办法，找时间把她骗……我是说，约出来放松一下？",
+      "source": "zh/linnai_sys_about_xigelika.ogg"
+    },
+    {
+      "file": "日常语音/15 关于陆·赫斯.ogg",
+      "category": "日常语音",
+      "title": "关于陆·赫斯",
+      "duration": 15.739,
+      "event": "play_favor_word_linnai_sys_about_luhesi",
+      "text": "第一次在医务室见到赫斯医生的时候，总感觉好像被看穿了些什么，但现在又觉得大概只是错觉？不管怎么说，他的假条开得是真的很慷慨。",
+      "source": "zh/linnai_sys_about_luhesi.ogg"
+    },
+    {
+      "file": "日常语音/16 关于千咲.ogg",
+      "category": "日常语音",
+      "title": "关于千咲",
+      "duration": 20.509,
+      "event": "play_favor_word_linnai_sys_about_qianxiao",
+      "text": "一开始，千咲看人的眼神让我以为她会是一个不太好接近的人，结果我们意外地很有共同话题！而且她一眼就看出来我的机车是哪个部件出了故障，比我手动排查要快多了！真厉害啊……",
+      "source": "zh/linnai_sys_about_qianxiao.ogg"
+    },
+    {
+      "file": "日常语音/17 关于残星会.ogg",
+      "category": "日常语音",
+      "title": "关于残星会",
+      "duration": 10.047,
+      "event": "play_favor_word_linnai_sys_about_canxinghui",
+      "text": "一个满是疯子的组织——我是不是说得太直接了？但事实就是如此，我真的再也不想和他们有任何瓜葛了。",
+      "source": "zh/linnai_sys_about_canxinghui.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 28.373,
+      "event": "play_favor_word_linnai_sys_birthcele",
+      "text": "生日快乐！特别的一天就要做一些特殊的事情，好啦，暂时把手头的任务都放下，没做完的之后我和你一起做！既然答应了要给你一个超级大的生日惊喜，那妨碍惊喜的一切因素都要被统统排除才行！上车！麻烦事都甩到身后，今天你必须给自己放一假！啊，走之前……先把这个气球帽子戴上。",
+      "source": "zh/linnai_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 14.127,
+      "event": "play_favor_word_linnai_idle_idle01",
+      "text": "嗯……像这样，这边也来一点……完美！",
+      "source": "zh/linnai_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 11.611,
+      "event": "play_favor_word_linnai_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/linnai_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 12.851,
+      "event": "play_favor_word_linnai_idle_idle03",
+      "text": "哈，是时候舒展舒展筋骨了……嗯，没生疏。",
+      "source": "zh/linnai_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 11.296,
+      "event": "play_favor_word_linnai_sys_introduction",
+      "text": "初次见面，我是琳奈！嗯，只是琳奈。现在和你一样，是星炬学院的预科新生。那么……请多指教哦。",
+      "source": "zh/linnai_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 10.783,
+      "event": "play_favor_word_linnai_sys_gacha",
+      "text": "群青、炽橙、明黄、新绿……猜猜看，接下来的色彩会是什么？",
+      "source": "zh/linnai_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.54,
+      "event": "play_favor_word_linnai_sys_jointeam_01",
+      "text": "又可以并肩作战了！",
+      "source": "zh/linnai_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.675,
+      "event": "play_favor_word_linnai_sys_jointeam_02",
+      "text": "咳哼……“下一个目标是？”",
+      "source": "zh/linnai_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.709,
+      "event": "play_favor_word_linnai_sys_jointeam_03",
+      "text": "放心吧，我知道分寸。",
+      "source": "zh/linnai_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 2.942,
+      "event": "play_favor_word_linnai_sys_rankup01",
+      "text": "光谱的显色变得更加清晰了……！",
+      "source": "zh/linnai_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 3.561,
+      "event": "play_favor_word_linnai_sys_rankup02",
+      "text": "还能有这么棒的提升……再多教教我吧！",
+      "source": "zh/linnai_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 10.042,
+      "event": "play_favor_word_linnai_sys_rankup03",
+      "text": "果然人的潜能和能量补充胶一样，看似已经空了，但挤一挤总还是有的……",
+      "source": "zh/linnai_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 6.739,
+      "event": "play_favor_word_linnai_sys_rankup04",
+      "text": "……我有时候在想啊，你就算像这样作为优秀案例直接站到讲台上去，也完全没问题吧？",
+      "source": "zh/linnai_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 29.187,
+      "event": "play_favor_word_linnai_sys_rankup05",
+      "text": "明亮宽敞的归所，同窗共读的旅伴，并肩而立的战友……我所憧憬的一切，居然就这样尽在眼前……就算辅导暂时告一段落，我们的故事也不会就此结束吧？再多教教我，也再多信任我一些吧，我想让这样平和美好的日常……一直一直继续下去！",
+      "source": "zh/linnai_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.641,
+      "event": "play_favor_word_linnai_atk_atk01_pro_01",
+      "text": "急转！",
+      "source": "zh/linnai_atk_atk01_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 1.49,
+      "event": "play_favor_word_linnai_atk_atk05_pro_01",
+      "text": "接好了！",
+      "source": "zh/linnai_atk_atk05_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击.ogg",
+      "category": "战斗语音",
+      "title": "重击",
+      "duration": 1.686,
+      "event": "play_favor_word_linnai_atk_heavyatk02_01",
+      "text": "完美弧线！",
+      "source": "zh/linnai_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.914,
+      "event": "play_favor_word_linnai_skill_skill01_01",
+      "text": "随心而动！",
+      "source": "zh/linnai_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.074,
+      "event": "play_favor_word_linnai_skill_skill01_02",
+      "text": "想要什么颜色？",
+      "source": "zh/linnai_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.211,
+      "event": "play_favor_word_linnai_skill_skill02_a_01",
+      "text": "往这儿看看？",
+      "source": "zh/linnai_skill_skill02_a_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.165,
+      "event": "play_favor_word_linnai_skill_skill02_b_01",
+      "text": "就这点本事？",
+      "source": "zh/linnai_skill_skill02_b_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.648,
+      "event": "play_favor_word_linnai_skill_skill03_a_01",
+      "text": "折跃！",
+      "source": "zh/linnai_skill_skill03_a_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.721,
+      "event": "play_favor_word_linnai_skill_skill03_b_01",
+      "text": "喷涂！",
+      "source": "zh/linnai_skill_skill03_b_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 0.631,
+      "event": "play_favor_word_linnai_skill_skill03_c_01",
+      "text": "再一笔！",
+      "source": "zh/linnai_skill_skill03_c_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 0.912,
+      "event": "play_favor_word_linnai_skill_skill03_c_02",
+      "text": "咻~",
+      "source": "zh/linnai_skill_skill03_c_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 1.248,
+      "event": "play_favor_word_linnai_skill_skill03_d_01",
+      "text": "这是新配色。",
+      "source": "zh/linnai_skill_skill03_d_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·十.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十",
+      "duration": 0.991,
+      "event": "play_favor_word_linnai_skill_skill03_e_01",
+      "text": "来兜个风？",
+      "source": "zh/linnai_skill_skill03_e_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.872,
+      "event": "play_favor_word_linnai_burst_burst01_01",
+      "text": "送你个惊喜……砰！",
+      "source": "zh/linnai_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.1,
+      "event": "play_favor_word_linnai_burst_burst01_02",
+      "text": "别走神……这是最绚烂的一刻！",
+      "source": "zh/linnai_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.824,
+      "event": "play_favor_word_linnai_burst_burst01_03",
+      "text": "收下吧，最后的签名款！",
+      "source": "zh/linnai_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/17 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.81,
+      "event": "play_favor_word_linnai_skill_qte",
+      "text": "小心驾驶——",
+      "source": "zh/linnai_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/18 受击.ogg",
+      "category": "战斗语音",
+      "title": "受击",
+      "duration": 1.977,
+      "event": "play_favor_word_linnai_com_behitfly_01",
+      "text": "呃，失误！",
+      "source": "zh/linnai_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.067,
+      "event": "play_favor_word_linnai_com_hpdown01",
+      "text": "哈，这才哪儿到哪。",
+      "source": "zh/linnai_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/20 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.522,
+      "event": "play_favor_word_linnai_com_hpdown02",
+      "text": "要不……先溜？",
+      "source": "zh/linnai_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/21 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.348,
+      "event": "play_favor_word_linnai_com_hpdown03",
+      "text": "啧……别小瞧我！",
+      "source": "zh/linnai_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/22 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.041,
+      "event": "play_favor_word_linnai_com_die_01",
+      "text": "会有……这一天的。",
+      "source": "zh/linnai_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.323,
+      "event": "play_favor_word_linnai_com_die_02",
+      "text": "好不甘心……",
+      "source": "zh/linnai_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 4.385,
+      "event": "play_favor_word_linnai_com_die_03",
+      "text": "黑白的……世界……",
+      "source": "zh/linnai_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/25 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.842,
+      "event": "play_favor_word_linnai_com_hxsummon",
+      "text": "更热闹了！",
+      "source": "zh/linnai_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/26 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.037,
+      "event": "play_favor_word_linnai_com_hxchange",
+      "text": "猜猜我是谁？",
+      "source": "zh/linnai_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/27 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.496,
+      "event": "play_favor_word_linnai_com_engage",
+      "text": "什么动静？",
+      "source": "zh/linnai_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/28 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.647,
+      "event": "play_favor_word_linnai_com_fly_01",
+      "text": "向着地平线的尽头！",
+      "source": "zh/linnai_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.783,
+      "event": "play_favor_word_linnai_com_scan",
+      "text": "目标锁定。",
+      "source": "zh/linnai_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/30 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.412,
+      "event": "play_favor_word_linnai_com_accelerate",
+      "text": "加速！",
+      "source": "zh/linnai_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/31 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.567,
+      "event": "play_favor_word_linnai_com_openbox_01",
+      "text": "看看是什么好东西？",
+      "source": "zh/linnai_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.822,
+      "event": "play_favor_word_linnai_com_openbox_02",
+      "text": "嗯……状态还不错，能用。",
+      "source": "zh/linnai_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.589,
+      "event": "play_favor_word_linnai_com_openbox_03",
+      "text": "拿着，都是你的。",
+      "source": "zh/linnai_com_openbox_03.ogg"
+    }
+  ]
+}

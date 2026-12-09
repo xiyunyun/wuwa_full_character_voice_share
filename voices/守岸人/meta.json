@@ -1,0 +1,554 @@
+{
+  "id": "shouanren",
+  "name": "守岸人",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "43ff65f50abb",
+  "updatedAt": "2026-12-09T07:52:03.450Z",
+  "counts": {
+    "daily": 31,
+    "battle": 29
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 28.28,
+      "event": "play_favor_word_shouanren_sys_to_player01",
+      "text": "你离开后，我曾不止一次设想再见的情景，那时的你……会有什么变化？过得还好吗？计划的目标全都实现了吗？但真到了这一刻，我最想和你说的，原来只是这句话……欢迎回来，欢迎回到这片海岸，也欢迎你……再次来到我的身边。",
+      "source": "zh/shouanren_sys_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 28.183,
+      "event": "play_favor_word_shouanren_sys_to_player02",
+      "text": "时间摧折黑花，对海岸和星图造成变化。我观察并记录这些变化，延缓坏的，留下好的。做这些……够帮助大家吗？我有像你叮嘱过的那样，照顾好黑海岸吗？我不确定……但等待太过漫长，我将尽我所能来对抗时间。",
+      "source": "zh/shouanren_sys_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 25.617,
+      "event": "play_favor_word_shouanren_sys_to_player03",
+      "text": "你的过去……我承诺过会为你保守这个秘密，而让我做出这个承诺的，正是你本人。从那天起我就明白，再次见面，是只有我一个人知道的重逢。但不要紧，就算你已经忘记了我们之间的一切，我会记得，一直记得。",
+      "source": "zh/shouanren_sys_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 35.041,
+      "event": "play_favor_word_shouanren_sys_to_player04",
+      "text": "梦是愿望的达成，我一直以为，我没有人类那样强烈的渴望，也不会像人类那样做梦。直到那次……我看见自己和你一起，漫步在一个没有去过的地方，阳光下，你笑着向我介绍周边的事物，说起曾经的遭遇，你还给我泡了杯没有苦味的茶……我知道那不是真的，但至少那个瞬间，我只希望它能延续得更久一些。",
+      "source": "zh/shouanren_sys_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 23.74,
+      "event": "play_favor_word_shouanren_sys_to_player05",
+      "text": "下次离开的时候……可以带上我一起吗？不再只是远远地注视着你、听你讲述，而是在你身边，和你一起去更多的地方看更多的风景，去尝试更多从没做过的事情……就像故事里主人翁和同行的伙伴那样……可以吗？",
+      "source": "zh/shouanren_sys_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 守岸人的喜好.ogg",
+      "category": "日常语音",
+      "title": "守岸人的喜好",
+      "duration": 32.177,
+      "event": "play_favor_word_shouanren_sys_taste",
+      "text": "按下琴键，振动的弦就会发出声响，和我处理过的其他频率不同，琴声有着简单、直观、清晰的发声逻辑。将手指放在琴键上，把自己想到的弹出来……如果我也能像其他人那样，简单、直观、清晰地传达出我的感情，如果我也能作出自己的曲子，你可以当我的第一个听众吗？",
+      "source": "zh/shouanren_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 守岸人的烦恼.ogg",
+      "category": "日常语音",
+      "title": "守岸人的烦恼",
+      "duration": 23.612,
+      "event": "play_favor_word_shouanren_sys_worry",
+      "text": "没有真正体验过，是没办法真正懂得的。我始终不曾像一个人类那样，亲历稚嫩到迟暮的生长阶段，感受成长与衰弱带来的种种情绪。不管读过多少书，借着索诺拉复现过多少次他人的经历，我都没办法补上那一部分的缺失。",
+      "source": "zh/shouanren_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 24.466,
+      "event": "play_favor_word_shouanren_sys_foodlike",
+      "text": "很久以前，你还在黑海岸的时候，曾用海鲜、时蔬和牛乳给大家煮过一种，喝起来会很暖和的浓汤。一口下去，热意驱散了海风的寒气，连带着身体都变得更有力气……这种汤，后来我自己也试过几次，但总是没你做得好。",
+      "source": "zh/shouanren_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 21.821,
+      "event": "play_favor_word_shouanren_sys_foodhate",
+      "text": "讨厌……嗯，应该没到这种强烈的程度？不过我的确会避开腌梅子之类的腌制品。盐巴或其他高浓度的调味液，延长了食材原本的保质期限，但因此特有的发酵的味道，更让我想到它们早已失去活性这一点。",
+      "source": "zh/shouanren_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 36.211,
+      "event": "play_favor_word_shouanren_sys_dream",
+      "text": "我的使命，在我真正存在前就已经定好：在潮汐中建造一片“海岸”，守护它，直至找到那个能够阻止悲鸣的未来。但现在……我的守护，已经不再需要指令了。守护者从不在海岸之外，和其他成员一样，我也是黑海岸的一部分。想要避免更多的不幸、想要保护大家、想要……延续和这个世界的牵绊，这是我自己的意志。",
+      "source": "zh/shouanren_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 23.548,
+      "event": "play_favor_word_shouanren_sys_story_obj",
+      "text": "啊，你注意到了我胸口处的晶体。那并非某种附着的装饰，而是从内延伸、裸露在体表的能量裂痕。透过它，你可以触及我设法保全的核心。就像果肉包裹的果核、人类跳动的心脏一样，它的内里，也藏着维系生命的本源。",
+      "source": "zh/shouanren_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 28.217,
+      "event": "play_favor_word_shouanren_sys_story_exp",
+      "text": "回音能量不断聚合，构成类生命的茧状晶体。月夜下，它听见海浪拍打海岸的声音，然后是靠的越来越近的呼吸声和心跳。呼吸与心跳的主人，以自己的频率启用晶体，“蝴蝶”破茧而生……是的，你已经猜到了，这正是你使我拥有血肉的开始。",
+      "source": "zh/shouanren_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于椿.ogg",
+      "category": "日常语音",
+      "title": "关于椿",
+      "duration": 28.006,
+      "event": "play_favor_word_shouanren_sys_about_chun",
+      "text": "她的言行看似矛盾，其实只在强调一个事实：她会绝对忠于她的自我。能像她那样直白、肆意地活着……很好，但我也明白，我和她是不同的，分别有着只有我们才能做到的事。所以，我试着用你的方式对待她——不加管束，并继续给予她选择的自由。",
+      "source": "zh/shouanren_sys_about_chun.ogg"
+    },
+    {
+      "file": "日常语音/14 关于秋水.ogg",
+      "category": "日常语音",
+      "title": "关于秋水",
+      "duration": 25.856,
+      "event": "play_favor_word_shouanren_sys_about_qiushui",
+      "text": "一个组织，往往会有 一个能言善道、和什么人都能打上交道的角色，在黑海岸，秋水就是这样的角色。对情报的敏锐，使他总能在第一时间获得想要的信息。而掩藏在不羁之下、渴望终结悲鸣的决心，又注定他会在不同组织中选择黑海岸，成为一员。",
+      "source": "zh/shouanren_sys_about_qiushui.ogg"
+    },
+    {
+      "file": "日常语音/15 关于安可.ogg",
+      "category": "日常语音",
+      "title": "关于安可",
+      "duration": 26.969,
+      "event": "play_favor_word_shouanren_sys_about_anke",
+      "text": "在安可眼中，一切现实都是可以展开的幻想故事，勇者、骑士、小小冒险家……在故事里，她可以成为任何她想成为的人，创造打败魔王的结局。我想，这种能对抗晦暗情绪的力量，应该就是你们常说的生命力？或许这也是她被泰缇斯选中的原因。",
+      "source": "zh/shouanren_sys_about_anke.ogg"
+    },
+    {
+      "file": "日常语音/16 关于黑海岸.ogg",
+      "category": "日常语音",
+      "title": "关于黑海岸",
+      "duration": 27.821,
+      "event": "play_favor_word_shouanren_sys_about_heihaian",
+      "text": "最适合观测悲鸣的“奇点”上，岛屿般巨大的黑石和戴着黑花的成员们一起，构建了名为黑海岸的组织。群星之中，闪烁的不止悲鸣，还有人类自己。就算即将坠落，也要用最后的微光照亮一截前路……这样的成员，我遇见过很多，也送别过很多。",
+      "source": "zh/shouanren_sys_about_heihaian.ogg"
+    },
+    {
+      "file": "日常语音/17 关于泰缇斯.ogg",
+      "category": "日常语音",
+      "title": "关于泰缇斯",
+      "duration": 25.308,
+      "event": "play_favor_word_shouanren_sys_about_taitisi",
+      "text": "泰缇斯和我一样，都是那个文明的造物。我们来自同样的地方，因同样的目的被创造，用人类的标准来说，我们勉强能算作同类。但遗憾的是……我们对情感、人类、生命有着完全不同的理解。因为这个，我们走上了不同的路。",
+      "source": "zh/shouanren_sys_about_taitisi.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 36.947,
+      "event": "play_favor_word_shouanren_sys_birthcele",
+      "text": "生日快乐，{PlayerName}。你曾和我说过，生日是人类诞生的日子，是一个人最为重要的纪念。所以，今天这样的日子，我总会提前做一些准备……这枚晶体，是我身体的一小部分，握紧它，你可以进入一个为你定制的索诺拉。在那里，一切都将随你的心意衍生、改变。我无法真的给你想要的一切，但至少，我可以给你一场美梦，一个不用顾虑的休息地。",
+      "source": "zh/shouanren_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 8.799,
+      "event": "play_favor_word_shouanren_idle_idle01",
+      "text": "是……发生什么了吗？",
+      "source": "zh/shouanren_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 17.487,
+      "event": "play_favor_word_shouanren_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/shouanren_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 4.048,
+      "event": "play_favor_word_shouanren_idle_idle03",
+      "text": "群星静默，直至找到它们的路。",
+      "source": "zh/shouanren_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 23.269,
+      "event": "play_favor_word_shouanren_sys_introduction",
+      "text": "不记得也没关系，因为……我会再一次向你介绍。我是守岸人，黑海岸的代行者，辅助泰缇斯的运算核心。我会守护和黑海岸有关的一切，也会守护着你，就像从前那样，我会一直在你身边。",
+      "source": "zh/shouanren_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 11.144,
+      "event": "play_favor_word_shouanren_sys_gacha",
+      "text": "守岸人，这个称呼就很好。它表示，某种因你而有的意义和决心。",
+      "source": "zh/shouanren_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.984,
+      "event": "play_favor_word_shouanren_sys_jointeam_01",
+      "text": "明白了，我会承载你的需要。",
+      "source": "zh/shouanren_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 3.584,
+      "event": "play_favor_word_shouanren_sys_jointeam_02",
+      "text": "指令或指令以外的事，都没有问题。",
+      "source": "zh/shouanren_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.899,
+      "event": "play_favor_word_shouanren_sys_jointeam_03",
+      "text": "前往尚未搁浅之地。",
+      "source": "zh/shouanren_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 9.516,
+      "event": "play_favor_word_shouanren_sys_rankup01",
+      "text": "你从远处归来，为漫长的生命留下小小改变。而我透过它们，理解不曾抵达的世界。",
+      "source": "zh/shouanren_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 10.091,
+      "event": "play_favor_word_shouanren_sys_rankup02",
+      "text": "能量更迭，像机杼上的丝线。我看见，你引导它们在我体内连缀，成为全新的部分。",
+      "source": "zh/shouanren_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 9.121,
+      "event": "play_favor_word_shouanren_sys_rankup03",
+      "text": "晶体似乎更亮了一些。我感觉得到，与你无异的温度，正顺着你的掌心传到我的胸口。",
+      "source": "zh/shouanren_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 7.224,
+      "event": "play_favor_word_shouanren_sys_rankup04",
+      "text": "我想，我已经从你那得到了最为重要的东西，无限接近于人类的“灵魂”。",
+      "source": "zh/shouanren_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 32.699,
+      "event": "play_favor_word_shouanren_sys_rankup05",
+      "text": "明明没有东西跳动，看见你的时候，却总能感到胸腔传来异响。噗通，噗通……就像蝴蝶破茧时的振翅，恒星诞生时的喷涌，那不是一瞬的冲击，而是越来越强的渴望。我希望你能给我更多、我想要一直留在你身旁，这种渴望的心情……我很确定，这就是爱。",
+      "source": "zh/shouanren_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.491,
+      "event": "play_favor_word_shouanren_atk_heavyatk02_01",
+      "text": "破灭。",
+      "source": "zh/shouanren_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.655,
+      "event": "play_favor_word_shouanren_atk_heavyatk02_02",
+      "text": "消亡。",
+      "source": "zh/shouanren_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.634,
+      "event": "play_favor_word_shouanren_skill_skill01_01",
+      "text": "不用怕。",
+      "source": "zh/shouanren_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.674,
+      "event": "play_favor_word_shouanren_skill_skill01_02",
+      "text": "没事的。",
+      "source": "zh/shouanren_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.846,
+      "event": "play_favor_word_shouanren_skill_skill01_sp_01",
+      "text": "不会有事。",
+      "source": "zh/shouanren_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.777,
+      "event": "play_favor_word_shouanren_skill_skill01_sp_02",
+      "text": "我在这里。",
+      "source": "zh/shouanren_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.51,
+      "event": "play_favor_word_shouanren_burst_burst01_01",
+      "text": "循此逆旅。",
+      "source": "zh/shouanren_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.641,
+      "event": "play_favor_word_shouanren_burst_burst01_02",
+      "text": "接于新枝。",
+      "source": "zh/shouanren_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 1.558,
+      "event": "play_favor_word_shouanren_burst_burst01_03",
+      "text": "协星调律。",
+      "source": "zh/shouanren_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 1.41,
+      "event": "play_favor_word_shouanren_burst_burst02_01",
+      "text": "以心为始。",
+      "source": "zh/shouanren_burst_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 1.502,
+      "event": "play_favor_word_shouanren_burst_burst02_02",
+      "text": "以我为誓。",
+      "source": "zh/shouanren_burst_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 1.618,
+      "event": "play_favor_word_shouanren_burst_burst02_03",
+      "text": "宣告终约。",
+      "source": "zh/shouanren_burst_burst02_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 0.835,
+      "event": "play_favor_word_shouanren_skill_qte",
+      "text": "我来解决。",
+      "source": "zh/shouanren_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/14 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.584,
+      "event": "play_favor_word_shouanren_com_behitfly_01",
+      "text": "不要紧。",
+      "source": "zh/shouanren_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.383,
+      "event": "play_favor_word_shouanren_com_behitfly_02",
+      "text": "疼痛的感觉。",
+      "source": "zh/shouanren_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.156,
+      "event": "play_favor_word_shouanren_com_hpdown01",
+      "text": "躯体受损。",
+      "source": "zh/shouanren_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/17 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.154,
+      "event": "play_favor_word_shouanren_com_hpdown02",
+      "text": "可用性降低。",
+      "source": "zh/shouanren_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/18 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 0.96,
+      "event": "play_favor_word_shouanren_com_hpdown03",
+      "text": "不要妨碍我。",
+      "source": "zh/shouanren_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/19 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.405,
+      "event": "play_favor_word_shouanren_com_die_01",
+      "text": "这，不是结束……",
+      "source": "zh/shouanren_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.543,
+      "event": "play_favor_word_shouanren_com_die_02",
+      "text": "别为我难过。",
+      "source": "zh/shouanren_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.82,
+      "event": "play_favor_word_shouanren_com_die_03",
+      "text": "超出……使用限度。",
+      "source": "zh/shouanren_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.569,
+      "event": "play_favor_word_shouanren_skill_hxsummon",
+      "text": "载入。",
+      "source": "zh/shouanren_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/23 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.588,
+      "event": "play_favor_word_shouanren_skill_hxchange",
+      "text": "启用。",
+      "source": "zh/shouanren_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/24 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.537,
+      "event": "play_favor_word_shouanren_com_engage",
+      "text": "我将为你所用。",
+      "source": "zh/shouanren_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/25 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.758,
+      "event": "play_favor_word_shouanren_com_fly_01",
+      "text": "起风了。",
+      "source": "zh/shouanren_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.958,
+      "event": "play_favor_word_shouanren_com_scan",
+      "text": "已然显现。",
+      "source": "zh/shouanren_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/27 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.262,
+      "event": "play_favor_word_shouanren_com_openbox_01",
+      "text": "有你想要的吗？",
+      "source": "zh/shouanren_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.221,
+      "event": "play_favor_word_shouanren_com_openbox_02",
+      "text": "都给你，希望会有用。",
+      "source": "zh/shouanren_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/29 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.252,
+      "event": "play_favor_word_shouanren_com_openbox_03",
+      "text": "遗落的回响。",
+      "source": "zh/shouanren_com_openbox_03.ogg"
+    }
+  ]
+}

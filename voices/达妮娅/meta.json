@@ -1,0 +1,851 @@
+{
+  "id": "daniya",
+  "name": "达妮娅",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "cde329791ac8",
+  "updatedAt": "2026-12-09T07:52:01.557Z",
+  "counts": {
+    "daily": 31,
+    "battle": 62
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 26.471,
+      "event": "play_favor_word_daniya_sys_toplayer01",
+      "text": "样子美丽的伪物不好吗？漂亮的礼物盒本身也很有价值吧？既然人类只会相信自己想要相信的“真相”，那就说明所谓的真相其实根本不重要。如果世界本就由谎言构成，我们又何必害怕遭到欺骗呢。",
+      "source": "zh/daniya_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 46.822,
+      "event": "play_favor_word_daniya_sys_toplayer02",
+      "text": "你的睡眠质量怎么样？听说人只要睡饱了，就会每天都神采奕奕，开开心心的。哦？哈哈……那种感觉我倒是没体验过啦，不过，我觉得睡觉本身的确是件不错的事，毕竟每次入睡，都像是在练习死亡一样。\n如果一个人能觉得睡觉是件幸福的事，那么，死亡对他而言想必也不是那么值得恐惧的吧？",
+      "source": "zh/daniya_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 26.624,
+      "event": "play_favor_word_daniya_sys_toplayer03",
+      "text": "明明看上去是一副和善可靠的模样，但却总是下意识地对别人抱有防备……你啊，难道是被骗的次数太多了，以至于成了肌肉记忆吗？这样多累啊，反正我也没什么好和你遮掩的，你就偶尔，也试着信任我一下吧。",
+      "source": "zh/daniya_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 68.413,
+      "event": "play_favor_word_daniya_sys_toplayer04",
+      "text": "我曾觉得这个世界烂透了，一切都无可救药、毫无意义。深空联合说的那些我也根本无法相信，毕竟，如果存在本身就是美好的，那为什么孩子们来到这个世界上时都是在哭呢？他们哭泣，难道不是因为恐惧，因为知晓一切终将回到虚无、黑暗之中吗？可是……当有人握住我的手，将思绪和情感分享给我时，那种令人讨厌的温度却又切实地传递了过来。它蛊惑着我，向我证明，幸福是存在的……哈，真是个笑话。",
+      "source": "zh/daniya_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 50.629,
+      "event": "play_favor_word_daniya_sys_toplayer05",
+      "text": "时至今日，我依然觉得虚无是无可战胜的。\n但大多数人的痛苦总归还是有尽头的。在人们能为自己的人生交付满意的答卷以后，一切就都会画上美丽的句点。\n可你呢？你痛苦的尽头，又在什么地方呢？至少，我是看不到那个未来的。\n不过，就算你有一天真的坠入了虚无之中，也不必害怕就是了……因为一片虚无中，会有我在。",
+      "source": "zh/daniya_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 达妮娅的喜好.ogg",
+      "category": "日常语音",
+      "title": "达妮娅的喜好",
+      "duration": 24.482,
+      "event": "play_favor_word_daniya_sys_taste",
+      "text": "我喜欢那些讲师温柔却难懂的课，喜欢温暖的甜甜的食物，还有那些不知所云的参考书籍……因为这些东西能够帮助我更快入睡。毕竟，你懂的，我在家里可睡不好嘛。",
+      "source": "zh/daniya_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 达妮娅的烦恼.ogg",
+      "category": "日常语音",
+      "title": "达妮娅的烦恼",
+      "duration": 9.596,
+      "event": "play_favor_word_daniya_sys_worry",
+      "text": "虽然现在不会有那么强的副作用，但阿列夫一要是能少在我脑子里嘀咕些听不懂的就好了。",
+      "source": "zh/daniya_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 11.1,
+      "event": "play_favor_word_daniya_sys_foodlike",
+      "text": "当然是夹着新鲜水果，涂满了奶油，插着蜡烛的生日蛋糕了……毕竟，我还没吃过呢。",
+      "source": "zh/daniya_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 7.055,
+      "event": "play_favor_word_daniya_sys_foodhate",
+      "text": "我讨厌吃生的东西！特别是那种摆好盘的切片肉类。",
+      "source": "zh/daniya_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 9.742,
+      "event": "play_favor_word_daniya_sys_dream",
+      "text": "每天都能睡个好觉，吃到美味的东西，还有就是……和朋友们在一起。",
+      "source": "zh/daniya_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 20.785,
+      "event": "play_favor_word_daniya_sys_storyobj",
+      "text": "经常有人问我你为什么不穿校服……这个嘛，校服的主要作用是提供虚质防护吧？但我在学院登记的共鸣能力就是“制造出可以隔绝虚质、提供防护的泡泡”哦？哈哈哈，是不是很意外。",
+      "source": "zh/daniya_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 24.48,
+      "event": "play_favor_word_daniya_sys_storyexp",
+      "text": "日复一日的昏暗灯光，手术，还有性能测试，基本上就没遇到过什么好事吧？不过房间门口的那一块小花园我很喜欢哦，虽然是只能在虚质影响下生长的植物，但却有着独特的美丽色彩。",
+      "source": "zh/daniya_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于西格莉卡.ogg",
+      "category": "日常语音",
+      "title": "关于西格莉卡",
+      "duration": 42.569,
+      "event": "play_favor_word_daniya_sys_about_xigelika",
+      "text": "我经常会想，如果西格莉卡只是个什么责任都不用承担的普通人会有多好。\n都说人总是要为天真付出代价，可是天真纯粹的人又做错了什么呢？世界残酷又不讲道理，它总是对单纯善良的人施与惩罚，然后美其名曰地说这就是成长。\n可即便如此，西西也从来没有畏惧过……她真的，很了不起。",
+      "source": "zh/daniya_sys_about_xigelika.ogg"
+    },
+    {
+      "file": "日常语音/14 关于绯雪.ogg",
+      "category": "日常语音",
+      "title": "关于绯雪",
+      "duration": 43.142,
+      "event": "play_favor_word_daniya_sys_about_feixue",
+      "text": "那位苇原的巫女强的犯规了吧？虽然听过她的传闻，但亲自体会她的力量，又是另一回事了。\n不过她本人给我的感觉却和印象中有些出入呢。除了强大，温柔，这种几乎写在脸上的特点外，总觉得还有某种无法洗去的东西纠缠着她……那是种该命名为孤独或者遗憾的情绪吗？\n如果说成长需要代价的话，她又是失去了多少东西，才变得这么强大的呢？",
+      "source": "zh/daniya_sys_about_feixue.ogg"
+    },
+    {
+      "file": "日常语音/15 关于弗洛洛.ogg",
+      "category": "日常语音",
+      "title": "关于弗洛洛",
+      "duration": 24.955,
+      "event": "play_favor_word_daniya_sys_about_fuluoluo",
+      "text": "残星会里为数不多会和我主动说话的会监。泡在虚质舱里的时候，我听过她给我拉的小提琴。我很喜欢她的曲子哦。只是我一直都不理解，能演奏出那种的乐曲的人……究竟是为了什么才会去协助会长那种疯子呢？",
+      "source": "zh/daniya_sys_about_fuluoluo.ogg"
+    },
+    {
+      "file": "日常语音/16 关于莫宁.ogg",
+      "category": "日常语音",
+      "title": "关于莫宁",
+      "duration": 26.317,
+      "event": "play_favor_word_daniya_sys_about_moning",
+      "text": "莫宁老师符合我对于优秀课任教师的一切定义：语调轻柔，态度和缓，专业实力扎实，课题内容硬核，最重要的一点是，她发现我在睡觉时绝对不会把我叫起来回答问题！当然……也有可能是因为过去从没有人敢在她的课上睡觉？",
+      "source": "zh/daniya_sys_about_moning.ogg"
+    },
+    {
+      "file": "日常语音/17 关于爱弥斯.ogg",
+      "category": "日常语音",
+      "title": "关于爱弥斯",
+      "duration": 43.563,
+      "event": "play_favor_word_daniya_sys_about_aimisi",
+      "text": "她就是那位飞行雪绒本人吧？当初在虚质空间的时候我就认出来了。\n过去人见人爱的学院明星，就连那些古板的教授都会在十几年后还想念着她，深潜游戏室里也清一色都是她的最高分记录。可也正因此，只要试着去了解，去模仿她，就能轻易获得同学们的信任……真是可怕的魅力啊。\n说起来……她是你的骄傲对吧？要守护好她呀，千万不要再失去咯。",
+      "source": "zh/daniya_sys_about_aimisi.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 30.97,
+      "event": "play_favor_word_daniya_sys_birthcele",
+      "text": "居然选我来一起庆祝……你认真的？不过你的生日蛋糕看起来倒是不错，我可以尝尝吗？\n哈哈，开个玩笑啦，今天是个很特别的日子对吧？祝你生日快乐！\n衷心地祝愿你在未来的旅途中，能够持续地感知幸福，不被任何荒诞与痛苦击倒。",
+      "source": "zh/daniya_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 25.017,
+      "event": "play_favor_word_daniya_idle_idle01",
+      "text": "跑吧，跑吧……诶？你真跑掉啦？哼，算你运气好。",
+      "source": "zh/daniya_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 17.705,
+      "event": "play_favor_word_daniya_idle_idle02",
+      "text": "一，二，三，四……呃，是不是有点歪了？\n五……诶！",
+      "source": "zh/daniya_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 20.204,
+      "event": "play_favor_word_daniya_idle_idle03",
+      "text": "接下来，挑选一位幸运观众……\n放你下来？好吧，如你所愿~哈哈。",
+      "source": "zh/daniya_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 8.234,
+      "event": "play_favor_word_daniya_sys_introduction",
+      "text": "见到我很意外吗？哈哈，别紧张嘛，我说过我们会再见面的。",
+      "source": "zh/daniya_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 14.676,
+      "event": "play_favor_word_daniya_sys_gacha",
+      "text": "嘘……请你不要声张。",
+      "source": "zh/daniya_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.518,
+      "event": "play_favor_word_daniya_sys_jointeam_01",
+      "text": "好吧好吧……我会帮你的。",
+      "source": "zh/daniya_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 8.338,
+      "event": "play_favor_word_daniya_sys_jointeam_02",
+      "text": "和你并肩作战？这感觉还挺新奇的。",
+      "source": "zh/daniya_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 4.36,
+      "event": "play_favor_word_daniya_sys_jointeam_03",
+      "text": "我不太擅长战斗啦……可以申请偷懒吗？",
+      "source": "zh/daniya_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 9.993,
+      "event": "play_favor_word_daniya_sys_rankup01",
+      "text": "感觉能调动的虚质变多了一点？嗯……变强总归是好事情吧？",
+      "source": "zh/daniya_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 14.09,
+      "event": "play_favor_word_daniya_sys_rankup02",
+      "text": "你需要力量吗？这样啊……不过，就连我的力量都想借过去用，未免也太危险了。",
+      "source": "zh/daniya_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 9.626,
+      "event": "play_favor_word_daniya_sys_rankup03",
+      "text": "小心点。我能感觉到祂，阿列夫一……祂一直没有真正地离开。",
+      "source": "zh/daniya_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 24.547,
+      "event": "play_favor_word_daniya_sys_rankup04",
+      "text": "明知危险还是走到了这一步，你……一直都是个不可理喻的人呢。不过，托你的福，我已经能把虚质的形态稳定下来了。虽然说出来有点肉麻，但我也想……试着用这份力量保护大家。",
+      "source": "zh/daniya_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 51.479,
+      "event": "play_favor_word_daniya_sys_rankup05",
+      "text": "无意义的存在，无意义的生命，无意义的我们，思考着毫无意义的世界，但就连这种思考本身也是毫无意义的——阿列夫一如是说道。但是，毫无意义的我，却已能够听见自己心脏的搏动，听见与你们曾在一起时留下的笑声……如今我相信有些东西是切实存在的，也许从一开始就是这样：比起虚无，更害怕孤独。",
+      "source": "zh/daniya_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.88,
+      "event": "play_favor_word_daniya_atk_atk04_black_01",
+      "text": "轧碎！",
+      "source": "zh/daniya_atk_atk04_black_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.771,
+      "event": "play_favor_word_daniya_atk_atk04_black_02",
+      "text": "破裂！",
+      "source": "zh/daniya_atk_atk04_black_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 1.18,
+      "event": "play_favor_word_daniya_atk_atk04_black_03",
+      "text": "……滚开。",
+      "source": "zh/daniya_atk_atk04_black_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 1.074,
+      "event": "play_favor_word_daniya_atk_atk04_ex_black_01",
+      "text": "熔毁！",
+      "source": "zh/daniya_atk_atk04_ex_black_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 0.924,
+      "event": "play_favor_word_daniya_atk_atk04_ex_black_02",
+      "text": "溃灭！",
+      "source": "zh/daniya_atk_atk04_ex_black_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 0.934,
+      "event": "play_favor_word_daniya_atk_atk04_ex_black_03",
+      "text": "……闭嘴。",
+      "source": "zh/daniya_atk_atk04_ex_black_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 普攻·七.ogg",
+      "category": "战斗语音",
+      "title": "普攻·七",
+      "duration": 0.923,
+      "event": "play_favor_word_daniya_atk_atk04_03",
+      "text": "……麻烦。",
+      "source": "zh/daniya_atk_atk04_03.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.897,
+      "event": "play_favor_word_daniya_atk_heavyatk01_02",
+      "text": "在这哦~",
+      "source": "zh/daniya_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.06,
+      "event": "play_favor_word_daniya_atk_heavyatk01_03",
+      "text": "一点惊喜！",
+      "source": "zh/daniya_atk_heavyatk01_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.911,
+      "event": "play_favor_word_daniya_atk_heavyatk02_black_02",
+      "text": "不许躲！",
+      "source": "zh/daniya_atk_heavyatk02_black_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 1.271,
+      "event": "play_favor_word_daniya_atk_heavyatk02_black_03",
+      "text": "麻烦死了！",
+      "source": "zh/daniya_atk_heavyatk02_black_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 1.748,
+      "event": "play_favor_word_daniya_atk_fallingatk01_end_01",
+      "text": "非要打架吗？",
+      "source": "zh/daniya_atk_fallingatk01_end_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 1.484,
+      "event": "play_favor_word_daniya_atk_fallingatk01_end_02",
+      "text": "差不多了吧？",
+      "source": "zh/daniya_atk_fallingatk01_end_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 2.962,
+      "event": "play_favor_word_daniya_atk_fallingatk01_end_03",
+      "text": "好累，让我歇会……",
+      "source": "zh/daniya_atk_fallingatk01_end_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 空中攻击·四.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·四",
+      "duration": 1.528,
+      "event": "play_favor_word_daniya_atk_fallingatk02_end_black_01",
+      "text": "无意义的抵抗。",
+      "source": "zh/daniya_atk_fallingatk02_end_black_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 空中攻击·五.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·五",
+      "duration": 1.533,
+      "event": "play_favor_word_daniya_atk_fallingatk02_end_black_02",
+      "text": "我可不会留手。",
+      "source": "zh/daniya_atk_fallingatk02_end_black_02.ogg"
+    },
+    {
+      "file": "战斗语音/17 空中攻击·六.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·六",
+      "duration": 1.657,
+      "event": "play_favor_word_daniya_atk_fallingatk02_end_black_03",
+      "text": "早点放弃吧？",
+      "source": "zh/daniya_atk_fallingatk02_end_black_03.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.6,
+      "event": "play_favor_word_daniya_skill_skill01_sp_02",
+      "text": "安静！",
+      "source": "zh/daniya_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.127,
+      "event": "play_favor_word_daniya_skill_skill01_sp_03",
+      "text": "不许动！",
+      "source": "zh/daniya_skill_skill01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.46,
+      "event": "play_favor_word_daniya_skill_skill02_black_03",
+      "text": "送你进去？",
+      "source": "zh/daniya_skill_skill02_black_03.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.946,
+      "event": "play_favor_word_daniya_skill_skill02_sp_black_01",
+      "text": "放逐！",
+      "source": "zh/daniya_skill_skill02_sp_black_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.073,
+      "event": "play_favor_word_daniya_skill_skill02_sp_black_02",
+      "text": "吞没吧。",
+      "source": "zh/daniya_skill_skill02_sp_black_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.265,
+      "event": "play_favor_word_daniya_skill_skill02_sp_black_03",
+      "text": "你也试试？",
+      "source": "zh/daniya_skill_skill02_sp_black_03.ogg"
+    },
+    {
+      "file": "战斗语音/24 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 4.694,
+      "event": "play_favor_word_daniya_burst_burst01_01",
+      "text": "请您不要……怜悯我。",
+      "source": "zh/daniya_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 4.774,
+      "event": "play_favor_word_daniya_burst_burst01_02",
+      "text": "请您不要……直视我。",
+      "source": "zh/daniya_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 4.808,
+      "event": "play_favor_word_daniya_burst_burst01_03",
+      "text": "请您不要……宽恕我。",
+      "source": "zh/daniya_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/27 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 1.695,
+      "event": "play_favor_word_daniya_burst_burst03_black_01",
+      "text": "熔毁殆尽！",
+      "source": "zh/daniya_burst_burst03_black_01.ogg"
+    },
+    {
+      "file": "战斗语音/28 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 3.429,
+      "event": "play_favor_word_daniya_burst_burst03_black_02",
+      "text": "光辉，自此消融！",
+      "source": "zh/daniya_burst_burst03_black_02.ogg"
+    },
+    {
+      "file": "战斗语音/29 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 3.482,
+      "event": "play_favor_word_daniya_burst_burst03_black_03",
+      "text": "深黯、终末、恒常。",
+      "source": "zh/daniya_burst_burst03_black_03.ogg"
+    },
+    {
+      "file": "战斗语音/30 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.615,
+      "event": "play_favor_word_daniya_skill_qte01",
+      "text": "到我的回合咯？",
+      "source": "zh/daniya_skill_qte01.ogg"
+    },
+    {
+      "file": "战斗语音/31 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 2.807,
+      "event": "play_favor_word_daniya_skill_qte03_black",
+      "text": "哈，继续逃啊？",
+      "source": "zh/daniya_skill_qte03_black.ogg"
+    },
+    {
+      "file": "战斗语音/32 极限闪避·一.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避·一",
+      "duration": 1.049,
+      "event": "play_favor_word_daniya_com_limitdodge_02",
+      "text": "太慢咯~",
+      "source": "zh/daniya_com_limitdodge_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 极限闪避·二.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避·二",
+      "duration": 0.611,
+      "event": "play_favor_word_daniya_com_limitdodge_03",
+      "text": "好险！",
+      "source": "zh/daniya_com_limitdodge_03.ogg"
+    },
+    {
+      "file": "战斗语音/34 极限闪避·三.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避·三",
+      "duration": 1.345,
+      "event": "play_favor_word_daniya_com_limitdodge_black_01",
+      "text": "真可惜。",
+      "source": "zh/daniya_com_limitdodge_black_01.ogg"
+    },
+    {
+      "file": "战斗语音/35 逆势反击·一.ogg",
+      "category": "战斗语音",
+      "title": "逆势反击·一",
+      "duration": 0.444,
+      "event": "play_favor_word_daniya_com_parry_02",
+      "text": "安静！",
+      "source": "zh/daniya_com_parry_02.ogg"
+    },
+    {
+      "file": "战斗语音/36 逆势反击·二.ogg",
+      "category": "战斗语音",
+      "title": "逆势反击·二",
+      "duration": 0.804,
+      "event": "play_favor_word_daniya_com_parry_03",
+      "text": "还给你！",
+      "source": "zh/daniya_com_parry_03.ogg"
+    },
+    {
+      "file": "战斗语音/37 逆势反击·三.ogg",
+      "category": "战斗语音",
+      "title": "逆势反击·三",
+      "duration": 1.021,
+      "event": "play_favor_word_daniya_com_parry_black_01",
+      "text": "继续？",
+      "source": "zh/daniya_com_parry_black_01.ogg"
+    },
+    {
+      "file": "战斗语音/38 逆势反击·四.ogg",
+      "category": "战斗语音",
+      "title": "逆势反击·四",
+      "duration": 0.767,
+      "event": "play_favor_word_daniya_com_parry_black_02",
+      "text": "嗯哼？",
+      "source": "zh/daniya_com_parry_black_02.ogg"
+    },
+    {
+      "file": "战斗语音/39 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.09,
+      "event": "play_favor_word_daniya_com_behitfly_02",
+      "text": "烦死了。",
+      "source": "zh/daniya_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/40 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.562,
+      "event": "play_favor_word_daniya_com_behitfly_03",
+      "text": "等下，这不公平！",
+      "source": "zh/daniya_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/41 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.661,
+      "event": "play_favor_word_daniya_com_hpdown01",
+      "text": "要认真点……",
+      "source": "zh/daniya_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/42 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.569,
+      "event": "play_favor_word_daniya_com_hpdown02",
+      "text": "头开始痛了……",
+      "source": "zh/daniya_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/43 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.534,
+      "event": "play_favor_word_daniya_com_hpdown02_black",
+      "text": "快点结束吧。",
+      "source": "zh/daniya_com_hpdown02_black.ogg"
+    },
+    {
+      "file": "战斗语音/44 重伤·四.ogg",
+      "category": "战斗语音",
+      "title": "重伤·四",
+      "duration": 3.012,
+      "event": "play_favor_word_daniya_com_hpdown03",
+      "text": "我……我还能……",
+      "source": "zh/daniya_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/45 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 4.919,
+      "event": "play_favor_word_daniya_com_die_01",
+      "text": "万事万物，没入虚无……",
+      "source": "zh/daniya_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/46 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.814,
+      "event": "play_favor_word_daniya_com_die_02",
+      "text": "虚无，还有黑暗……",
+      "source": "zh/daniya_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/47 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 4.053,
+      "event": "play_favor_word_daniya_com_die_03",
+      "text": "有人还在……等我……",
+      "source": "zh/daniya_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/48 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.679,
+      "event": "play_favor_word_daniya_com_hxsummon",
+      "text": "乖~听话。",
+      "source": "zh/daniya_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/49 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.97,
+      "event": "play_favor_word_daniya_com_hxchange",
+      "text": "借我用下。",
+      "source": "zh/daniya_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/50 进战提醒·一.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒·一",
+      "duration": 1.959,
+      "event": "play_favor_word_daniya_com_engage",
+      "text": "好吧，又来？",
+      "source": "zh/daniya_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/51 进战提醒·二.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒·二",
+      "duration": 1.311,
+      "event": "play_favor_word_daniya_com_engage_black",
+      "text": "不知好歹。",
+      "source": "zh/daniya_com_engage_black.ogg"
+    },
+    {
+      "file": "战斗语音/52 滑翔·一.ogg",
+      "category": "战斗语音",
+      "title": "滑翔·一",
+      "duration": 3.16,
+      "event": "play_favor_word_daniya_com_fly_01",
+      "text": "感觉身体变轻了。",
+      "source": "zh/daniya_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/53 滑翔·二.ogg",
+      "category": "战斗语音",
+      "title": "滑翔·二",
+      "duration": 1.563,
+      "event": "play_favor_word_daniya_com_fly_02",
+      "text": "偶尔用飞的也不错？",
+      "source": "zh/daniya_com_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/54 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.879,
+      "event": "play_favor_word_daniya_com_scan",
+      "text": "有人在这藏了秘密？",
+      "source": "zh/daniya_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/55 冲刺·一.ogg",
+      "category": "战斗语音",
+      "title": "冲刺·一",
+      "duration": 2.583,
+      "event": "play_favor_word_daniya_com_accelerate",
+      "text": "跑步好累……",
+      "source": "zh/daniya_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/56 冲刺·二.ogg",
+      "category": "战斗语音",
+      "title": "冲刺·二",
+      "duration": 1.141,
+      "event": "play_favor_word_daniya_com_accelerate_black",
+      "text": "我赶时间。",
+      "source": "zh/daniya_com_accelerate_black.ogg"
+    },
+    {
+      "file": "战斗语音/57 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.17,
+      "event": "play_favor_word_daniya_com_openbox_01",
+      "text": "算啦，总比没有好。",
+      "source": "zh/daniya_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/58 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.66,
+      "event": "play_favor_word_daniya_com_openbox_black_01",
+      "text": "一点零花钱。",
+      "source": "zh/daniya_com_openbox_black_01.ogg"
+    },
+    {
+      "file": "战斗语音/59 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.87,
+      "event": "play_favor_word_daniya_com_openbox_02",
+      "text": "能拿去换点甜品嘛？",
+      "source": "zh/daniya_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/60 获得补给·四.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·四",
+      "duration": 1.317,
+      "event": "play_favor_word_daniya_com_openbox_black_02",
+      "text": "但愿能有用。",
+      "source": "zh/daniya_com_openbox_black_02.ogg"
+    },
+    {
+      "file": "战斗语音/61 获得补给·五.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·五",
+      "duration": 2.308,
+      "event": "play_favor_word_daniya_com_openbox_03",
+      "text": "归我咯~",
+      "source": "zh/daniya_com_openbox_03.ogg"
+    },
+    {
+      "file": "战斗语音/62 获得补给·六.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·六",
+      "duration": 3.185,
+      "event": "play_favor_word_daniya_com_openbox_black_03",
+      "text": "没人看见就行。",
+      "source": "zh/daniya_com_openbox_black_03.ogg"
+    }
+  ]
+}

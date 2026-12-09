@@ -1,0 +1,572 @@
+{
+  "id": "bulante",
+  "name": "布兰特",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "59f167e1b3f6",
+  "updatedAt": "2026-12-09T07:52:01.325Z",
+  "counts": {
+    "daily": 30,
+    "battle": 32
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 7.817,
+      "event": "play_favor_word_bulante_sys_toplayer01",
+      "text": "正好今天有时间，一起去海滩散散步吧。吹吹海风，看看日落……怎么样？相信会有些新灵感！",
+      "source": "zh/bulante_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 7.147,
+      "event": "play_favor_word_bulante_sys_toplayer02",
+      "text": "在大海中航行的时候，第一步是要确定航向，第二步是……随机应变！",
+      "source": "zh/bulante_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 15.815,
+      "event": "play_favor_word_bulante_sys_toplayer03",
+      "text": "朋友，有来看我们的演出吗？来，这张票给你。不用带什么东西，你只需要带上笑容，拿上期待就好。要是还有什么的话……看到我出场的时候，多来点掌声和欢呼吧！",
+      "source": "zh/bulante_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 22.457,
+      "event": "play_favor_word_bulante_sys_toplayer04",
+      "text": "站在舞台上的时候，就只需要想着沉浸在角色里就好。此时，舞台就是「我」的整个世界。所有的灯光、音乐、舞蹈都是为了讲述「我」的故事！站在舞台上，剧演的主角就是我；而下台后，我也只是走进「索拉」的故事。",
+      "source": "zh/bulante_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 34.494,
+      "event": "play_favor_word_bulante_sys_toplayer05",
+      "text": "你看，再往前走点，绕过一个路口就到玛格烈特餐厅。大半个剧团的人都走过这条巷子，毕竟大家都从这里出生长大嘛。在海上的时候我会想，拉古那把我们抛弃、拒之门外，等我们回到这里，该做些什么呢。我想了好多要做的事情，但当我站在这里，只想着先去买个披萨试试口味……毕竟要说的话，我还是会想念拉古那的味道，我还是喜欢这里。",
+      "source": "zh/bulante_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 布兰特的喜好.ogg",
+      "category": "日常语音",
+      "title": "布兰特的喜好",
+      "duration": 18.376,
+      "event": "play_favor_word_bulante_sys_taste",
+      "text": "宽广的大海是最广阔的舞台，汹涌的巨浪是最澎湃的掌声！我们跟随洋流与信风的方向，四处掠夺欢呼与笑颜！所以，欢唱吧，庆贺吧，跳舞吧，我的朋友——为我，也为你自己，为我们活过的每一天！",
+      "source": "zh/bulante_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 布兰特的烦恼.ogg",
+      "category": "日常语音",
+      "title": "布兰特的烦恼",
+      "duration": 1.133,
+      "event": "play_favor_word_bulante_sys_worry",
+      "text": "没钱啊……",
+      "source": "zh/bulante_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 23.269,
+      "event": "play_favor_word_bulante_sys_foodlike",
+      "text": "这酒给你，尝尝看……有些太甜了？哈哈哈，因为这是我的「烈度」啊！你别说，每个人酿出来的都不一样。巴蒂尔的「烈度」辣，蒂娜酿出的要清爽。「剧团烈度」、剧团的烈度……其中有的，是剧团大家的人生呀。",
+      "source": "zh/bulante_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 6.888,
+      "event": "play_favor_word_bulante_sys_foodhate",
+      "text": "哪有什么不能吃的？别顾及太多，想吃的时候就吃，这样就没有不喜欢的食物了！",
+      "source": "zh/bulante_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 12.691,
+      "event": "play_favor_word_bulante_sys_dream",
+      "text": "总有一天，剧团会航遍世界的每一个角落。到时候，所有的海潮里都会高唱着一个共同的故事——那个故事的名字，叫做「愚人」!",
+      "source": "zh/bulante_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 19.793,
+      "event": "play_favor_word_bulante_sys_story_obj",
+      "text": "给你这个望远镜，来，透过它看看……再高的云都变得触手可及，怎么样，是不是很棒？观剧时有了它，你不会错过舞台上的任何一处惊喜；而出海时带上它，你就能发现大海上的每一块「新大陆」了！",
+      "source": "zh/bulante_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 11.098,
+      "event": "play_favor_word_bulante_sys_story_exp",
+      "text": "让我印象深刻的冒险？那可太多了，你要听哪一个？要不然，这回我们就从一次古老的持续了百年的审判开始讲起吧。",
+      "source": "zh/bulante_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于洛可可.ogg",
+      "category": "日常语音",
+      "title": "关于洛可可",
+      "duration": 9.437,
+      "event": "play_favor_word_bulante_sys_about_luokeke",
+      "text": "别看我们大副年纪小，你要是对演剧有什么疑问，都可以去找她。她不仅仅是我们剧团的大副，更是个了不起的舞台装置师！",
+      "source": "zh/bulante_sys_about_luokeke.ogg"
+    },
+    {
+      "file": "日常语音/14 关于珂莱塔.ogg",
+      "category": "日常语音",
+      "title": "关于珂莱塔",
+      "duration": 20.562,
+      "event": "play_favor_word_bulante_sys_about_kelaita",
+      "text": "她早已确定她的航向，也始终坚定地向她的航向进发。想作为莫塔里生活并不容易，但我知道她能做到最好。看着吧，当每一场属于她的戏剧落下帷幕，人们不仅仅会用莫塔里这个姓氏称呼她，人们会叫她「珂莱塔」！",
+      "source": "zh/bulante_sys_about_kelaita.ogg"
+    },
+    {
+      "file": "日常语音/15 关于卡提希娅.ogg",
+      "category": "日常语音",
+      "title": "关于卡提希娅",
+      "duration": 27.667,
+      "event": "play_favor_word_bulante_sys_about_katixiya",
+      "text": "有人称她为圣女，有人说她是罪人，却无人在乎她本身如何。她是个怎样的人，她如何对待自己的朋友，又如何看待自己的敌人？修会的故事里不会讲述这些她的心愿，民间的传说中不会记叙她的思考。人人都在谈论卡提希娅，又有谁真正认识她本身呢？",
+      "source": "zh/bulante_sys_about_katixiya.ogg"
+    },
+    {
+      "file": "日常语音/16 关于赞妮.ogg",
+      "category": "日常语音",
+      "title": "关于赞妮",
+      "duration": 11.797,
+      "event": "play_favor_word_bulante_sys_about_zanni",
+      "text": "有很多人费尽心思让自己钻进一个会让他人满意的壳子里，而她不是。无论她之前是个怎样的人，有什么有意思的身份，现在的她只在扮演自己。",
+      "source": "zh/bulante_sys_about_zanni.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 13.225,
+      "event": "play_favor_word_bulante_sys_birthcele",
+      "text": "生日快乐，我的朋友！今天有什么安排，要不要给自己放个假，一起去出海玩一玩？来，握紧舵盘。今天你做船长，我们一起朝着最远的天边出发！",
+      "source": "zh/bulante_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 10.162,
+      "event": "play_favor_word_bulante_idle_idle01",
+      "text": "（语气词）",
+      "source": "zh/bulante_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 11.489,
+      "event": "play_favor_word_bulante_idle_idle02",
+      "text": "让我看看……有了。",
+      "source": "zh/bulante_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 15.59,
+      "event": "play_favor_word_bulante_idle_idle03",
+      "text": "乖……接着！",
+      "source": "zh/bulante_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 13.889,
+      "event": "play_favor_word_bulante_sys_introduction",
+      "text": "愚人剧团的剧团长布兰特，向你致意。随便怎么称呼我都好，在你面前的只是一介追求自由的「愚人」。打招呼环节就到这里，接下来的时间就都留给自由和欢笑吧！",
+      "source": "zh/bulante_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 9.147,
+      "event": "play_favor_word_bulante_sys_gacha",
+      "text": "剧目已经开场，就让我来掠夺你们的欢笑！布兰特，向你献上最诚挚的敬意！",
+      "source": "zh/bulante_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.9,
+      "event": "play_favor_word_bulante_sys_jointeam_01",
+      "text": "航向确定，该起航了！",
+      "source": "zh/bulante_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.759,
+      "event": "play_favor_word_bulante_sys_jointeam_02",
+      "text": "来吧，前方就是迫近的风暴！",
+      "source": "zh/bulante_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.6,
+      "event": "play_favor_word_bulante_sys_jointeam_03",
+      "text": "为我欢呼吧，我的朋友！",
+      "source": "zh/bulante_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 6.116,
+      "event": "play_favor_word_bulante_sys_rankup01",
+      "text": "有了这些，我们就能收获一个华丽的开场！来吧，把风帆拉紧！",
+      "source": "zh/bulante_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 5.68,
+      "event": "play_favor_word_bulante_sys_rankup02",
+      "text": "更多的力量……我们将无惧风浪！走，我们开足马力！",
+      "source": "zh/bulante_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 5.457,
+      "event": "play_favor_word_bulante_sys_rankup03",
+      "text": "平稳的过渡。接下来我们该去哪儿……左满舵！！",
+      "source": "zh/bulante_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 6.266,
+      "event": "play_favor_word_bulante_sys_rankup04",
+      "text": "让这巨浪更高一点！有了你的力量，这浪花不过是表演的小小助兴！",
+      "source": "zh/bulante_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 9.005,
+      "event": "play_favor_word_bulante_sys_rankup05",
+      "text": "哈哈哈，渡海的剑士就该如此！朋友，让我们一起航行到世界的尽头，去挑战世界颠倒的一瞬吧！",
+      "source": "zh/bulante_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 1.048,
+      "event": "play_favor_word_bulante_atk_airatk02_02",
+      "text": "再热烈一些！",
+      "source": "zh/bulante_atk_airatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/02 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 0.526,
+      "event": "play_favor_word_bulante_atk_airatk_sp02_02",
+      "text": "仔细听！",
+      "source": "zh/bulante_atk_airatk_sp02_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 0.772,
+      "event": "play_favor_word_bulante_atk_airatk_sp01_02",
+      "text": "我的胜利！",
+      "source": "zh/bulante_atk_airatk_sp01_02.ogg"
+    },
+    {
+      "file": "战斗语音/04 空中攻击·四.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·四",
+      "duration": 0.748,
+      "event": "play_favor_word_bulante_atk_airatk_sp01_03",
+      "text": "完美谢幕！",
+      "source": "zh/bulante_atk_airatk_sp01_03.ogg"
+    },
+    {
+      "file": "战斗语音/05 空中攻击·五.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·五",
+      "duration": 2.2,
+      "event": "play_favor_word_bulante_atk_fallingatk01_01",
+      "text": "欢呼吧！",
+      "source": "zh/bulante_atk_fallingatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 空中攻击·六.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·六",
+      "duration": 0.659,
+      "event": "play_favor_word_bulante_atk_fallingatk01_02",
+      "text": "为我！",
+      "source": "zh/bulante_atk_fallingatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.397,
+      "event": "play_favor_word_bulante_atk_heavyatk01_01",
+      "text": "在你背后！",
+      "source": "zh/bulante_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.852,
+      "event": "play_favor_word_bulante_atk_heavyatk01_02",
+      "text": "看哪呢？",
+      "source": "zh/bulante_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能",
+      "duration": 0.59,
+      "event": "play_favor_word_bulante_skill_skill01_sp",
+      "text": "别眨眼。",
+      "source": "zh/bulante_skill_skill01_sp.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 0.993,
+      "event": "play_favor_word_bulante_burst_burst01_01",
+      "text": "高光时刻！",
+      "source": "zh/bulante_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.433,
+      "event": "play_favor_word_bulante_burst_burst01_02",
+      "text": "戏演高潮！",
+      "source": "zh/bulante_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.149,
+      "event": "play_favor_word_bulante_burst_burst01_03",
+      "text": "让火焰再盛大一些！",
+      "source": "zh/bulante_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 0.926,
+      "event": "play_favor_word_bulante_skill_qte_01",
+      "text": "传说戏码。",
+      "source": "zh/bulante_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 0.742,
+      "event": "play_favor_word_bulante_skill_qte_02",
+      "text": "我来掌舵。",
+      "source": "zh/bulante_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 0.593,
+      "event": "play_favor_word_bulante_com_behitfly_01",
+      "text": "小心！",
+      "source": "zh/bulante_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 0.771,
+      "event": "play_favor_word_bulante_com_behitfly_02",
+      "text": "别在意。",
+      "source": "zh/bulante_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/17 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.676,
+      "event": "play_favor_word_bulante_com_behitfly_03",
+      "text": "小小意外。",
+      "source": "zh/bulante_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/18 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.175,
+      "event": "play_favor_word_bulante_com_hpdown01",
+      "text": "不过是一点小波浪。",
+      "source": "zh/bulante_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/19 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.267,
+      "event": "play_favor_word_bulante_com_hpdown02",
+      "text": "没关系，让风浪再高一点！",
+      "source": "zh/bulante_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/20 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.272,
+      "event": "play_favor_word_bulante_com_hpdown03",
+      "text": "哈哈，真有意思！",
+      "source": "zh/bulante_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/21 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.33,
+      "event": "play_favor_word_bulante_com_die_01",
+      "text": "落幕的时候吗……",
+      "source": "zh/bulante_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.818,
+      "event": "play_favor_word_bulante_com_die_02",
+      "text": "故事，不该结束……",
+      "source": "zh/bulante_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.958,
+      "event": "play_favor_word_bulante_com_die_03",
+      "text": "愚人的结局吗……",
+      "source": "zh/bulante_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/24 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.75,
+      "event": "play_favor_word_bulante_skill_hxsummon",
+      "text": "该你表演了！",
+      "source": "zh/bulante_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/25 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.946,
+      "event": "play_favor_word_bulante_skill_hxchange",
+      "text": "换个角色，卡司还是我！",
+      "source": "zh/bulante_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/26 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.486,
+      "event": "play_favor_word_bulante_com_engage",
+      "text": "布兰特，向你致意！",
+      "source": "zh/bulante_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/27 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.888,
+      "event": "play_favor_word_bulante_com_fly_02",
+      "text": "去天边看看！",
+      "source": "zh/bulante_com_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/28 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.455,
+      "event": "play_favor_word_bulante_com_scan",
+      "text": "罗盘说……在这里！",
+      "source": "zh/bulante_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/29 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 1.255,
+      "event": "play_favor_word_bulante_com_dash_01",
+      "text": "看看谁先拿到宝藏！",
+      "source": "zh/bulante_com_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/30 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.304,
+      "event": "play_favor_word_bulante_com_openbox_01",
+      "text": "有酒吗？",
+      "source": "zh/bulante_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.103,
+      "event": "play_favor_word_bulante_com_openbox_02",
+      "text": "这里面有故事啊。",
+      "source": "zh/bulante_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/32 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.867,
+      "event": "play_favor_word_bulante_com_openbox_03",
+      "text": "收好了，你应得的！",
+      "source": "zh/bulante_com_openbox_03.ogg"
+    }
+  ]
+}

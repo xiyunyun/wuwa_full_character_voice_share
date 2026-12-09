@@ -1,0 +1,878 @@
+{
+  "id": "lucy",
+  "name": "露西",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "e3c7db112ed8",
+  "updatedAt": "2026-12-09T07:52:04.215Z",
+  "counts": {
+    "daily": 35,
+    "battle": 61
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 13.683,
+      "event": "play_favor_word_luxi_sys_toplayer01",
+      "text": "你们这里的人到底是怎么回事……能谈得来的人就算朋友？并肩作过战就肯把后背交给对方？实在难以想象你们去了夜之城的下场会有多惨。",
+      "source": "zh/luxi_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 13.886,
+      "event": "play_favor_word_luxi_sys_toplayer02",
+      "text": "……好奇我装配的义体？原来如此，看来你不具备扫描他人的能力。但很抱歉，关于义体和我个人的事，我不太想聊……我们还是聊点别的吧。",
+      "source": "zh/luxi_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 17.602,
+      "event": "play_favor_word_luxi_sys_toplayer03",
+      "text": "我成为边缘行者纯属巧合，不过，现在我已经渐渐习惯小队的职能分配。有两名黑客对我而言倒是好事。危机时我可以移交骇入的工作，直接绕后用单分子线解决敌人……那样省事多了。",
+      "source": "zh/luxi_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 24.33,
+      "event": "play_favor_word_luxi_sys_toplayer04",
+      "text": "咳嗯……首先，我得为先前骇入你的事情道歉。不过，你的身份也太神秘了点，常规手段根本解析不了你身上的数据。我承认，先前我的确被勾起了好奇心，想调查你的过往，但衡量利弊后还是选择了放弃……毕竟，现在的你已足够让我信任。",
+      "source": "zh/luxi_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 18.493,
+      "event": "play_favor_word_luxi_sys_toplayer05",
+      "text": "你去过月球吗？我曾经去过，但却付出了难以承受的代价。我仍然清晰地记得刚到月球时的感受。虽然大卫没有带我前往月球，但我们却在那里重逢。",
+      "source": "zh/luxi_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 露西的喜好.ogg",
+      "category": "日常语音",
+      "title": "露西的喜好",
+      "duration": 24.076,
+      "event": "play_favor_word_luxi_sys_taste",
+      "text": "我喜欢在无风的夜里，离开夜之城去郊外看星星。在感受静谧平和的同时，也能短暂地忘记烦恼……你知道吗？从沙漠看去，夜之城就像是一座霓虹囚牢。每个人都囚禁其中，无法离开……就像我一样。",
+      "source": "zh/luxi_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 露西的烦恼.ogg",
+      "category": "日常语音",
+      "title": "露西的烦恼",
+      "duration": 21.14,
+      "event": "play_favor_word_luxi_sys_worry",
+      "text": "我总睡不安稳，合眼一会儿，眼前就会出现那个让人恐惧的身影。即使逃到了月球，那一日所发生的梦魇依然挥之不去……不过，经历了这次的事情后我有了面对它的勇气。谢谢。",
+      "source": "zh/luxi_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 13.684,
+      "event": "play_favor_word_luxi_sys_foodlike",
+      "text": "能量饮料算吗？深潜需要消耗大量的体力和脑力，而它又能及时且高效的填补这些缺失……我离开冰浴后总会喝上一瓶，也算是养成习惯了。",
+      "source": "zh/luxi_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 10.843,
+      "event": "play_favor_word_luxi_sys_foodhate",
+      "text": "我没有特别讨厌的食物。比起夜之城那些昂贵的有机产品，这里的食物无论是价格还是口感都无可挑剔，因此我没有什么不满。",
+      "source": "zh/luxi_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 15.327,
+      "event": "play_favor_word_luxi_sys_dream",
+      "text": "我曾经很想去月球，想着逃到那里就能摆脱过去，离开担惊受怕的日子过上新的生活。这份理想，最终却以我不愿看到的方式实现……",
+      "source": "zh/luxi_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 28.014,
+      "event": "play_favor_word_luxi_sys_storyobj",
+      "text": "“来生”酒吧中，有一杯名叫大卫·马丁内斯的酒。调配的方法是往伏特加中加入冰块，再兑上小可可乐。大卫他……其实不怎么喜欢碳酸。对其他人，这杯酒代表着一个落幕的传奇，但对于我，它仅仅代表着一位永远无法忘记的人。",
+      "source": "zh/luxi_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 17.432,
+      "event": "play_favor_word_luxi_sys_storyexp",
+      "text": "夜之城是一座笼牢，但另一方面，它也为东躲西藏的我提供了庇护。可就在我渐渐习惯了生活的安逸时，眼前的幸福又全被撕碎，让我重新陷入痛苦……",
+      "source": "zh/luxi_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于丽贝卡.ogg",
+      "category": "日常语音",
+      "title": "关于丽贝卡",
+      "duration": 15.803,
+      "event": "play_favor_word_luxi_sys_about_libeika",
+      "text": "她把我当作小队的一员，视我为伙伴，而我却在和她相处的时间里从未敞开过心扉。直到她离去时，我才意识到……我有太多的话没能和她说。",
+      "source": "zh/luxi_sys_about_libeika.ogg"
+    },
+    {
+      "file": "日常语音/14 关于莫宁.ogg",
+      "category": "日常语音",
+      "title": "关于莫宁",
+      "duration": 20.298,
+      "event": "play_favor_word_luxi_sys_about_moning",
+      "text": "“悲惨的遭遇没有磨灭她的理想，靠着努力用双手触及群星”……这些档案背后的沉重，单是通过阅读就能想象得到。若不是亲眼所见，我肯定会怀疑这样的理想主义者是否真的存在……我向她表示尊重。",
+      "source": "zh/luxi_sys_about_moning.ogg"
+    },
+    {
+      "file": "日常语音/15 关于琳奈.ogg",
+      "category": "日常语音",
+      "title": "关于琳奈",
+      "duration": 21.142,
+      "event": "play_favor_word_luxi_sys_about_linnai",
+      "text": "刚觉醒共鸣力时我曾无意间找到了琳奈的档案，也因此知晓了她所封存的过去。很难想象眼前这个灿烂微笑的女孩有着那么沉重的过去……作为拥有相似经历的同类，我祝福她，也真心为她摆脱过往而感到高兴。",
+      "source": "zh/luxi_sys_about_linnai.ogg"
+    },
+    {
+      "file": "日常语音/16 关于洛瑟菈.ogg",
+      "category": "日常语音",
+      "title": "关于洛瑟菈",
+      "duration": 19.98,
+      "event": "play_favor_word_luxi_sys_about_luosela",
+      "text": "虽然没见过面，但我听说她在背后为心之集域的事帮了不少的忙。学生口中的友善校长，曾在先行公约工作过的编辑……她的故事或许比资料上记录的更为有趣。有机会的话，真想和她见上一面。",
+      "source": "zh/luxi_sys_about_luosela.ogg"
+    },
+    {
+      "file": "日常语音/17 关于西格莉卡.ogg",
+      "category": "日常语音",
+      "title": "关于西格莉卡",
+      "duration": 23.355,
+      "event": "play_favor_word_luxi_sys_about_xigelika",
+      "text": "她倒是个挺有趣的女孩，总能让人感到放松和开心。不过我好奇的是，西格莉卡所用的那种符文到底是什么？看起来它们有着一套独特的运行逻辑……是某种尚未解析的汇编语言吗？究竟是通过什么方式来承载信息的……",
+      "source": "zh/luxi_sys_about_xigelika.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 11.72,
+      "event": "play_favor_word_luxi_sys_birthcele",
+      "text": "先前骇入第二索拉的数据库时，我从封存的档案中找到了你的生日。生日快乐，丽贝卡已经闹着要为你举办个派对很久了……等你准备好，我带你过去。",
+      "source": "zh/luxi_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 12.553,
+      "event": "play_favor_word_luxi_idle_idle01",
+      "text": "哦？藏了不少有趣的东西啊。",
+      "source": "zh/luxi_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 2.131,
+      "event": "play_favor_word_luxi_idle_idle02",
+      "text": "嗯……有点意思。",
+      "source": "zh/luxi_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 1.829,
+      "event": "play_favor_word_luxi_idle_idle02_minigame_01",
+      "text": "算了，打发下时间好了。",
+      "source": "zh/luxi_idle_idle02_minigame_01.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·四.ogg",
+      "category": "日常语音",
+      "title": "闲趣·四",
+      "duration": 5.274,
+      "event": "play_favor_word_luxi_idle_idle02_minigame_02",
+      "text": "真吃惊啊……那么高的分数，我还是第一次见。",
+      "source": "zh/luxi_idle_idle02_minigame_02.ogg"
+    },
+    {
+      "file": "日常语音/23 闲趣·五.ogg",
+      "category": "日常语音",
+      "title": "闲趣·五",
+      "duration": 3.449,
+      "event": "play_favor_word_luxi_idle_idle02_minigame_03",
+      "text": "不错，看来技术还没有生疏。",
+      "source": "zh/luxi_idle_idle02_minigame_03.ogg"
+    },
+    {
+      "file": "日常语音/24 闲趣·六.ogg",
+      "category": "日常语音",
+      "title": "闲趣·六",
+      "duration": 2.723,
+      "event": "play_favor_word_luxi_idle_idle02_minigame_04",
+      "text": "啧，刚才是网卡了，不算。",
+      "source": "zh/luxi_idle_idle02_minigame_04.ogg"
+    },
+    {
+      "file": "日常语音/25 闲趣·七.ogg",
+      "category": "日常语音",
+      "title": "闲趣·七",
+      "duration": 21.133,
+      "event": "play_favor_word_luxi_idle_idle03",
+      "text": "算了，就先调整成这样吧。",
+      "source": "zh/luxi_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/26 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 8.812,
+      "event": "play_favor_word_luxi_sys_introduction",
+      "text": "露西。我会执行一些边缘行者的任务，负责骇入相关的工作。如果只是单纯的委托，知道这些信息就足够了。",
+      "source": "zh/luxi_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/27 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 2.939,
+      "event": "play_favor_word_luxi_sys_gacha",
+      "text": "但我知道……梦终会醒来。",
+      "source": "zh/luxi_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/28 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 0.799,
+      "event": "play_favor_word_luxi_sys_jointeam_01",
+      "text": "目标已确认。",
+      "source": "zh/luxi_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/29 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 0.843,
+      "event": "play_favor_word_luxi_sys_jointeam_02",
+      "text": "又有委托？",
+      "source": "zh/luxi_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/30 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.278,
+      "event": "play_favor_word_luxi_sys_jointeam_03",
+      "text": "我不打白工。",
+      "source": "zh/luxi_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 4.999,
+      "event": "play_favor_word_luxi_sys_rankup01",
+      "text": "与植入体和软件的升级不同……这种感觉，还真是奇妙。",
+      "source": "zh/luxi_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 3.272,
+      "event": "play_favor_word_luxi_sys_rankup02",
+      "text": "为什么植入体的性能会提升？原理是什么？",
+      "source": "zh/luxi_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/33 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 2.697,
+      "event": "play_favor_word_luxi_sys_rankup03",
+      "text": "谢谢你的协助……我渐渐开始习惯了。",
+      "source": "zh/luxi_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/34 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 4.974,
+      "event": "play_favor_word_luxi_sys_rankup04",
+      "text": "升级的原理我大致搞明白了。你们的世界，还真是有趣。",
+      "source": "zh/luxi_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/35 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 9.521,
+      "event": "play_favor_word_luxi_sys_rankup05",
+      "text": "我不想欠你人情。作为交换，我会为你提供所需的一切技术支援。换句话说……我会站在你的背后。",
+      "source": "zh/luxi_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.672,
+      "event": "play_favor_word_luxi_atk_atk03_01",
+      "text": "喜欢吗？",
+      "source": "zh/luxi_atk_atk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 0.717,
+      "event": "play_favor_word_luxi_atk_atk03_02",
+      "text": "记得分享。",
+      "source": "zh/luxi_atk_atk03_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 0.653,
+      "event": "play_favor_word_luxi_atk_atk03_03",
+      "text": "送你了。",
+      "source": "zh/luxi_atk_atk03_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.813,
+      "event": "play_favor_word_luxi_atk_atk04_01",
+      "text": "疼也忍着。",
+      "source": "zh/luxi_atk_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 0.82,
+      "event": "play_favor_word_luxi_atk_atk04_02",
+      "text": "刚开始呢。",
+      "source": "zh/luxi_atk_atk04_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 0.731,
+      "event": "play_favor_word_luxi_atk_atk04_03",
+      "text": "加把劲。",
+      "source": "zh/luxi_atk_atk04_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 普攻·七.ogg",
+      "category": "战斗语音",
+      "title": "普攻·七",
+      "duration": 0.507,
+      "event": "play_favor_word_luxi_atk_atk04_pro_01",
+      "text": "擦除。",
+      "source": "zh/luxi_atk_atk04_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 普攻·八.ogg",
+      "category": "战斗语音",
+      "title": "普攻·八",
+      "duration": 0.543,
+      "event": "play_favor_word_luxi_atk_atk04_pro_02",
+      "text": "覆写。",
+      "source": "zh/luxi_atk_atk04_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 普攻·九.ogg",
+      "category": "战斗语音",
+      "title": "普攻·九",
+      "duration": 0.574,
+      "event": "play_favor_word_luxi_atk_atk04_pro_03",
+      "text": "重置。",
+      "source": "zh/luxi_atk_atk04_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.648,
+      "event": "play_favor_word_luxi_atk_heavyatk02_01",
+      "text": "得手了。",
+      "source": "zh/luxi_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.059,
+      "event": "play_favor_word_luxi_atk_heavyatk02_02",
+      "text": "束手就擒吧。",
+      "source": "zh/luxi_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.759,
+      "event": "play_favor_word_luxi_atk_heavyatk02_03",
+      "text": "还没完呢。",
+      "source": "zh/luxi_atk_heavyatk02_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 0.735,
+      "event": "play_favor_word_luxi_atk_heavyatk01_sp_01",
+      "text": "真碍事。",
+      "source": "zh/luxi_atk_heavyatk01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 0.709,
+      "event": "play_favor_word_luxi_atk_heavyatk01_sp_02",
+      "text": "放弃吧。",
+      "source": "zh/luxi_atk_heavyatk01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 0.904,
+      "event": "play_favor_word_luxi_atk_heavyatk01_sp_03",
+      "text": "感到痛了吗？",
+      "source": "zh/luxi_atk_heavyatk01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 重击·七.ogg",
+      "category": "战斗语音",
+      "title": "重击·七",
+      "duration": 0.88,
+      "event": "play_favor_word_luxi_atk_heavyatk01_pro_01",
+      "text": "卡顿了吗？",
+      "source": "zh/luxi_atk_heavyatk01_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 重击·八.ogg",
+      "category": "战斗语音",
+      "title": "重击·八",
+      "duration": 0.748,
+      "event": "play_favor_word_luxi_atk_heavyatk01_pro_02",
+      "text": "太慢了。",
+      "source": "zh/luxi_atk_heavyatk01_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 重击·九.ogg",
+      "category": "战斗语音",
+      "title": "重击·九",
+      "duration": 0.984,
+      "event": "play_favor_word_luxi_atk_heavyatk01_pro_03",
+      "text": "破绽百出。",
+      "source": "zh/luxi_atk_heavyatk01_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 重击·十.ogg",
+      "category": "战斗语音",
+      "title": "重击·十",
+      "duration": 1.149,
+      "event": "play_favor_word_luxi_atk_heavyatk02_pro_01",
+      "text": "数据清除！",
+      "source": "zh/luxi_atk_heavyatk02_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 重击·十一.ogg",
+      "category": "战斗语音",
+      "title": "重击·十一",
+      "duration": 0.998,
+      "event": "play_favor_word_luxi_atk_heavyatk02_pro_02",
+      "text": "到此为止！",
+      "source": "zh/luxi_atk_heavyatk02_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 重击·十二.ogg",
+      "category": "战斗语音",
+      "title": "重击·十二",
+      "duration": 1.176,
+      "event": "play_favor_word_luxi_atk_heavyatk02_pro_03",
+      "text": "系统篡改！",
+      "source": "zh/luxi_atk_heavyatk02_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.633,
+      "event": "play_favor_word_luxi_skill_skill01_01",
+      "text": "别乱动。",
+      "source": "zh/luxi_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.633,
+      "event": "play_favor_word_luxi_skill_skill01_02",
+      "text": "想跑？",
+      "source": "zh/luxi_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.736,
+      "event": "play_favor_word_luxi_skill_skill01_03",
+      "text": "老实点。",
+      "source": "zh/luxi_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/25 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.258,
+      "event": "play_favor_word_luxi_skill_skill02_01",
+      "text": "不错嘛。",
+      "source": "zh/luxi_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.758,
+      "event": "play_favor_word_luxi_skill_skill02_02",
+      "text": "陪你玩玩。",
+      "source": "zh/luxi_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.566,
+      "event": "play_favor_word_luxi_skill_skill02_03",
+      "text": "老型号。",
+      "source": "zh/luxi_skill_skill02_03.ogg"
+    },
+    {
+      "file": "战斗语音/28 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 0.739,
+      "event": "play_favor_word_luxi_skill_skill03_01",
+      "text": "拿走咯？",
+      "source": "zh/luxi_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 0.947,
+      "event": "play_favor_word_luxi_skill_skill03_03",
+      "text": "便宜货。",
+      "source": "zh/luxi_skill_skill03_03.ogg"
+    },
+    {
+      "file": "战斗语音/30 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 0.64,
+      "event": "play_favor_word_luxi_skill_skill03_02",
+      "text": "我的了~",
+      "source": "zh/luxi_skill_skill03_02.ogg"
+    },
+    {
+      "file": "战斗语音/31 共鸣技能·十.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十",
+      "duration": 1.771,
+      "event": "play_favor_word_luxi_skill_skill04_01",
+      "text": "防火墙太薄弱了。",
+      "source": "zh/luxi_skill_skill04_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 共鸣技能·十一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十一",
+      "duration": 1.304,
+      "event": "play_favor_word_luxi_skill_skill04_02",
+      "text": "义眼该重启了。",
+      "source": "zh/luxi_skill_skill04_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 共鸣技能·十二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十二",
+      "duration": 1.397,
+      "event": "play_favor_word_luxi_skill_skill04_03",
+      "text": "以为优势在你吗？",
+      "source": "zh/luxi_skill_skill04_03.ogg"
+    },
+    {
+      "file": "战斗语音/34 共鸣技能·十三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十三",
+      "duration": 0.862,
+      "event": "play_favor_word_luxi_skill_skill05_01",
+      "text": "不堪一击。",
+      "source": "zh/luxi_skill_skill05_01.ogg"
+    },
+    {
+      "file": "战斗语音/35 共鸣技能·十四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十四",
+      "duration": 1.003,
+      "event": "play_favor_word_luxi_skill_skill05_02",
+      "text": "还没察觉吗？",
+      "source": "zh/luxi_skill_skill05_02.ogg"
+    },
+    {
+      "file": "战斗语音/36 共鸣技能·十五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十五",
+      "duration": 0.855,
+      "event": "play_favor_word_luxi_skill_skill05_03",
+      "text": "真遗憾。",
+      "source": "zh/luxi_skill_skill05_03.ogg"
+    },
+    {
+      "file": "战斗语音/37 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.028,
+      "event": "play_favor_word_luxi_burst_burst01_01",
+      "text": "逃离吧，直到记忆尽头。",
+      "source": "zh/luxi_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/38 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.04,
+      "event": "play_favor_word_luxi_burst_burst01_02",
+      "text": "该突破ICE了。",
+      "source": "zh/luxi_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/39 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.653,
+      "event": "play_favor_word_luxi_burst_burst01_03",
+      "text": "现在，你由我接管。",
+      "source": "zh/luxi_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/40 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 1.096,
+      "event": "play_favor_word_luxi_burst_burst02_01",
+      "text": "逃不掉的。",
+      "source": "zh/luxi_burst_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/41 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 1.411,
+      "event": "play_favor_word_luxi_burst_burst02_02",
+      "text": "协议抹除！",
+      "source": "zh/luxi_burst_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/42 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 1.344,
+      "event": "play_favor_word_luxi_burst_burst02_03",
+      "text": "神经熔断！",
+      "source": "zh/luxi_burst_burst02_03.ogg"
+    },
+    {
+      "file": "战斗语音/43 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 0.916,
+      "event": "play_favor_word_luxi_skill_qte_01",
+      "text": "轮到我了。",
+      "source": "zh/luxi_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/44 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 0.893,
+      "event": "play_favor_word_luxi_skill_qte_02",
+      "text": "暖机完毕。",
+      "source": "zh/luxi_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/45 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.649,
+      "event": "play_favor_word_luxi_com_behitfly_01",
+      "text": "来真的？",
+      "source": "zh/luxi_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/46 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.393,
+      "event": "play_favor_word_luxi_com_behitfly_02",
+      "text": "混蛋。",
+      "source": "zh/luxi_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/47 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.643,
+      "event": "play_favor_word_luxi_com_hpdown01",
+      "text": "有点棘手了……",
+      "source": "zh/luxi_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/48 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.89,
+      "event": "play_favor_word_luxi_com_hpdown02",
+      "text": "啧，有点玩脱了。",
+      "source": "zh/luxi_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/49 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 0.714,
+      "event": "play_favor_word_luxi_com_hpdown03",
+      "text": "……该死。",
+      "source": "zh/luxi_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/50 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.277,
+      "event": "play_favor_word_luxi_com_die_01",
+      "text": "不该是……这样……",
+      "source": "zh/luxi_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/51 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.628,
+      "event": "play_favor_word_luxi_com_die_02",
+      "text": "我来陪你们了……",
+      "source": "zh/luxi_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/52 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 1.684,
+      "event": "play_favor_word_luxi_com_die_03",
+      "text": "真安静啊……",
+      "source": "zh/luxi_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/53 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.973,
+      "event": "play_favor_word_luxi_com_hxsummon",
+      "text": "换人接手。",
+      "source": "zh/luxi_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/54 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.97,
+      "event": "play_favor_word_luxi_com_hxchange",
+      "text": "新奇的玩意。",
+      "source": "zh/luxi_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/55 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.069,
+      "event": "play_favor_word_luxi_com_engage",
+      "text": "欸……好麻烦。",
+      "source": "zh/luxi_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/56 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.183,
+      "event": "play_favor_word_luxi_com_fly_01",
+      "text": "别摔太惨就行。",
+      "source": "zh/luxi_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/57 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.181,
+      "event": "play_favor_word_luxi_com_scan",
+      "text": "比骇入简单多了。",
+      "source": "zh/luxi_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/58 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.556,
+      "event": "play_favor_word_luxi_com_accelerate",
+      "text": "再快一点。",
+      "source": "zh/luxi_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/59 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.974,
+      "event": "play_favor_word_luxi_com_openbox_01",
+      "text": "嗯？这都是些什么？",
+      "source": "zh/luxi_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/60 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.551,
+      "event": "play_favor_word_luxi_com_openbox_02",
+      "text": "需要的话就拿去吧。",
+      "source": "zh/luxi_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/61 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.979,
+      "event": "play_favor_word_luxi_com_openbox_03",
+      "text": "没见过的货币啊……",
+      "source": "zh/luxi_com_openbox_03.ogg"
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "id": "younuo",
+  "name": "尤诺",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "f9ea7bb46cf6",
+  "updatedAt": "2026-12-09T07:52:02.872Z",
+  "counts": {
+    "daily": 31,
+    "battle": 49
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 43.122,
+      "event": "play_favor_word_younuo_sys_toplayer01",
+      "text": "空白……当莉莉贝婆婆第一次这么描述你时，我很惊讶。谕女们崇奉焰光，光给我们启示，凡被光所照的地方，就该有轮廓和画面。一片空白……是屏障还是某种拒绝被窥视的伪相？身负空白之人，是高深莫测还是一无所有？直到和你一起揭开谜底——我才明白，空白是不加掩饰，它类似混沌又不同于混沌，意味包含着无数等待被选择的可能。",
+      "source": "zh/younuo_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 36.055,
+      "event": "play_favor_word_younuo_sys_toplayer02",
+      "text": "看见本身很简单，看见的结果却很复杂，正如预见尚且能算幸运，悲哀的是预见之后无法摆脱、无法改变。然而我无法接受预言中的终焉真的降临在我身边，只是看着未免太过软弱……要尝试改变，哪怕要一遍遍直视那刺痛双目的事实，对抗着漫长的徒劳的煎熬，哪怕只能留下一点点微小的松动。",
+      "source": "zh/younuo_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 46.163,
+      "event": "play_favor_word_younuo_sys_toplayer03",
+      "text": "射出那一箭，我会面临什么样的后果……其实我也差不多知道。存在……消失，或者说被他人遗忘，在我曾使用月矢锚定黑潮造物，将它们显化的几年里，相同的情况不止一次出现。不过损耗较小，反应也不太明显，顶多是几天内关于我的印象突然模糊，变得不太确定需要人提醒……所以，我没问题的，我可以接受，更何况……要改写那种程度的未来，只用付出这些为代价，怎么看，都是我赚了吧？",
+      "source": "zh/younuo_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 41.81,
+      "event": "play_favor_word_younuo_sys_toplayer04",
+      "text": "有时记得的人比忘记的人更痛苦，因为记得意味着背负、不容动摇和不得不继续，抱歉……虽然那时的我并不知道还有重返世间的可能，但，也正因如此，这份希望你不要忘记我的私心，更加任性了……但要是再来一次，我还是……如果还有人记得我，记住我存在过的痕迹，你一定就是那个例外。",
+      "source": "zh/younuo_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 37.23,
+      "event": "play_favor_word_younuo_sys_toplayer05",
+      "text": "现在之后的事情，我都还没有想好，也是……总是习惯性地看着未来的事、之后的事，一想到要尽情专注眼下，反倒有些不适应。说到底，我也算和接下来的七丘一样，跳出某种框架和束缚，拥有了无限的可能性。能走的路有很多，为什么急着选最正确的那条呢？想做的就去做到，想要的就去得到……我只知道，我现在做的事就是我想做的事。",
+      "source": "zh/younuo_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 尤诺的喜好.ogg",
+      "category": "日常语音",
+      "title": "尤诺的喜好",
+      "duration": 19.202,
+      "event": "play_favor_word_younuo_sys_taste",
+      "text": "我喜欢惊喜。命运高深又吝啬，想要瞒过它带来些许“偶然”，不知道要花费对方多少心力，反复筹备、不断模拟……直到最后超出预料，成为既定的事实……这种了不起的事情，不论大小，我都是要全力喝彩的。",
+      "source": "zh/younuo_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 尤诺的烦恼.ogg",
+      "category": "日常语音",
+      "title": "尤诺的烦恼",
+      "duration": 15.767,
+      "event": "play_favor_word_younuo_sys_worry",
+      "text": "将就什么的，绝对不行，我是一定要按自己最喜欢、最满意的方式来的……你说别人？他们怎么样，我管不了，所以他们怎么说，我也不在乎。",
+      "source": "zh/younuo_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 21.356,
+      "event": "play_favor_word_younuo_sys_foodlike",
+      "text": "成熟的、饱满的、长得正是时候的新鲜果实。都用不着去摘，你站在树下，它们就会自己落到你怀里。一口咬下去，甘甜的汁水顺着微凉的果肉漫开……都说到这份上了，不和我一起尝尝吗？",
+      "source": "zh/younuo_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 17.333,
+      "event": "play_favor_word_younuo_sys_foodhate",
+      "text": "肉菜不能太油，调味不能过重，有膻味和腥味的不要，煮得软绵绵的蔬果也不要……还有口感黏黏糊糊的那类，不觉得很没有骨气吗？还有……什么嘛，你那是什么表情，我还没说完呢！",
+      "source": "zh/younuo_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 26.642,
+      "event": "play_favor_word_younuo_sys_dream",
+      "text": "对峙命运？不，说到底，我只是出于自己的意愿，选择想要的自由而已。命运不肯给人想要的结果，人就自己来拿。只是偏偏我贪婪又嚣张，不仅要拿，还要拿得肆意、拿得正当、拿得漂漂亮亮……至于代价，又有什么不需要代价呢？",
+      "source": "zh/younuo_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 40.506,
+      "event": "play_favor_word_younuo_sys_storyobj",
+      "text": "那把用月石和金枝锻造而成的弓，是父亲留给我的最后一样东西。那时候我刚决定成为谕女，离家前往四方殿，几乎以为不再有用得上的一天了。直到后来，我意识到比起合上双手向谁祈求，我还是更想将命运主动掌握在手中。如今，只能跟随月亮和流迹指引的人，变成了支配月相牵引锚定的人，这一弯“月弧”早已埋藏在我的因果里，贯通了我的始与终。",
+      "source": "zh/younuo_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 23.849,
+      "event": "play_favor_word_younuo_sys_storyexp",
+      "text": "就，如同莉莉贝婆婆给出的预言，我……等一下，关于我的过去你不是在那片混沌里完全了解了吗？这种明明知道还要从当事人嘴里问一遍的感觉，很奇怪的好嘛……我，我是可以勉为其难再讲一遍啦，但和之前一样……不准说出去，也不准忘记。",
+      "source": "zh/younuo_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于奥古斯塔.ogg",
+      "category": "日常语音",
+      "title": "关于奥古斯塔",
+      "duration": 53.611,
+      "event": "play_favor_word_younuo_sys_about_aogusita",
+      "text": "说一个奥古斯塔不知道的秘密吧，第一次和她见面时，我曾说过，她会带领七丘进入全新的纪元，她以为那是有关命运的预言，其实……那只是我个人的判断。我没窥视过她的未来，她的未来一直在她手中——随时准备为臣民们献上所有，乃至自己血肉的王，根本无需加冕，只一眼就足够辨认。不过也正因如此，奥古斯塔背负和承担的也是常人难以想象的……尽管我知道她一个人也能解决问题，但我还是希望我能帮上她，不论是作为谕女、挚友……还是一个被忘却的尚不熟悉的人。",
+      "source": "zh/younuo_sys_about_aogusita.ogg"
+    },
+    {
+      "file": "日常语音/14 关于莉莉贝.ogg",
+      "category": "日常语音",
+      "title": "关于莉莉贝",
+      "duration": 41.515,
+      "event": "play_favor_word_younuo_sys_about_lilibei",
+      "text": "在做出对我的预言后，婆婆将我带入四方殿教导，完成对命运概念的诸多启蒙。我自认不是听话的学生，而婆婆是比我更权威、更符合七丘人认知的谕女，什么是最为天才的谕女，要如何对待命运和预言，我们的见解几乎就没相同过，但婆婆从不执着于说服我，也不勉强我和她或其他谕女一样，她说规矩在值得被遵守时才有意义，而选择在不妨碍他人时都有余地……她教会我，谕女并非某种需要固化的符号，而是活生生的人。",
+      "source": "zh/younuo_sys_about_lilibei.ogg"
+    },
+    {
+      "file": "日常语音/15 关于露帕.ogg",
+      "category": "日常语音",
+      "title": "关于露帕",
+      "duration": 26.064,
+      "event": "play_favor_word_younuo_sys_about_lupa",
+      "text": "凡是看过她赛事的人，应该都会有想和她比上一场的冲动吧？她对竞技本身的那份热爱，实在是……简单、纯粹，不带任何修饰。而比起她因此获得的快乐，胜利和荣耀反倒更像某种附加的奖励——她不怕输，但为了这份热爱，不管什么时候，她必然竭尽全力，绝不轻易低头认输。",
+      "source": "zh/younuo_sys_about_lupa.ogg"
+    },
+    {
+      "file": "日常语音/16 关于阿维狄亚.ogg",
+      "category": "日常语音",
+      "title": "关于阿维狄亚",
+      "duration": 24.059,
+      "event": "play_favor_word_younuo_sys_about_aweidiya",
+      "text": "他竭尽全力，朝命运发出了自己的嘶吼，哪怕很快被吞没成呜咽，终归于静默一片，但那声音存在过，我们都听见了……我觉得，他还是在舍弃了英雄王标准、抛开他人期待的时候，更加有英雄王的样子。",
+      "source": "zh/younuo_sys_about_aweidiya.ogg"
+    },
+    {
+      "file": "日常语音/17 关于珂莱塔.ogg",
+      "category": "日常语音",
+      "title": "关于珂莱塔",
+      "duration": 21.639,
+      "event": "play_favor_word_younuo_sys_about_kelaita",
+      "text": "她和她的家族总能为七丘、为拉古那，甚至为他们自己带来新东西，而用不了多久，那些新东西就会掀起一场全新的潮流……我？我当然没少惠顾啦，没办法，她总能看出来我对什么感兴趣，真是个狡猾的莫塔里啊！",
+      "source": "zh/younuo_sys_about_kelaita.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 33.744,
+      "event": "play_favor_word_younuo_sys_birthcele",
+      "text": "对谕女来说，诞生的日子是延伸出结局的起点，很适合作为一段预言的开头……但，无限可能性的空白已足够好，我给不了也给不出更完满的，所以我为你准备了别的——把这轮会变换月相的小月亮，放进你的空白里吧，要是有一天你觉得无限让人困顿，至少它会是确定性的锚点……生日快乐，{PlayerName}。",
+      "source": "zh/younuo_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 18.564,
+      "event": "play_favor_word_younuo_idle_idle01",
+      "text": "（语气词）",
+      "source": "zh/younuo_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 20.381,
+      "event": "play_favor_word_younuo_idle_idle02",
+      "text": "嗯……完美~",
+      "source": "zh/younuo_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 19.5,
+      "event": "play_favor_word_younuo_idle_idle03",
+      "text": "好听吧？",
+      "source": "zh/younuo_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 17.746,
+      "event": "play_favor_word_younuo_sys_introduction",
+      "text": "尤诺，传闻中诞生于月食之时的天才，能预见正确未来的谕女。好奇的话，就来我身边吧……不过，我可不保证能给你想要的完满哦。",
+      "source": "zh/younuo_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 12.392,
+      "event": "play_favor_word_younuo_sys_gacha",
+      "text": "越过我，越过原初和终焉，直至……改写未来。",
+      "source": "zh/younuo_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.019,
+      "event": "play_favor_word_younuo_sys_jointeam_01",
+      "text": "可以啊，让我来给予你启示。",
+      "source": "zh/younuo_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.87,
+      "event": "play_favor_word_younuo_sys_jointeam_02",
+      "text": "果然，还是不能没有我吧？",
+      "source": "zh/younuo_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 3.823,
+      "event": "play_favor_word_younuo_sys_jointeam_03",
+      "text": "永不坠落的月亮，为颠覆终局而来。",
+      "source": "zh/younuo_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 11.131,
+      "event": "play_favor_word_younuo_sys_rankup01",
+      "text": "力量如情感、记忆、联系一样，更多更多地显化……锚定这事，你倒是熟能生巧了啊。",
+      "source": "zh/younuo_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 12.517,
+      "event": "play_favor_word_younuo_sys_rankup02",
+      "text": "从一个月亮，走向另一个月亮，更迭、更迭……直至尺度不能再被丈量。",
+      "source": "zh/younuo_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 11.796,
+      "event": "play_favor_word_younuo_sys_rankup03",
+      "text": "真的没问题吗？你在纵容我的任性，继续下去的话，说不定……会一起坠入比混沌更可怕的未知哦！",
+      "source": "zh/younuo_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 10.845,
+      "event": "play_favor_word_younuo_sys_rankup04",
+      "text": "除了力量，其他我喜欢的也可以吗？想清楚再答哦，一旦你说出口，在得到之前……我都不会罢休了。",
+      "source": "zh/younuo_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 21.547,
+      "event": "play_favor_word_younuo_sys_rankup05",
+      "text": "我看见超脱限度的冷焰，看见倾覆之后的完满，我看到混沌、看到虚妄、看到现实，看到……你，捕获了月亮。",
+      "source": "zh/younuo_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.048,
+      "event": "play_favor_word_younuo_atk_heavyatk01_01",
+      "text": "取悦我吧。",
+      "source": "zh/younuo_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.952,
+      "event": "play_favor_word_younuo_atk_heavyatk01_02",
+      "text": "赞美我吧。",
+      "source": "zh/younuo_atk_heavyatk01_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 1.429,
+      "event": "play_favor_word_younuo_atk_heavyatk01_03",
+      "text": "直视我吧。",
+      "source": "zh/younuo_atk_heavyatk01_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 1.179,
+      "event": "play_favor_word_younuo_atk_heavyatk02_01",
+      "text": "我来索求。",
+      "source": "zh/younuo_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 1.126,
+      "event": "play_favor_word_younuo_atk_heavyatk02_02",
+      "text": "我来夺取。",
+      "source": "zh/younuo_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 0.955,
+      "event": "play_favor_word_younuo_atk_heavyatk02_03",
+      "text": "我来裁决。",
+      "source": "zh/younuo_atk_heavyatk02_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.137,
+      "event": "play_favor_word_younuo_skill_skill01_01",
+      "text": "以何节制？",
+      "source": "zh/younuo_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.289,
+      "event": "play_favor_word_younuo_skill_skill01_02",
+      "text": "以何圆满？",
+      "source": "zh/younuo_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.17,
+      "event": "play_favor_word_younuo_skill_skill01_03",
+      "text": "以何轮转？",
+      "source": "zh/younuo_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.862,
+      "event": "play_favor_word_younuo_skill_skill02_01",
+      "text": "我，即是月亮。",
+      "source": "zh/younuo_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.83,
+      "event": "play_favor_word_younuo_skill_skill02_02",
+      "text": "来，朝我拜服。",
+      "source": "zh/younuo_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.862,
+      "event": "play_favor_word_younuo_skill_skill02_03",
+      "text": "来，向我供奉。",
+      "source": "zh/younuo_skill_skill02_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 1.635,
+      "event": "play_favor_word_younuo_skill_skill03_01",
+      "text": "万物，皆可为引。",
+      "source": "zh/younuo_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 1.8,
+      "event": "play_favor_word_younuo_skill_skill03_02",
+      "text": "所向，皆中靶心。",
+      "source": "zh/younuo_skill_skill03_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 2.276,
+      "event": "play_favor_word_younuo_skill_skill03_03",
+      "text": "所及，皆为猎场。",
+      "source": "zh/younuo_skill_skill03_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·十.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十",
+      "duration": 2.276,
+      "event": "play_favor_word_younuo_skill_skill04_01",
+      "text": "因果，由此倾倒。",
+      "source": "zh/younuo_skill_skill04_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·十一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十一",
+      "duration": 2.131,
+      "event": "play_favor_word_younuo_skill_skill04_02",
+      "text": "未来，由我贯通。",
+      "source": "zh/younuo_skill_skill04_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·十二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十二",
+      "duration": 2.226,
+      "event": "play_favor_word_younuo_skill_skill04_03",
+      "text": "命运，如我所示。",
+      "source": "zh/younuo_skill_skill04_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.516,
+      "event": "play_favor_word_younuo_burst_burst01_01",
+      "text": "此为，我的决意！",
+      "source": "zh/younuo_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.619,
+      "event": "play_favor_word_younuo_burst_burst01_02",
+      "text": "通通，回应于我！",
+      "source": "zh/younuo_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.691,
+      "event": "play_favor_word_younuo_burst_burst01_03",
+      "text": "此即，月满之时！",
+      "source": "zh/younuo_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.103,
+      "event": "play_favor_word_younuo_skill_qte_01",
+      "text": "陪你们玩玩吧~",
+      "source": "zh/younuo_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 2.222,
+      "event": "play_favor_word_younuo_skill_qte_02",
+      "text": "华丽地、优雅地……！",
+      "source": "zh/younuo_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 变奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·三",
+      "duration": 2.278,
+      "event": "play_favor_word_younuo_skill_qte_03",
+      "text": "瞧好了，别眨眼。",
+      "source": "zh/younuo_skill_qte_03.ogg"
+    },
+    {
+      "file": "战斗语音/25 延奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·一",
+      "duration": 0.721,
+      "event": "play_favor_word_younuo_skill_exitskill_01",
+      "text": "该我咯~",
+      "source": "zh/younuo_skill_exitskill_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 延奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·二",
+      "duration": 1.124,
+      "event": "play_favor_word_younuo_skill_exitskill_02",
+      "text": "乐在其中。",
+      "source": "zh/younuo_skill_exitskill_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 延奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·三",
+      "duration": 1.204,
+      "event": "play_favor_word_younuo_skill_exitskill_03",
+      "text": "荣幸之至。",
+      "source": "zh/younuo_skill_exitskill_03.ogg"
+    },
+    {
+      "file": "战斗语音/28 延奏技能·四.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·四",
+      "duration": 1.825,
+      "event": "play_favor_word_younuo_skill_exitskill_double_01",
+      "text": "致，英雄王。",
+      "source": "zh/younuo_skill_exitskill_double_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 延奏技能·五.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·五",
+      "duration": 1.663,
+      "event": "play_favor_word_younuo_skill_exitskill_double_02",
+      "text": "没我不行吧？",
+      "source": "zh/younuo_skill_exitskill_double_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 延奏技能·六.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·六",
+      "duration": 1.7,
+      "event": "play_favor_word_younuo_skill_exitskill_double_03",
+      "text": "共沐荣光。",
+      "source": "zh/younuo_skill_exitskill_double_03.ogg"
+    },
+    {
+      "file": "战斗语音/31 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.293,
+      "event": "play_favor_word_younuo_com_behitfly_01",
+      "text": "不知所谓。",
+      "source": "zh/younuo_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.36,
+      "event": "play_favor_word_younuo_com_behitfly_02",
+      "text": "很嚣张嘛。",
+      "source": "zh/younuo_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.995,
+      "event": "play_favor_word_younuo_com_behitfly_03",
+      "text": "哈，这算什么……",
+      "source": "zh/younuo_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/34 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 0.741,
+      "event": "play_favor_word_younuo_com_hpdown01",
+      "text": "就这样？",
+      "source": "zh/younuo_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/35 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 3.637,
+      "event": "play_favor_word_younuo_com_hpdown02",
+      "text": "试探？不，是冒犯。",
+      "source": "zh/younuo_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/36 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.853,
+      "event": "play_favor_word_younuo_com_hpdown03",
+      "text": "直面，我的全部……",
+      "source": "zh/younuo_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/37 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.917,
+      "event": "play_favor_word_younuo_com_die_01",
+      "text": "不，我……绝不屈服！",
+      "source": "zh/younuo_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/38 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.188,
+      "event": "play_favor_word_younuo_com_die_02",
+      "text": "我，已存在过……",
+      "source": "zh/younuo_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/39 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.734,
+      "event": "play_favor_word_younuo_com_die_03",
+      "text": "月亮，陨落了。",
+      "source": "zh/younuo_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/40 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.795,
+      "event": "play_favor_word_younuo_com_hxsummon",
+      "text": "交给你了。",
+      "source": "zh/younuo_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/41 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.252,
+      "event": "play_favor_word_younuo_com_hxchange",
+      "text": "一点小惊喜~",
+      "source": "zh/younuo_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/42 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.429,
+      "event": "play_favor_word_younuo_com_engage",
+      "text": "便由我来见证。",
+      "source": "zh/younuo_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/43 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.191,
+      "event": "play_favor_word_younuo_com_fly_01",
+      "text": "来，捕获月亮吧——",
+      "source": "zh/younuo_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/44 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.881,
+      "event": "play_favor_word_younuo_com_scan",
+      "text": "如我所料。",
+      "source": "zh/younuo_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/45 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.802,
+      "event": "play_favor_word_younuo_com_accelerate",
+      "text": "要跟上哦。",
+      "source": "zh/younuo_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/46 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.206,
+      "event": "play_favor_word_younuo_com_openbox_01",
+      "text": "这才像话嘛。",
+      "source": "zh/younuo_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/47 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.607,
+      "event": "play_favor_word_younuo_com_openbox_02",
+      "text": "理所应当的结果。",
+      "source": "zh/younuo_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/48 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 4.981,
+      "event": "play_favor_word_younuo_com_openbox_03",
+      "text": "喜欢么？不够的话，我那还有。",
+      "source": "zh/younuo_com_openbox_03.ogg"
+    },
+    {
+      "file": "战斗语音/49 获得补给·四.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·四",
+      "duration": 5.761,
+      "event": "play_favor_word_younuo_sys_gondola_treasure",
+      "text": "一份……馈赠？命运偶尔也会发发善心么？",
+      "source": "zh/younuo_sys_gondola_treasure.ogg"
+    }
+  ]
+}

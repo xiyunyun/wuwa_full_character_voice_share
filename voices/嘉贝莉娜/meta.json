@@ -1,0 +1,644 @@
+{
+  "id": "jiabeilina",
+  "name": "嘉贝莉娜",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "20b7267ce5d7",
+  "updatedAt": "2026-12-09T07:52:01.433Z",
+  "counts": {
+    "daily": 30,
+    "battle": 40
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 34.819,
+      "event": "play_favor_word_jiabeilina_sys_toplayer01",
+      "text": "奇美拉蚕食着我的“灵魂”，我必须猎取其他残象频率作为代偿。即使我没有与它“签订契约”，它也会想尽办法进行掠夺。与其坐以待毙，不如主动投身于它的烈火——不被火焰焚烬最好的办法，就是活在火中。而现在，这身经由“地狱”焚烧的骨血，早已化作了更加炽热不熄的火焰。奇美拉，还有那些曾自命不凡的残象们，它们，也得学会在我的火中“生活”了。",
+      "source": "zh/jiabeilina_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 32.91,
+      "event": "play_favor_word_jiabeilina_sys_toplayer02",
+      "text": "我驱使着黑潮的力量，身负“恶火”，以“ 恶魔”为食。你会对此感到恐惧？还是憎恶？有人说，这是一则古老的诅咒，注定指向黑暗的宿命，而我却将它称之为一种……誓言。我知道我要做什么，无论其他人如何看待，我都会沿着这条路，继续走下去。",
+      "source": "zh/jiabeilina_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 61.644,
+      "event": "play_favor_word_jiabeilina_sys_toplayer03",
+      "text": "很多人都以“嘉贝莉娜”来称呼我，我早已习以为常。我也已将它视作我“第二次生命”的名字，只要这个名头足够好用，成为“恶魔”也无所谓。而“安吉尔”，这个名字……我从未遗忘。我的父母是拉古那的流民，它们以“天使”之意，为我赋予了这个名字。但我游历了许多地界，见惯了“群魔恶鬼”，却不曾见过天使。我听他们说，天使要与恶魔对抗，一旦在人前显露，往往代表着“麻烦”出现了。它们的真实面貌，可能并不如人们想象中那般美丽，甚至会带有一些恐吓的意味，以此警告世人远离威胁……想来，我也不算辜负了自己的本名。那么，在你的眼中，我又是哪一种“面相”呢？",
+      "source": "zh/jiabeilina_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 37.316,
+      "event": "play_favor_word_jiabeilina_sys_toplayer04",
+      "text": "这一路上，我化解过很多灾难，也目睹过无数灾难的降临……有些源于天灾，有些来自人害。这个世界并不总是美好，正因如此，灾难之中，人与人之间那些真挚的情感，才愈发显得可贵。我愿为那些“无法归来的人”而上膛……就像你一样。我不是第一个，也不会是最后一个。",
+      "source": "zh/jiabeilina_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 19.491,
+      "event": "play_favor_word_jiabeilina_sys_toplayer05",
+      "text": "我与奇美拉决战的那一日，终会到来。假如最坏的结果发生……就由你来狩猎我吧……放心，我可没说过，我一定会输给它。更何况现在……不能输的理由，已经又多了一个。",
+      "source": "zh/jiabeilina_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 嘉贝莉娜的喜好.ogg",
+      "category": "日常语音",
+      "title": "嘉贝莉娜的喜好",
+      "duration": 28.231,
+      "event": "play_favor_word_jiabeilina_sys_taste",
+      "text": "天空视野开阔，易于观察，只要猎物出现，我随时都可以从它们意想不到方向，以最快的速度扑杀它们。我喜欢那种……在空中俯视猎物的感觉。而且，这样的位置，也能令我与人群保持距离……我只在必要的时候，给人们带去“必要的恐惧”。",
+      "source": "zh/jiabeilina_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 嘉贝莉娜的烦恼.ogg",
+      "category": "日常语音",
+      "title": "嘉贝莉娜的烦恼",
+      "duration": 32.204,
+      "event": "play_favor_word_jiabeilina_sys_worry",
+      "text": "嘉贝莉娜：我虽能控制奇美拉的出现，但只要稍微走神，它总能从一些刁钻的角落……\n奇美拉：我从未见你对别人说过这么多话。\n嘉贝莉娜：……钻出来，就像这样。遇见合得来的人，自然会多说一些。\n奇美拉：你同我交谈的次数也不少，我算一个吗？\n嘉贝莉娜：首先，你不算“人”。\n奇美拉：那就承认吧——你也会害怕孤独。",
+      "source": "zh/jiabeilina_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 14.17,
+      "event": "play_favor_word_jiabeilina_sys_foodlike",
+      "text": "雪糕、刨冰、冰淇淋，都差不多。我的体内“恶火”常燃，冰冷的东西，能够帮助我压制它们……若是再带有一些甜味，更好。",
+      "source": "zh/jiabeilina_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 18.15,
+      "event": "play_favor_word_jiabeilina_sys_foodhate",
+      "text": "起初，我“吃掉”那些残象是为了活命，现在，我需要它们来让我变得更强……你说这个不算食物？那对于一般人而言，称得上是食物的东西，我都不讨厌。",
+      "source": "zh/jiabeilina_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 35.614,
+      "event": "play_favor_word_jiabeilina_sys_dream",
+      "text": "好好活，好好死。若“死后世界”真的存在，我只希望，在与“那些人”重逢时……我能够自豪地说出：我这一生活得精彩，已竭尽所能，做我所想，死得其所，不留遗憾。但在这身火焰燃尽之前，我会一次又一次地将死亡跨越——用这烈火，回敬这必死无疑的一生。",
+      "source": "zh/jiabeilina_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 34.958,
+      "event": "play_favor_word_jiabeilina_sys_storyobj",
+      "text": "我生自七丘，七丘教会了我如何战斗，我至今仍信赖着这份技艺。但大部分兵器，都无法承受“黑潮的力量”，只会被它侵蚀粉碎。很长一段时间里，我都是在赤手空拳地同那些残象搏杀。直到后来，我得到了这把猎枪，它恰好能“荷载黑潮”……将它从奇美拉嘴里“掏出来”，可费了我不少功夫——奇美拉，一直都藏着这件宝贝。",
+      "source": "zh/jiabeilina_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 31.824,
+      "event": "play_favor_word_jiabeilina_sys_storyexp",
+      "text": "我的过去，你已经在黑潮里看到了。后来的事，无非是狩猎，或者被狩猎。被击倒了，就再站起来，直至一场狩猎彻底结束。像这样拍掉肩上的余烬，接着赶赴下一个猎场。在路途之中，遇见形形色色的人与事。哦，差点忘了，中间还得找地方……整点冰淇淋。",
+      "source": "zh/jiabeilina_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于奥古斯塔.ogg",
+      "category": "日常语音",
+      "title": "关于奥古斯塔",
+      "duration": 45.442,
+      "event": "play_favor_word_jiabeilina_sys_about_aogusita",
+      "text": "奥古斯塔……我和她曾是年幼时的玩伴。那时的我，总是喜欢待在树下，低头思考着一些不明所以的事情，她则是一边挥剑，一边高喊着要成为英雄王，乐此不疲地拉着我较量……我们就那样扭打在法比亚纳的河流里，累了就躺在河滩上，任由清凉的河水浸满全身，而如今……时间改变了很多东西，好在，不全是坏事。奥古斯塔，也成为了七丘人理想中的那个王。",
+      "source": "zh/jiabeilina_sys_about_aogusita.ogg"
+    },
+    {
+      "file": "日常语音/14 关于卡提希娅.ogg",
+      "category": "日常语音",
+      "title": "关于卡提希娅",
+      "duration": 29.803,
+      "event": "play_favor_word_jiabeilina_sys_about_katixiya",
+      "text": "“黑潮的记忆”令我获知了她的存在。我从未将她当作谁的共鸣者来看待，而她也给予了我一个……“疯狂却又坚定的回应”。正义的骑士不该被囿于高塔，利维亚坦为她带去的噩梦太过漫长……现在，黎那汐塔已经走出黑夜，她也应该可以去迎接……属于她的自由与黎明了。",
+      "source": "zh/jiabeilina_sys_about_katixiya.ogg"
+    },
+    {
+      "file": "日常语音/15 关于秋水.ogg",
+      "category": "日常语音",
+      "title": "关于秋水",
+      "duration": 17.496,
+      "event": "play_favor_word_jiabeilina_sys_about_qiushui",
+      "text": "黑海岸的数据库需要更新，捕获残象数据，于我也是顺手的事。我不常回来，那些绩效考核，一直是秋水在帮我打点。当然，他从来不会做赔本买卖——我传回来的数据，一半算他头上。",
+      "source": "zh/jiabeilina_sys_about_qiushui.ogg"
+    },
+    {
+      "file": "日常语音/16 关于卡卡罗.ogg",
+      "category": "日常语音",
+      "title": "关于卡卡罗",
+      "duration": 23.178,
+      "event": "play_favor_word_jiabeilina_sys_about_kakaluo",
+      "text": "在新联邦行猎时，我们盯上了同一只猎物——他们的目标是剿灭那只残象，我的目标则是吸收它。中间虽有误会，但还算是一次愉快的合作。他邀请过我加入佣兵团，集群狩猎也是一种生存技巧，但我……还是习惯与自己为伍。",
+      "source": "zh/jiabeilina_sys_about_kakaluo.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 48.841,
+      "event": "play_favor_word_jiabeilina_sys_birthcele",
+      "text": "生日快乐。比起祝贺你“又逃过了一场时间的追猎”，我更愿祝你，在有限的时间里，行猎愉快。这串项链送给你，你可以将它当作一个护身符，我用它铭记着我经历的每一段故事：这枚不起眼的金属徽章，曾在我中弹时护住了我的心脏；这只海螺，来自于一个已经灭亡的文明，你仍能从中听见一个文明的回声；还有一台战争机器人的“眼泪”，由冰寒的玻璃在烈火中淬炼而成……还有很多，感兴趣的话，我可以全部讲给你听。来年，我还会为它再带来一些装饰。",
+      "source": "zh/jiabeilina_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 8.328,
+      "event": "play_favor_word_jiabeilina_idle_idle01",
+      "text": "枪膛永燃，弹药满载。",
+      "source": "zh/jiabeilina_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 17.328,
+      "event": "play_favor_word_jiabeilina_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/jiabeilina_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 16.451,
+      "event": "play_favor_word_jiabeilina_idle_idle03",
+      "text": "奇美拉：如此鲜美的生命气息……\n嘉贝莉娜：放肆。",
+      "source": "zh/jiabeilina_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 9.632,
+      "event": "play_favor_word_jiabeilina_sys_introduction",
+      "text": "嘉贝莉娜，永火的恶魔，狩魔的猎人。随你称呼，我只需要知道，猎物在哪。",
+      "source": "zh/jiabeilina_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 8.592,
+      "event": "play_favor_word_jiabeilina_sys_gacha",
+      "text": "下一个猎物，是谁？",
+      "source": "zh/jiabeilina_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.51,
+      "event": "play_favor_word_jiabeilina_sys_jointeam_01",
+      "text": "嘉贝莉娜，加入狩猎。",
+      "source": "zh/jiabeilina_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 1.566,
+      "event": "play_favor_word_jiabeilina_sys_jointeam_02",
+      "text": "该让枪声响起了。",
+      "source": "zh/jiabeilina_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 0.375,
+      "event": "play_favor_word_jiabeilina_sys_jointeam_03",
+      "text": "我在。",
+      "source": "zh/jiabeilina_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 3.729,
+      "event": "play_favor_word_jiabeilina_sys_rankup01",
+      "text": "还有这种提升力量的途径……多谢。",
+      "source": "zh/jiabeilina_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 2.674,
+      "event": "play_favor_word_jiabeilina_sys_rankup02",
+      "text": "……若是想借用我的力量，不必如此。",
+      "source": "zh/jiabeilina_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 7.623,
+      "event": "play_favor_word_jiabeilina_sys_rankup03",
+      "text": "呵……所以，你是打算……与“恶魔”签订契约吗？",
+      "source": "zh/jiabeilina_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 23.504,
+      "event": "play_favor_word_jiabeilina_sys_rankup04",
+      "text": "我有自己要行的道路……这条道路，黑暗、危险而又漫长，我不希望有任何人参与进来。我不会每时每刻都停留在你的身边，而“恶魔”……通常会索要一个人的“灵魂”作为代价……这份不公平的契约……你，也能接受吗？",
+      "source": "zh/jiabeilina_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 8.797,
+      "event": "play_favor_word_jiabeilina_sys_rankup05",
+      "text": "将这滴血，滴在你的手心……如此，“血契”已成。",
+      "source": "zh/jiabeilina_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 3.67,
+      "event": "play_favor_word_jiabeilina_atk_atk05_sp_01",
+      "text": "嘉贝莉娜：以恶制恶。\n奇美拉：弱肉强食！",
+      "source": "zh/jiabeilina_atk_atk05_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 3.661,
+      "event": "play_favor_word_jiabeilina_atk_atk05_sp_02",
+      "text": "嘉贝莉娜：浊燃恶火。\n奇美拉：焚噬殆尽！",
+      "source": "zh/jiabeilina_atk_atk05_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 3.147,
+      "event": "play_favor_word_jiabeilina_atk_atk05_sp_03",
+      "text": "嘉贝莉娜：起爆。\n奇美拉：下地狱吧！",
+      "source": "zh/jiabeilina_atk_atk05_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.762,
+      "event": "play_favor_word_jiabeilina_atk_heavyatk03_01",
+      "text": "子弹管够。",
+      "source": "zh/jiabeilina_atk_heavyatk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.941,
+      "event": "play_favor_word_jiabeilina_burst_burst01_03",
+      "text": "清算时刻。",
+      "source": "zh/jiabeilina_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.447,
+      "event": "play_favor_word_jiabeilina_skill_skill01_01",
+      "text": "锁定。",
+      "source": "zh/jiabeilina_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.604,
+      "event": "play_favor_word_jiabeilina_skill_skill01_02",
+      "text": "掠食。",
+      "source": "zh/jiabeilina_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.594,
+      "event": "play_favor_word_jiabeilina_skill_skill01_03",
+      "text": "收割。",
+      "source": "zh/jiabeilina_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.052,
+      "event": "play_favor_word_jiabeilina_skill_skill03_01",
+      "text": "炼狱加身……",
+      "source": "zh/jiabeilina_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.283,
+      "event": "play_favor_word_jiabeilina_skill_skill03_02",
+      "text": "我将浴火……",
+      "source": "zh/jiabeilina_skill_skill03_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.43,
+      "event": "play_favor_word_jiabeilina_skill_skill03_03",
+      "text": "恶火焚腾……",
+      "source": "zh/jiabeilina_skill_skill03_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 5.28,
+      "event": "play_favor_word_jiabeilina_burst_burst02_01",
+      "text": "嘉贝莉娜：以我……步入地狱之门！\n奇美拉：永火炼净！",
+      "source": "zh/jiabeilina_burst_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 5.744,
+      "event": "play_favor_word_jiabeilina_burst_burst02_02",
+      "text": "嘉贝莉娜：这场狩猎，该结束了。\n奇美拉：大快朵颐！",
+      "source": "zh/jiabeilina_burst_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 6.711,
+      "event": "play_favor_word_jiabeilina_burst_burst02_03",
+      "text": "嘉贝莉娜：我来……为你们送葬。\n奇美拉：饱餐盛宴！",
+      "source": "zh/jiabeilina_burst_burst02_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 4.95,
+      "event": "play_favor_word_jiabeilina_burst_burst02_04",
+      "text": "嘉贝莉娜：愿我为你指明……\n奇美拉：通往地狱之门!",
+      "source": "zh/jiabeilina_burst_burst02_04.ogg"
+    },
+    {
+      "file": "战斗语音/16 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 0.634,
+      "event": "play_favor_word_jiabeilina_skill_qte_01",
+      "text": "逃不掉的。",
+      "source": "zh/jiabeilina_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 0.814,
+      "event": "play_favor_word_jiabeilina_skill_qte_02",
+      "text": "抓到你了。",
+      "source": "zh/jiabeilina_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 变奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·三",
+      "duration": 0.958,
+      "event": "play_favor_word_jiabeilina_skill_qte_03",
+      "text": "恶魔已至。",
+      "source": "zh/jiabeilina_skill_qte_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 极限闪避·一.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避·一",
+      "duration": 1.45,
+      "event": "play_favor_word_jiabeilina_com_limitdodge_01",
+      "text": "你错过了。",
+      "source": "zh/jiabeilina_com_limitdodge_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 极限闪避·二.ogg",
+      "category": "战斗语音",
+      "title": "极限闪避·二",
+      "duration": 2.154,
+      "event": "play_favor_word_jiabeilina_com_limitdodge_02",
+      "text": "机会，转瞬即逝。",
+      "source": "zh/jiabeilina_com_limitdodge_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 逆势回击·一.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击·一",
+      "duration": 1.064,
+      "event": "play_favor_word_jiabeilina_com_parry_01",
+      "text": "“嘉贝”奉还。",
+      "source": "zh/jiabeilina_com_parry_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 逆势回击·二.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击·二",
+      "duration": 1.02,
+      "event": "play_favor_word_jiabeilina_com_parry_02",
+      "text": "正中靶心。",
+      "source": "zh/jiabeilina_com_parry_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 逆势回击·三.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击·三",
+      "duration": 1.035,
+      "event": "play_favor_word_jiabeilina_com_parry_03",
+      "text": "仅此而已？",
+      "source": "zh/jiabeilina_com_parry_03.ogg"
+    },
+    {
+      "file": "战斗语音/24 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 4.326,
+      "event": "play_favor_word_jiabeilina_com_behitfly_01",
+      "text": "嘉贝莉娜：……再来。\n奇美拉：痛苦会让你保持清醒。",
+      "source": "zh/jiabeilina_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.229,
+      "event": "play_favor_word_jiabeilina_com_behitfly_02",
+      "text": "校正准心。",
+      "source": "zh/jiabeilina_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 3.315,
+      "event": "play_favor_word_jiabeilina_com_hpdown01",
+      "text": "嘉贝莉娜：……小伤。\n奇美拉：没时间舔舐伤口。",
+      "source": "zh/jiabeilina_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/27 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 5.12,
+      "event": "play_favor_word_jiabeilina_com_hpdown02",
+      "text": "嘉贝莉娜：……很好。\n奇美拉：你的狂怒在躁动。",
+      "source": "zh/jiabeilina_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 7.131,
+      "event": "play_favor_word_jiabeilina_com_hpdown03",
+      "text": "嘉贝莉娜：……无死，无休！\n奇美拉：此即……永恒追猎！",
+      "source": "zh/jiabeilina_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/29 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 7.517,
+      "event": "play_favor_word_jiabeilina_com_die_01",
+      "text": "嘉贝莉娜：穿越死亡……\n奇美拉：我们，必将归来……",
+      "source": "zh/jiabeilina_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 8.154,
+      "event": "play_favor_word_jiabeilina_com_die_02",
+      "text": "嘉贝莉娜：永火……未烬……\n奇美拉：我们……拒绝退散……",
+      "source": "zh/jiabeilina_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 4.848,
+      "event": "play_favor_word_jiabeilina_com_die_03",
+      "text": "嘉贝莉娜：狩猎……\n奇美拉：地久天长……",
+      "source": "zh/jiabeilina_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/32 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.607,
+      "event": "play_favor_word_jiabeilina_com_hxsummon",
+      "text": "听话。",
+      "source": "zh/jiabeilina_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/33 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.637,
+      "event": "play_favor_word_jiabeilina_com_hxchange",
+      "text": "伪装。",
+      "source": "zh/jiabeilina_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/34 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 4.349,
+      "event": "play_favor_word_jiabeilina_com_engage",
+      "text": "嘉贝莉娜：送上门的猎物？\n奇美拉：我已饥肠辘辘。",
+      "source": "zh/jiabeilina_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/35 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.139,
+      "event": "play_favor_word_jiabeilina_com_fly_01",
+      "text": "省心省力。",
+      "source": "zh/jiabeilina_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/36 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.945,
+      "event": "play_favor_word_jiabeilina_com_scan",
+      "text": "无处可藏了。",
+      "source": "zh/jiabeilina_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/37 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.742,
+      "event": "play_favor_word_jiabeilina_com_accelerate",
+      "text": "追猎不息。",
+      "source": "zh/jiabeilina_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/38 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 0.921,
+      "event": "play_favor_word_jiabeilina_com_openbox_01",
+      "text": "丰获之日。",
+      "source": "zh/jiabeilina_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 3.011,
+      "event": "play_favor_word_jiabeilina_com_openbox_02",
+      "text": "猎人猎物，各得其所。",
+      "source": "zh/jiabeilina_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3.341,
+      "event": "play_favor_word_jiabeilina_com_openbox_03",
+      "text": "不错，收好。",
+      "source": "zh/jiabeilina_com_openbox_03.ogg"
+    }
+  ]
+}

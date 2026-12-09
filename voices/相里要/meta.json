@@ -1,0 +1,527 @@
+{
+  "id": "xiangliyao",
+  "name": "相里要",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "b80fc3f42c19",
+  "updatedAt": "2026-12-09T07:52:01.989Z",
+  "counts": {
+    "daily": 31,
+    "battle": 26
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 17.532,
+      "event": "play_favor_word_xiangliyao_sys_to_player01",
+      "text": "最初听到有关你的消息，是同事们在谈论你的检测结果。那时候我忙于后方的技术支持，一直没来得及亲自见你。现在我很高兴，和预判的结果一样，你是能够为索拉里斯带来不可知性未来的存在。",
+      "source": "zh/xiangliyao_sys_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 28.178,
+      "event": "play_favor_word_xiangliyao_sys_to_player02",
+      "text": "我的父母是学者，最初的我走向这条道路，或许也是出自孩童的模仿。但……记忆已经变得模糊。他们的事，我更多是从两人留下的论文，和旁人评判他们成绩的资料中了解。就像一个有轮廓的幻象。但我知道，骨子里我和他们一样，都是……狂人。",
+      "source": "zh/xiangliyao_sys_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 22.264,
+      "event": "play_favor_word_xiangliyao_sys_to_player03",
+      "text": "我喜欢和人来往，不管是研究院中的同事们，还是和这个领域无关的人。有时候，我会感觉自己正在倾斜向某个为寻求真理无所顾忌的坡度……我选择在那时候走到人群中去，很快就能把自己拉回来。人们快乐的笑声，总让我感到温暖。",
+      "source": "zh/xiangliyao_sys_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 21.833,
+      "event": "play_favor_word_xiangliyao_sys_to_player04",
+      "text": "断臂的时候，我没有太感觉到疼痛。可能是因为那时候的我，正处在一种极度兴奋的状态中。我循着父亲的行踪一路寻找，来到了那处稷廷遗址，看到了世人难以想象的成果。还有那个隐秘的文明……那样的科学，本身就蕴藏着宇宙的回声。",
+      "source": "zh/xiangliyao_sys_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 26.973,
+      "event": "play_favor_word_xiangliyao_sys_to_player05",
+      "text": "……是你啊，你来了。没什么，可能是高强度的参会有点消耗能量……你就理解成机器缺能，需要充电吧。帮忙？……好呀，你就坐在我旁边待一会儿吧。嗯，这样安静地坐着就好。谢谢你。",
+      "source": "zh/xiangliyao_sys_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 相里要的喜好.ogg",
+      "category": "日常语音",
+      "title": "相里要的喜好",
+      "duration": 9.086,
+      "event": "play_favor_word_xiangliyao_sys_taste",
+      "text": "完成一项研究后，独自撰写报告的感觉很好。许多纷杂的想法和灵感，都能随着这一过程变得清明、有序。",
+      "source": "zh/xiangliyao_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 相里要的烦恼.ogg",
+      "category": "日常语音",
+      "title": "相里要的烦恼",
+      "duration": 11.733,
+      "event": "play_favor_word_xiangliyao_sys_worry",
+      "text": "连续参加数场耗时过长的学术会议后，总有些注意力涣散。我并不抗拒和同行者们相处，但……还是需要片刻独处缓冲。",
+      "source": "zh/xiangliyao_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 9.212,
+      "event": "play_favor_word_xiangliyao_sys_foodlike",
+      "text": "大部分早点我都很喜欢。比起夜间喝咖啡熬夜，我更喜欢早起早睡，定量食用早餐能让脑部更快地苏醒。",
+      "source": "zh/xiangliyao_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 18.204,
+      "event": "play_favor_word_xiangliyao_sys_foodhate",
+      "text": "冼碧庄豆汁……小时候，母亲曾用它逗过我一次，哄我喝了半碗。尽管童年回忆很美好，现在再喝也觉得没什么太大问题，但那味道对刚会走路的孩子来说，还是太刺激了。",
+      "source": "zh/xiangliyao_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 25.505,
+      "event": "play_favor_word_xiangliyao_sys_dream",
+      "text": "索拉里斯的许多法则都因悲鸣的影响发生了变化，在各类领域，真理本身都变得不再坚固。但我总觉得，这样探索的过程也很愉快……群星深处，宇宙无尽的波涛中，必然存在着一个更为宽阔的度量衡。真理就伫立在那片荒野上，等待采撷。",
+      "source": "zh/xiangliyao_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 17.587,
+      "event": "play_favor_word_xiangliyao_sys_story_obj",
+      "text": "这只义手用起来很方便，我在它上面搭载了不少实用的功能。部分有风险的实验也不会担心肢体损伤，有时候还能和研究院的同事们开个小玩笑。哪种玩笑？呵呵，我会找机会展示给你看的。",
+      "source": "zh/xiangliyao_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 17.901,
+      "event": "play_favor_word_xiangliyao_sys_story_exp",
+      "text": "在我还是个孩子时交到的朋友中，帕斯卡是最乐于和我长期保持联系的那个。有些事做的时候太晚，就会留下一些遗憾。偶尔我会想，在无数瑰丽的科学论题外，每个人都是一个谜题。",
+      "source": "zh/xiangliyao_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 19.208,
+      "event": "play_favor_word_xiangliyao_sys_about_motefei",
+      "text": "莫特斐是个很有意思的人，很认真，也很有热情。这种热情是整个科研领域的基石，我知道他觉得我是“天才”——但如果一个领域只有“天才”，很多创造是绝对无法成功的。我这位好友还不了解自身的潜力呢。",
+      "source": "zh/xiangliyao_sys_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/14 关于今汐.ogg",
+      "category": "日常语音",
+      "title": "关于今汐",
+      "duration": 18.736,
+      "event": "play_favor_word_xiangliyao_sys_about_jinxi",
+      "text": "令尹一直很关注今州的战事，也会时常来研究院确认武器开发的进度。只不过，她看起来总是身负压力。我能理解那种感受，被许多人时刻密切关注，责任、承诺、期望……",
+      "source": "zh/xiangliyao_sys_about_jinxi.ogg"
+    },
+    {
+      "file": "日常语音/15 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 17.879,
+      "event": "play_favor_word_xiangliyao_sys_about_jiyan",
+      "text": "夜归军常年和残象接触，往往对相关研究有不同视角的看法，忌炎将军也给我提供了许多新颖的思路和细节。他很重情义，而且懂得克制自己思考和情感的边界，对一军之将而言，这很好。",
+      "source": "zh/xiangliyao_sys_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/16 关于秋水.ogg",
+      "category": "日常语音",
+      "title": "关于秋水",
+      "duration": 21.105,
+      "event": "play_favor_word_xiangliyao_sys_about_qiushui",
+      "text": "秋水曾经带着黑海岸的招揽来找我。嗯，我婉拒了，我喜欢现在研究院的生活。这位情报商人说话听起来漫无边际，实则眼光毒辣，总能抓住最有用的信息。秋水也有自己的渠道能进货一些特殊材料，我算是他的常客。",
+      "source": "zh/xiangliyao_sys_about_qiushui.ogg"
+    },
+    {
+      "file": "日常语音/17 关于白芷.ogg",
+      "category": "日常语音",
+      "title": "关于白芷",
+      "duration": 17.591,
+      "event": "play_favor_word_xiangliyao_sys_about_baizhi",
+      "text": "白芷是一名优秀的科研人员，我和她研究方向不同，少有交集。但看过几份她的报告，数据翔实，论点也坚实有力。过去她经常参与外部的考察项目，因为总能带回不少新数据，在学生间很有名气。",
+      "source": "zh/xiangliyao_sys_about_baizhi.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 37.626,
+      "event": "play_favor_word_xiangliyao_sys_birthcele",
+      "text": "生日快乐，来，摊开手。是我为你准备的礼物，一个小发明。悲鸣后，对索拉里斯深空的探索比过去停滞了很多，我们的双眼再难以凝望星野。但如果用这个——你看到了吗？一片闪烁的星河，亘古不变，饱含奥秘又沉默无言。如果你的来处像我猜测的那样……希望这幕景色，能让你感到些许慰藉。",
+      "source": "zh/xiangliyao_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 12.137,
+      "event": "play_favor_word_xiangliyao_com_idle01",
+      "text": "（语气词）",
+      "source": "zh/xiangliyao_com_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 8.451,
+      "event": "play_favor_word_xiangliyao_com_idle02",
+      "text": "该换新了。",
+      "source": "zh/xiangliyao_com_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 10.198,
+      "event": "play_favor_word_xiangliyao_com_idle03",
+      "text": "好乖好乖……去吧。",
+      "source": "zh/xiangliyao_com_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 16.298,
+      "event": "play_favor_word_xiangliyao_sys_introduction",
+      "text": "我是相里要，华胥研究院的研究员。漂泊者，你的共鸣频率特殊而珍贵，我很好奇……在探寻真理的道路上，你是一枚独特的信标，还是等待在终点的旗帜？",
+      "source": "zh/xiangliyao_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 5.849,
+      "event": "play_favor_word_xiangliyao_sys_gacha",
+      "text": "果壳中，我们测算着宇宙。你的新猜想，也让我听听看吧。",
+      "source": "zh/xiangliyao_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 0.715,
+      "event": "play_favor_word_xiangliyao_sys_jointeam_01",
+      "text": "实验开始。",
+      "source": "zh/xiangliyao_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 3.186,
+      "event": "play_favor_word_xiangliyao_sys_jointeam_02",
+      "text": "从纷乱的干扰项中，探寻正确的方向。",
+      "source": "zh/xiangliyao_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.645,
+      "event": "play_favor_word_xiangliyao_sys_jointeam_03",
+      "text": "科学，是生命对真理的诘问。",
+      "source": "zh/xiangliyao_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 6.121,
+      "event": "play_favor_word_xiangliyao_sys_rankup01",
+      "text": "一个有趣的新方向，我可以从这点着手，提升义手能量调用的频率。",
+      "source": "zh/xiangliyao_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 13.173,
+      "event": "play_favor_word_xiangliyao_sys_rankup02",
+      "text": "力量的提升，让金属塑性的延展性也随之提升。漂泊者，你有什么感兴趣的小物件吗？这个因你而出现的新造物，就作为礼物送给你吧。",
+      "source": "zh/xiangliyao_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 12.325,
+      "event": "play_favor_word_xiangliyao_sys_rankup03",
+      "text": "你的建议和思考方式，让我想起了曾在稷廷遗址中看到的一些文件。它们的观点出自某个未知的体系，奇妙而美丽，如同汲取自群星。",
+      "source": "zh/xiangliyao_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 14.4,
+      "event": "play_favor_word_xiangliyao_sys_rankup04",
+      "text": "漂泊者，愿意和我一起出去试试新的战斗方式吗？实践验证理论。我能感觉到，现在的我正位于某个临界点。越过它后，就将看到一片全新的领域。",
+      "source": "zh/xiangliyao_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 20.115,
+      "event": "play_favor_word_xiangliyao_sys_rankup05",
+      "text": "众人追逐的真理原野上，有人蹒跚前行，有人疲惫哀叹，也有人转身放弃。走得越久，同行者就变得越少。但我知道，哪怕你不在这条道路上，也会永远守望着前行者们。",
+      "source": "zh/xiangliyao_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.4,
+      "event": "play_favor_word_xiangliyao_bat_skill01",
+      "text": "裂解。",
+      "source": "zh/xiangliyao_bat_skill01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.042,
+      "event": "play_favor_word_xiangliyao_bat_skill02",
+      "text": "物质，重构！",
+      "source": "zh/xiangliyao_bat_skill02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.147,
+      "event": "play_favor_word_xiangliyao_bat_skill_sp",
+      "text": "弱点，解明。",
+      "source": "zh/xiangliyao_bat_skill_sp.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.151,
+      "event": "play_favor_word_xiangliyao_bat_burst_01",
+      "text": "万物，显明本质。",
+      "source": "zh/xiangliyao_bat_burst_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.136,
+      "event": "play_favor_word_xiangliyao_bat_burst_02",
+      "text": "群星，追逐原野。",
+      "source": "zh/xiangliyao_bat_burst_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.208,
+      "event": "play_favor_word_xiangliyao_bat_burst_03",
+      "text": "真理，囿于边界。",
+      "source": "zh/xiangliyao_bat_burst_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 0.742,
+      "event": "play_favor_word_xiangliyao_bat_qte",
+      "text": "变量清除！",
+      "source": "zh/xiangliyao_bat_qte.ogg"
+    },
+    {
+      "file": "战斗语音/08 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.641,
+      "event": "play_favor_word_xiangliyao_com_behitfly_01",
+      "text": "预判错误。",
+      "source": "zh/xiangliyao_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.797,
+      "event": "play_favor_word_xiangliyao_com_behitfly_02",
+      "text": "（语气词）",
+      "source": "zh/xiangliyao_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/10 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.522,
+      "event": "play_favor_word_xiangliyao_com_behitfly_03",
+      "text": "（语气词）",
+      "source": "zh/xiangliyao_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/11 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.591,
+      "event": "play_favor_word_xiangliyao_com_hpdown01",
+      "text": "（语气词）",
+      "source": "zh/xiangliyao_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/12 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 0.885,
+      "event": "play_favor_word_xiangliyao_com_hpdown02",
+      "text": "风险上升。",
+      "source": "zh/xiangliyao_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/13 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.551,
+      "event": "play_favor_word_xiangliyao_com_hpdown03",
+      "text": "受损……严重。",
+      "source": "zh/xiangliyao_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/14 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.28,
+      "event": "play_favor_word_xiangliyao_com_die_01",
+      "text": "需要恢复时间。",
+      "source": "zh/xiangliyao_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.909,
+      "event": "play_favor_word_xiangliyao_com_die_02",
+      "text": "在这里止步吗……",
+      "source": "zh/xiangliyao_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 1.925,
+      "event": "play_favor_word_xiangliyao_com_die_03",
+      "text": "（语气词）",
+      "source": "zh/xiangliyao_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/17 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.394,
+      "event": "play_favor_word_xiangliyao_bat_hxsummon",
+      "text": "凝合。",
+      "source": "zh/xiangliyao_bat_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/18 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.372,
+      "event": "play_favor_word_xiangliyao_bat_hxchange",
+      "text": "再塑。",
+      "source": "zh/xiangliyao_bat_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/19 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.442,
+      "event": "play_favor_word_xiangliyao_com_engage",
+      "text": "请警戒。",
+      "source": "zh/xiangliyao_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/20 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.77,
+      "event": "play_favor_word_xiangliyao_com_fly_01",
+      "text": "风速舒缓。",
+      "source": "zh/xiangliyao_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/21 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.361,
+      "event": "play_favor_word_xiangliyao_com_hook_01",
+      "text": "顺利。",
+      "source": "zh/xiangliyao_com_hook_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.562,
+      "event": "play_favor_word_xiangliyao_com_scan",
+      "text": "定位成功。",
+      "source": "zh/xiangliyao_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/23 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.907,
+      "event": "play_favor_word_xiangliyao_com_dash_01",
+      "text": "效率提升了呢。",
+      "source": "zh/xiangliyao_com_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/24 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3.356,
+      "event": "play_favor_word_xiangliyao_com_openbox_01",
+      "text": "嗯……锁芯结构不复杂。",
+      "source": "zh/xiangliyao_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 0.834,
+      "event": "play_favor_word_xiangliyao_com_openbox_02",
+      "text": "有趣的藏物。",
+      "source": "zh/xiangliyao_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.268,
+      "event": "play_favor_word_xiangliyao_com_openbox_03",
+      "text": "是你感兴趣的东西吗？",
+      "source": "zh/xiangliyao_com_openbox_03.ogg"
+    }
+  ]
+}

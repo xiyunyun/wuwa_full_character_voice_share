@@ -1,0 +1,545 @@
+{
+  "id": "sanhua",
+  "name": "散华",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "49dba0a74b66",
+  "updatedAt": "2026-12-09T07:52:00.367Z",
+  "counts": {
+    "daily": 30,
+    "battle": 29
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 39,
+      "event": "play_favor_word_sanhua_to_player01",
+      "text": "……啊，抱歉，我走神了。我的双眼……能够看见世间生灵本源的频率，在我眼中，一切生灵如同魂魄般以模糊、喧杂的姿态出现……而我看到你的第一眼便知道，你是特别的。你是我遇到的，除了今汐大人以外，唯二如此清晰而真实的存在。我只是……不太习惯。",
+      "source": "zh/sanhua_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 27.689,
+      "event": "play_favor_word_sanhua_to_player02",
+      "text": "生命会在我们看不见的地方不断轮回……生生不息，轮回不止。对于逝去之物，现世者所能做的只有铭记，然后出发，这样就够了。漂泊者，你又是为了什么而出发的？",
+      "source": "zh/sanhua_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 35.5,
+      "event": "play_favor_word_sanhua_to_player03",
+      "text": "若是无法继续呆在今汐大人身旁？如果有那样一天到来，只可能是我不在了，或是今汐大人已达成了她想要做到的事，不再需要我。真有那一天，也许我会选择和你一样……流离世间，成为漂泊者吧。到时若能与你为伴，也是不错的选择。",
+      "source": "zh/sanhua_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 22,
+      "event": "play_favor_word_sanhua_to_player04",
+      "text": "嗯？我在思索什么？我正在想，漂泊者你此刻在想些什么呢……毕竟我无法通过频率推测你的思绪，但这样的感觉，竟也不错。",
+      "source": "zh/sanhua_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 20.5,
+      "event": "play_favor_word_sanhua_to_player05",
+      "text": "万物皆有因果，你此刻种下的因缘，一定会在未来的某天开花结果……你说我？当然也是一样的，我相信我们会在此相遇，绝非偶然。",
+      "source": "zh/sanhua_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 散华的喜好.ogg",
+      "category": "日常语音",
+      "title": "散华的喜好",
+      "duration": 28,
+      "event": "play_favor_word_sanhua_taste",
+      "text": "念诵心经能使人心境平静、开悟得法，偶尔我也会为今汐大人念诵心经，只是念不了多久，她就会感到困意……你也有兴趣？但……你该不会也睡着吧？",
+      "source": "zh/sanhua_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 散华的烦恼.ogg",
+      "category": "日常语音",
+      "title": "散华的烦恼",
+      "duration": 35.5,
+      "event": "play_favor_word_sanhua_worry",
+      "text": "感觉有一阵寒气？嗯，对我而言，这股风雪的力量难以完全掌控……尤其是当我抑制不住自己的思绪时。尽管不会造成什么伤害，但难免也会给他人带来困扰……你不介意吗？还是说，你想要分享这一片冰冷？",
+      "source": "zh/sanhua_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 31.5,
+      "event": "play_favor_word_sanhua_food_favor",
+      "text": "今州有一种甘露，是以中曲台地的一种特殊花瓣制作而成。其味醇厚清甜，十分可口，只是常人不可多饮，易头昏脑胀、难辨东西。我？我自然不会受到这种饮品的影响。",
+      "source": "zh/sanhua_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 21,
+      "event": "play_favor_word_sanhua_food_hate",
+      "text": "如果一定要说，我其实吃不来太辣的食物……嗯？你之前还想邀请我去攀花饭馆吃饭？那走吧。只是吃不太来，但区区辣意，我还是能够克服的。",
+      "source": "zh/sanhua_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 24,
+      "event": "play_favor_word_sanhua_dream",
+      "text": "这双眼睛……既是奇迹，也是诅咒。如果有可能摆脱……不，没有这样的可能。如果必定终身与它如影相随，那么我就压制它一生，将它变成为己所用的武器。",
+      "source": "zh/sanhua_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 41,
+      "event": "play_favor_word_sanhua_story_obj",
+      "text": "自妄所招，还自来受……这是住持将这串项链赠予我时告诉我的。但这并非仅仅为了告诫我，更是想让我记住，世人皆有杂念，善恶只在一念间。我不应受他人杂念左右，专注于自身修行，才是我的解脱之道。",
+      "source": "zh/sanhua_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 33.5,
+      "event": "play_favor_word_sanhua_story_exp",
+      "text": "我曾被称作“带来灾厄的修罗”……如今这股恶鬼的力量被我握在手中，化为守护的利刃。漂泊者，你也认为我是恶鬼修罗吗？没关系，不论你如何看待我，我都会遵循自己的职责，为你斩断阻碍。",
+      "source": "zh/sanhua_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于今汐.ogg",
+      "category": "日常语音",
+      "title": "关于今汐",
+      "duration": 23.5,
+      "event": "play_favor_word_sanhua_about_jinxi",
+      "text": "最近今汐大人喜欢早起，所以我每天都会准时将她叫醒……什么？她和你说过偶尔也会想睡个懒觉！？这样吗……她还对你说过些什么？请详细告诉我。",
+      "source": "zh/sanhua_about_jinxi.ogg"
+    },
+    {
+      "file": "日常语音/14 关于鉴心.ogg",
+      "category": "日常语音",
+      "title": "关于鉴心",
+      "duration": 8.5,
+      "event": "play_favor_word_sanhua_about_jianxin",
+      "text": "拥有相当漂亮的金色的灵魂，其品行和境界也令人尊敬。",
+      "source": "zh/sanhua_about_jianxin.ogg"
+    },
+    {
+      "file": "日常语音/15 关于凌阳.ogg",
+      "category": "日常语音",
+      "title": "关于凌阳",
+      "duration": 25.5,
+      "event": "play_favor_word_sanhua_about_lingyang",
+      "text": "那名舞狮的少年？他有着十分独特、兽类模样的灵魂……说来有些惭愧，我曾将他错认为从山林间跑到城内的猛兽……咳，我后来向他进行了正式的赔礼道歉，解除了误会，不必担心。",
+      "source": "zh/sanhua_about_lingyang.ogg"
+    },
+    {
+      "file": "日常语音/16 关于白芷.ogg",
+      "category": "日常语音",
+      "title": "关于白芷",
+      "duration": 22,
+      "event": "play_favor_word_sanhua_about_baizhi",
+      "text": "一位出色的学者，今令尹曾指派我与她洽谈项目合作。假以时日，她一定能够成为华胥研究院、乃至瑝珑回音学研究的中流砥柱。",
+      "source": "zh/sanhua_about_baizhi.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 31,
+      "event": "play_favor_word_sanhua_birthcele",
+      "text": "这是你真正的生日吗？能够有属于自己的纪念日，是十分值得庆祝的事情，你的生命从那一刻开始流转，无数的因果让你此刻站在这里，而这，或许也能被称作一种奇迹——漂泊者，生日快乐。",
+      "source": "zh/sanhua_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 6.072,
+      "event": "play_favor_word_sanhua_idle01",
+      "text": "美丽的事物之所以美丽……正是因为它终究会消逝。",
+      "source": "zh/sanhua_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 10.5,
+      "event": "play_favor_word_sanhua_idle02",
+      "text": "对你的印象？你笑起来……很温暖。",
+      "source": "zh/sanhua_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 13,
+      "event": "play_favor_word_sanhua_idle03",
+      "text": "（语气词）",
+      "source": "zh/sanhua_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 10.5,
+      "event": "play_favor_word_sanhua_introduction",
+      "text": "令尹近卫，散华。若是要出发去危险的地方，请务必带上我，我会保护您的安全。",
+      "source": "zh/sanhua_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 7.5,
+      "event": "play_favor_word_sanhua_get_card",
+      "text": "别来无恙，漂泊者。这段时间，由我来担任您的护卫。",
+      "source": "zh/sanhua_get_card.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.091,
+      "event": "play_favor_word_sanhua_join_team_01",
+      "text": "请不要离我太远。",
+      "source": "zh/sanhua_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4,
+      "event": "play_favor_word_sanhua_join_team_02",
+      "text": "护卫的职责，放心交给我吧。",
+      "source": "zh/sanhua_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 3.5,
+      "event": "play_favor_word_sanhua_join_team_03",
+      "text": "我会为你斩断一切威胁。",
+      "source": "zh/sanhua_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 4,
+      "event": "play_favor_word_sanhua_rankup01",
+      "text": "灵魂的轮廓……更加清晰了。",
+      "source": "zh/sanhua_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 5.5,
+      "event": "play_favor_word_sanhua_rankup02",
+      "text": "练心于法，名之为精。",
+      "source": "zh/sanhua_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 5.5,
+      "event": "play_favor_word_sanhua_rankup03",
+      "text": "精心务达，名之为进。",
+      "source": "zh/sanhua_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 5.5,
+      "event": "play_favor_word_sanhua_rankup04",
+      "text": "如今，我有把握，此后绝不会让你被伤及分毫。",
+      "source": "zh/sanhua_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 21,
+      "event": "play_favor_word_sanhua_rankup05",
+      "text": "漂泊者，我曾受命于今令尹来到你的身边，今后，我也将一直伴你左右……与命令无关，这是我对你做出的，只属于你的承诺。",
+      "source": "zh/sanhua_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·爆裂.ogg",
+      "category": "战斗语音",
+      "title": "重击·爆裂",
+      "duration": 2.5,
+      "event": "play_favor_word_sanhua_heavyatk_burst",
+      "text": "六出尽灭！",
+      "source": "zh/sanhua_heavyatk_burst.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 2.5,
+      "event": "play_favor_word_sanhua_skill_01",
+      "text": "凛冰绽放。",
+      "source": "zh/sanhua_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 2,
+      "event": "play_favor_word_sanhua_skill_02",
+      "text": "蚀骨深寒。",
+      "source": "zh/sanhua_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.3,
+      "event": "play_favor_word_sanhua_skill_03",
+      "text": "重堕轮回吧！",
+      "source": "zh/sanhua_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 1.5,
+      "event": "play_favor_word_sanhua_burst_skill_01",
+      "text": "桎梏已破！",
+      "source": "zh/sanhua_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2,
+      "event": "play_favor_word_sanhua_burst_skill_02",
+      "text": "逝如朝霜！",
+      "source": "zh/sanhua_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 1.5,
+      "event": "play_favor_word_sanhua_burst_skill_03",
+      "text": "大红莲华！",
+      "source": "zh/sanhua_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/08 成功闪避.ogg",
+      "category": "战斗语音",
+      "title": "成功闪避",
+      "duration": 0.744,
+      "event": "play_favor_word_sanhua_evasion_success",
+      "text": "当心。",
+      "source": "zh/sanhua_evasion_success.ogg"
+    },
+    {
+      "file": "战斗语音/09 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 0.991,
+      "event": "play_favor_word_sanhua_behit_fly_01",
+      "text": "（语气词）",
+      "source": "zh/sanhua_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.5,
+      "event": "play_favor_word_sanhua_behit_fly_02",
+      "text": "退后。",
+      "source": "zh/sanhua_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 2.5,
+      "event": "play_favor_word_sanhua_behit_fly_03",
+      "text": "我的疏忽。",
+      "source": "zh/sanhua_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/12 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.5,
+      "event": "play_favor_word_sanhua_hp70",
+      "text": "无需挂碍。",
+      "source": "zh/sanhua_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/13 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.198,
+      "event": "play_favor_word_sanhua_hp50",
+      "text": "还能继续。",
+      "source": "zh/sanhua_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/14 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 4,
+      "event": "play_favor_word_sanhua_hp30",
+      "text": "我……不会退缩。",
+      "source": "zh/sanhua_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/15 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3,
+      "event": "play_favor_word_sanhua_die_01",
+      "text": "苦厄皆空……",
+      "source": "zh/sanhua_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 4.5,
+      "event": "play_favor_word_sanhua_die_02",
+      "text": "这就是我的因果……",
+      "source": "zh/sanhua_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/17 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3,
+      "event": "play_favor_word_sanhua_die_03",
+      "text": "没能保护好你……",
+      "source": "zh/sanhua_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/18 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.5,
+      "event": "play_favor_word_sanhua_hx_summon",
+      "text": "（语气词）",
+      "source": "zh/sanhua_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/19 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.626,
+      "event": "play_favor_word_sanhua_hx_change",
+      "text": "别有洞天。",
+      "source": "zh/sanhua_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/20 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.093,
+      "event": "play_favor_word_sanhua_qte",
+      "text": "到我身后。",
+      "source": "zh/sanhua_qte.ogg"
+    },
+    {
+      "file": "战斗语音/21 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.268,
+      "event": "play_favor_word_sanhua_enter_battle",
+      "text": "请务必小心。",
+      "source": "zh/sanhua_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/22 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.379,
+      "event": "play_favor_word_sanhua_fly",
+      "text": "不错的视野。",
+      "source": "zh/sanhua_fly.ogg"
+    },
+    {
+      "file": "战斗语音/23 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.302,
+      "event": "play_favor_word_sanhua_hook",
+      "text": "（语气词）",
+      "source": "zh/sanhua_hook.ogg"
+    },
+    {
+      "file": "战斗语音/24 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.596,
+      "event": "play_favor_word_sanhua_scan",
+      "text": "意外收获？",
+      "source": "zh/sanhua_scan.ogg"
+    },
+    {
+      "file": "战斗语音/25 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.469,
+      "event": "play_favor_word_sanhua_dash",
+      "text": "（语气词）",
+      "source": "zh/sanhua_dash.ogg"
+    },
+    {
+      "file": "战斗语音/26 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 1,
+      "event": "play_favor_word_sanhua_fast_run",
+      "text": "（语气词）",
+      "source": "zh/sanhua_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/27 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3,
+      "event": "play_favor_word_sanhua_chest_01",
+      "text": "嗯，不虚此行。",
+      "source": "zh/sanhua_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 3.5,
+      "event": "play_favor_word_sanhua_chest_02",
+      "text": "在你身旁，运气似乎也变好了。",
+      "source": "zh/sanhua_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/29 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 4,
+      "event": "play_favor_word_sanhua_chest_03",
+      "text": "你会喜欢这些吧？那么你收着就好。",
+      "source": "zh/sanhua_chest_03.ogg"
+    }
+  ]
+}

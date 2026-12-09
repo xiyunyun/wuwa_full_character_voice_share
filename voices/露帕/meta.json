@@ -1,0 +1,644 @@
+{
+  "id": "lupa",
+  "name": "露帕",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "604e12e3b5cd",
+  "updatedAt": "2026-12-09T07:52:01.342Z",
+  "counts": {
+    "daily": 31,
+    "battle": 39
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 21.185,
+      "event": "play_favor_word_lupa_sys_toplayer01",
+      "text": "哎……没想到只是和搭档一起逛了一会儿，就又被那些记者拍了。不，不止是因为我，搭档你也夺冠了，受欢迎和被好奇的程度当然不会低~我明天去处理吧，你应该不希望这种杂志内容到处流传。开心的事，我们自己记得就好啦！",
+      "source": "zh/lupa_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 24.175,
+      "event": "play_favor_word_lupa_sys_toplayer02",
+      "text": "和你比试的时候，我总会想起小时候的事。没有观众，没有喝彩，也没有荣誉，只有几个孩子们在拿着纸壳做的“武器”互相打斗。孩子们不会想那么多，赢了也雀跃地拥抱，输了也雀跃地拥抱……无论胜败，都特别开心。搭档，我现在也能和你抱一下吗？",
+      "source": "zh/lupa_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 31.376,
+      "event": "play_favor_word_lupa_sys_toplayer03",
+      "text": "搭档想试试看的话，当然没问题！喏，给你，梳子。都是助理买的啦，说是保养尾巴就需要这么多种种类。唔……搭档的手艺好好啊，好舒服……真厉害，就连我自己梳起来都没这么……哈啊……这么想睡觉……",
+      "source": "zh/lupa_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 27.672,
+      "event": "play_favor_word_lupa_sys_toplayer04",
+      "text": "与你分别，独自一人行动时，我其实有些忐忑。希望从卡提希娅的手中传递到你的手中，你又把它托付给了我，这是一次我必须赢得的胜利。我不畏惧失败，不能坦然接受失败的人，也无法和胜利相拥。但……我可是你选择的「主角」，怎么能让你失望？",
+      "source": "zh/lupa_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 41.602,
+      "event": "play_favor_word_lupa_sys_toplayer05",
+      "text": "我得到过许多荣誉，但和你一起拿到的这枚冠军赛奖章，是我最珍惜的。我喜欢这座城市。七丘的人，七丘的风景，七丘的土地……它的荣光和骄傲，它的肮脏和失落，我都爱着。我想你不会一直留在七丘，这段短暂的经历也只是你人生的一小部分。但对我而言，它会像是火般燃烧，无论未来是否有黑暗落下，这段回忆都会一直照亮我。",
+      "source": "zh/lupa_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 露帕的喜好.ogg",
+      "category": "日常语音",
+      "title": "露帕的喜好",
+      "duration": 11.06,
+      "event": "play_favor_word_lupa_sys_taste",
+      "text": "在赛场训练结束后，去七丘的浴场泡一会儿。温暖的水流对舒缓疲劳很有效，搭档下次也试试看吧？",
+      "source": "zh/lupa_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 露帕的烦恼.ogg",
+      "category": "日常语音",
+      "title": "露帕的烦恼",
+      "duration": 7.395,
+      "event": "play_favor_word_lupa_sys_worry",
+      "text": "每到冬日，尾巴总是容易起静电……打理起来可麻烦啦……",
+      "source": "zh/lupa_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 12.083,
+      "event": "play_favor_word_lupa_sys_foodlike",
+      "text": "用新鲜的肉烹饪出的沙丁布卡~我是比较老派的七丘口味，这道菜可以添加适量的辣椒，但不要学拉古那人加奇怪的酸味酱啊！",
+      "source": "zh/lupa_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 11.374,
+      "event": "play_favor_word_lupa_sys_foodhate",
+      "text": "“乌斯”——啊，就是指没有人类把控，完全由声骸烹制的饭菜啦。我总觉得“乌斯”的味道都很淡……是七丘的声骸不喜欢调味料吗？",
+      "source": "zh/lupa_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 29.696,
+      "event": "play_favor_word_lupa_sys_dream",
+      "text": "我只想享受赛场上竞技的快乐，无关胜负。聆听自己的心跳在刺出武器时怦然搏动，因兴奋而脸颊发烫，为人们的呐喊和喝彩而雀跃……简单、纯粹，不需要更多的修饰和赠品。为了得到这快乐，去经营去付出去忍耐，都无所谓！哈哈，当然，想要一生都坚持下去并不容易——但我怎么会认输？绝不。",
+      "source": "zh/lupa_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 33.443,
+      "event": "play_favor_word_lupa_sys_story_obj",
+      "text": "尤利娅女士赠给我的这柄枪……是啊，它是我最初进入七丘赛场上的武器。那时我只是个“似乎有些天赋”的孩子，是她在人群中发掘了我，将我推向了灯光下——其后数年，我因此无视了那些条款夸张的合同，也有意忽视她想利用我得到什么。我曾以为她的骄傲会遏制她的欲望，让她不至于完全坠向暗面……",
+      "source": "zh/lupa_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 35.004,
+      "event": "play_favor_word_lupa_sys_story_exp",
+      "text": "那段不断徘徊，无法从空城中离开的经历，如今已经在我的记忆里变得有些模糊。城墙爬满潮蚀，怪物在街巷中游荡，所有人都消失踪迹，我从未见过七丘如此狼狈不堪的样子。哪怕只是看着，都让我痛苦。所以我想，我还能撑下去，我还要继续尝试……尝试拯救它的方法，无论尝试多少次都行……",
+      "source": "zh/lupa_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于卡提希娅.ogg",
+      "category": "日常语音",
+      "title": "关于卡提希娅",
+      "duration": 28.833,
+      "event": "play_favor_word_lupa_sys_about_katixiya",
+      "text": "那座空城中，卡提希娅在我最痛苦昏沉时朝我伸出了援手。她最初说话还有点紧绷，大概是因为之前很久没和人长谈过，但我逐渐发现，我这位旅伴是位性子相当活泼随性的人。对她这样的人而言，被长年困在某处应该很难受吧……漫长的旅途已经结束了，希望我的朋友能好好享受这一刻的宁静。",
+      "source": "zh/lupa_sys_about_katixiya.ogg"
+    },
+    {
+      "file": "日常语音/14 关于奥古斯塔.ogg",
+      "category": "日常语音",
+      "title": "关于奥古斯塔",
+      "duration": 20.775,
+      "event": "play_favor_word_lupa_sys_about_aogusita",
+      "text": "观看总督以前的角斗录像时，我总会想，当年她究竟是为了政治上的考量，还是为了证明自己才踏上角斗场呢？但无论出于什么理由，奥古斯塔的上任对七丘是件好事。想要改变一些事，最初的行动总是最艰难的，我因此尊敬她。",
+      "source": "zh/lupa_sys_about_aogusita.ogg"
+    },
+    {
+      "file": "日常语音/15 关于尤诺.ogg",
+      "category": "日常语音",
+      "title": "关于尤诺",
+      "duration": 15.829,
+      "event": "play_favor_word_lupa_sys_about_younuo_b",
+      "text": "似乎是个很活泼、很轻灵的人……有一次，我看到她从高墙上方的窄窄的砖石上跑过去，像只猫一样跃上了雕像……虽然不知道是谁在追着她跑，但我和墙下的其他人一起喝彩了！",
+      "source": "zh/lupa_sys_about_younuo_b.ogg"
+    },
+    {
+      "file": "日常语音/16 关于布兰特.ogg",
+      "category": "日常语音",
+      "title": "关于布兰特",
+      "duration": 12.324,
+      "event": "play_favor_word_lupa_sys_about_bulante",
+      "text": "缥浪队的角斗士大多来自愚人剧团，有次我去崖港，就看到那个船长从甲板上跳下来和他们抱成一团。他们说着话，没一会儿就开始唱起歌来了……！",
+      "source": "zh/lupa_sys_about_bulante.ogg"
+    },
+    {
+      "file": "日常语音/17 关于蜜芽.ogg",
+      "category": "日常语音",
+      "title": "关于蜜芽",
+      "duration": 38.098,
+      "event": "play_favor_word_lupa_sys_about_miya",
+      "text": "最初接触蜜芽选手的录像时，我只是欣赏她的纯粹。那段时期我自己的队伍也出了些问题，队友们纷纷指责我无法理解那些被抛下的人的痛苦。尽管大部分时候我不会去在意，但那些悲哀的声音越来越多。强与弱，胜与败……我不禁怀疑，我的坚持是否只因为幸运？……但蜜芽选手已经用她的一生向我揭示了答案：胜利，就是竭尽全力。",
+      "source": "zh/lupa_sys_about_miya.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 40.684,
+      "event": "play_favor_word_lupa_sys_birthcele",
+      "text": "生日快乐，搭档！哈哈哈，吓到你了吧？我怎么会忘记今天呢，当然早就在列奥尼达酒店准备好了庆祝的一切——无论你何时回到七丘，我总是会在这里等你。来，看窗外！这是为你升起的烟花。因为常年举办赛事，七丘人可相当擅长制造庆贺的仪式感~让我们用这杯小麦果汁作为开始吧！……不行？真的吗？……好吧，那就——闭上眼，先许愿吧。",
+      "source": "zh/lupa_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 16.869,
+      "event": "play_favor_word_lupa_idle_idle01",
+      "text": "哦？你来了！",
+      "source": "zh/lupa_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 19.927,
+      "event": "play_favor_word_lupa_idle_idle02",
+      "text": "之前那场角斗，前期我有个破绽，只是对手没察觉。他逐渐丧失优势……嗯，就是从这里开始慌乱起来，直到……被一击出局！",
+      "source": "zh/lupa_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 14.624,
+      "event": "play_favor_word_lupa_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/lupa_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 6.818,
+      "event": "play_favor_word_lupa_sys_introduction",
+      "text": "露帕，七丘的角斗士。别在意那些目光，搭档——让我们尽情享受胜利吧！",
+      "source": "zh/lupa_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 3.538,
+      "event": "play_favor_word_lupa_sys_gacha",
+      "text": "呵，新赛事要开始了？",
+      "source": "zh/lupa_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.902,
+      "event": "play_favor_word_lupa_sys_jointeam_01",
+      "text": "搭档，你在呼唤我吗？",
+      "source": "zh/lupa_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 1.43,
+      "event": "play_favor_word_lupa_sys_jointeam_02",
+      "text": "开始追踪猎物！",
+      "source": "zh/lupa_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.646,
+      "event": "play_favor_word_lupa_sys_jointeam_03",
+      "text": "我将奔赴你在的战场。",
+      "source": "zh/lupa_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 2.62,
+      "event": "play_favor_word_lupa_sys_rankup01",
+      "text": "我们之间的配合更默契了。",
+      "source": "zh/lupa_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 4.334,
+      "event": "play_favor_word_lupa_sys_rankup02",
+      "text": "太棒啦！这次特训的过程，我会录下来仔细品味的。",
+      "source": "zh/lupa_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 8.792,
+      "event": "play_favor_word_lupa_sys_rankup03",
+      "text": "我的表情看起来太兴奋了？……但这是事实，现在的我，就是这么想继续和你比试下去……",
+      "source": "zh/lupa_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 7.752,
+      "event": "play_favor_word_lupa_sys_rankup04",
+      "text": "不够，还不够……再来一次吧，搭档！我还想再和你赛一场！",
+      "source": "zh/lupa_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 14.551,
+      "event": "play_favor_word_lupa_sys_rankup05",
+      "text": "在一个又一个战场中前进时，你是否也会感到疲惫？我希望自己能够更成熟强大，不断前进。成为你可以交托后背的对象，成为你……最为信赖的搭档。",
+      "source": "zh/lupa_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.966,
+      "event": "play_favor_word_lupa_atk_heavyatk01_sp_01",
+      "text": "血战将启！",
+      "source": "zh/lupa_atk_heavyatk01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.821,
+      "event": "play_favor_word_lupa_atk_heavyatk01_sp_02",
+      "text": "一决胜负！",
+      "source": "zh/lupa_atk_heavyatk01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.949,
+      "event": "play_favor_word_lupa_atk_heavyatk01_sp_03",
+      "text": "角斗开始！",
+      "source": "zh/lupa_atk_heavyatk01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.819,
+      "event": "play_favor_word_lupa_skill_skill01_01",
+      "text": "咬住你了。",
+      "source": "zh/lupa_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.07,
+      "event": "play_favor_word_lupa_skill_skill01_02",
+      "text": "先解决你。",
+      "source": "zh/lupa_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.993,
+      "event": "play_favor_word_lupa_skill_skill01_03",
+      "text": "别怯战呀？",
+      "source": "zh/lupa_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 3.538,
+      "event": "play_favor_word_lupa_skill_skill02_01",
+      "text": "乏味的演出。",
+      "source": "zh/lupa_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.072,
+      "event": "play_favor_word_lupa_skill_skill02_02",
+      "text": "你已在畏惧。",
+      "source": "zh/lupa_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.226,
+      "event": "play_favor_word_lupa_skill_skill02_03",
+      "text": "这就结束了？",
+      "source": "zh/lupa_skill_skill02_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·七.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·七",
+      "duration": 0.929,
+      "event": "play_favor_word_lupa_skill_skill01_pro_01",
+      "text": "击破黑夜。",
+      "source": "zh/lupa_skill_skill01_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·八.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·八",
+      "duration": 1.052,
+      "event": "play_favor_word_lupa_skill_skill01_pro_02",
+      "text": "噬杀恶徒。",
+      "source": "zh/lupa_skill_skill01_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·九.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·九",
+      "duration": 0.993,
+      "event": "play_favor_word_lupa_skill_skill01_pro_03",
+      "text": "驱逐浊流。",
+      "source": "zh/lupa_skill_skill01_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·十.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十",
+      "duration": 2.437,
+      "event": "play_favor_word_lupa_skill_skill02_pro_01",
+      "text": "盛光，汇聚台上。",
+      "source": "zh/lupa_skill_skill02_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·十一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十一",
+      "duration": 2.023,
+      "event": "play_favor_word_lupa_skill_skill02_pro_02",
+      "text": "荣耀，披戴在身。",
+      "source": "zh/lupa_skill_skill02_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·十二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十二",
+      "duration": 2.366,
+      "event": "play_favor_word_lupa_skill_skill02_pro_03",
+      "text": "期冀，呼嚎同行。",
+      "source": "zh/lupa_skill_skill02_pro_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·十三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十三",
+      "duration": 1,
+      "event": "play_favor_word_lupa_skill_skill01_sp_01",
+      "text": "配合默契！",
+      "source": "zh/lupa_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·十四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十四",
+      "duration": 1.017,
+      "event": "play_favor_word_lupa_skill_skill01_sp_02",
+      "text": "援护精彩！",
+      "source": "zh/lupa_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·十五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·十五",
+      "duration": 0.8,
+      "event": "play_favor_word_lupa_skill_skill01_sp_03",
+      "text": "并肩一击！",
+      "source": "zh/lupa_skill_skill01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.364,
+      "event": "play_favor_word_lupa_burst_burst01_01",
+      "text": "凯歌，置于枪尖！",
+      "source": "zh/lupa_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.845,
+      "event": "play_favor_word_lupa_burst_burst01_02",
+      "text": "厮杀，此刻开幕！",
+      "source": "zh/lupa_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.157,
+      "event": "play_favor_word_lupa_burst_burst01_03",
+      "text": "共我，角逐胜果！",
+      "source": "zh/lupa_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.126,
+      "event": "play_favor_word_lupa_skill_qte_01",
+      "text": "为我喝彩！",
+      "source": "zh/lupa_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1.194,
+      "event": "play_favor_word_lupa_skill_qte_02",
+      "text": "向我欢呼！",
+      "source": "zh/lupa_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.225,
+      "event": "play_favor_word_lupa_com_behitfly_01",
+      "text": "再来！",
+      "source": "zh/lupa_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.602,
+      "event": "play_favor_word_lupa_com_behitfly_02",
+      "text": "无聊的招式。",
+      "source": "zh/lupa_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.51,
+      "event": "play_favor_word_lupa_com_hpdown01",
+      "text": "呵，攻势凶猛啊。",
+      "source": "zh/lupa_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/27 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.529,
+      "event": "play_favor_word_lupa_com_hpdown02",
+      "text": "现在是后半赛程！",
+      "source": "zh/lupa_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.063,
+      "event": "play_favor_word_lupa_com_hpdown03",
+      "text": "耻辱……！",
+      "source": "zh/lupa_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/29 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.996,
+      "event": "play_favor_word_lupa_com_die_01",
+      "text": "战士，应有尊严地迎接死。",
+      "source": "zh/lupa_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.7,
+      "event": "play_favor_word_lupa_com_die_02",
+      "text": "血叶荚蒾的香气……",
+      "source": "zh/lupa_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.989,
+      "event": "play_favor_word_lupa_com_die_03",
+      "text": "我也将归于荣耀之间么？",
+      "source": "zh/lupa_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/32 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.518,
+      "event": "play_favor_word_lupa_skill_hxsummon",
+      "text": "跟我来！",
+      "source": "zh/lupa_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/33 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.848,
+      "event": "play_favor_word_lupa_skill_hxchange",
+      "text": "新打法。",
+      "source": "zh/lupa_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/34 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.755,
+      "event": "play_favor_word_lupa_com_engage",
+      "text": "听，猎物正屏息匍匐。",
+      "source": "zh/lupa_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/35 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.041,
+      "event": "play_favor_word_lupa_com_fly_01",
+      "text": "荒野的风！",
+      "source": "zh/lupa_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/36 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.173,
+      "event": "play_favor_word_lupa_com_scan",
+      "text": "躲在那边？",
+      "source": "zh/lupa_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/37 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.846,
+      "event": "play_favor_word_lupa_com_openbox_01",
+      "text": "猎物到手！",
+      "source": "zh/lupa_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/38 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.699,
+      "event": "play_favor_word_lupa_com_openbox_02",
+      "text": "哈，不错的收获。",
+      "source": "zh/lupa_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.095,
+      "event": "play_favor_word_lupa_com_openbox_03",
+      "text": "你先挑喜欢的~",
+      "source": "zh/lupa_com_openbox_03.ogg"
+    }
+  ]
+}

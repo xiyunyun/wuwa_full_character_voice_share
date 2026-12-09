@@ -1,0 +1,626 @@
+{
+  "id": "qianxia",
+  "name": "千咲",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "fb6e3246142b",
+  "updatedAt": "2026-12-09T07:52:03.755Z",
+  "counts": {
+    "daily": 30,
+    "battle": 38
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 30.541,
+      "event": "play_favor_word_qianxiao_sys_toplayer01",
+      "text": "这把镀镍剪刀的重量大约是152克，最大开合角度大概是60度，正好能剪断一层厚呢料，外加藏在缝隙里的羊毛夹棉——这种数字，我在年少时就可以通过目视脱口而出。但在那股奇异而令人恐惧的力量降临在我身上以后，我才真正能够通过这双眼睛，看到方寸之间，更为广袤的世界。",
+      "source": "zh/qianxiao_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 29.197,
+      "event": "play_favor_word_qianxiao_sys_toplayer02",
+      "text": "小时候，我总喜欢坐在老家房子的侧缘，听着蝉鸣，将手中的彩纸剪成金鱼和星花的形状。母亲会在一旁缝制浴衣，电风扇吱呀吱呀地转着，电视里放着慢悠悠的午间剧……现在想想，那样的夏天可以称之为奢侈了吧。",
+      "source": "zh/qianxiao_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 40.401,
+      "event": "play_favor_word_qianxiao_sys_toplayer03",
+      "text": "在穗波市，夏日永远不会结束。但这里没有蝉鸣，没有傍晚时分的风铃声，只有循环往复的悲鸣……有时候，我会在荒废的便利店里找一盒旧时的星花糖，身在这个索诺拉中的生物本不应感觉到饥饿，我却仍能从那甜得发腻的味道里记起在老家祭典上买下的糖果……抱歉，说这些可能没什么意义。",
+      "source": "zh/qianxiao_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 48.824,
+      "event": "play_favor_word_qianxiao_sys_toplayer04",
+      "text": "我……不太能记住别人的脸。小时候，身边的人总说我太注重细节了，而自从人脸在我眼前真正变为一片模糊的空白之后，我反而开始依赖这种能力。因为存在于这个索诺拉中的人……“逝去”只是暂时的，过一段时间，他们又会若无其事地出现在同样的地方。所以，我记住了对街老板衣袖上的油渍，便利店员头上的发卡形状，这样，即便他们的面孔模糊不清，我也能认出他们。",
+      "source": "zh/qianxiao_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 73.928,
+      "event": "play_favor_word_qianxiao_sys_toplayer05",
+      "text": "从很小开始，我就被贴上了“优等生”的标签。成绩稳定，出勤良好，笔记字迹整齐，作业永远提前交，课本不会有一页折角。对大多数人来说，这些就足够了。\n……其实也没什么不好。我知道这样的自己，比起被理解，更适合被信任。所以，我才会将这些在你面前宣之于口。\n因为你不是“看见我做得好”才靠近的，也不是“觉得我很稳妥”才待在我身边的。\n我们曾一起站在这座城市即将崩塌的边缘，一次又一次。就像你说的，我们是伙伴——我相信你，是当然的事情。",
+      "source": "zh/qianxiao_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 千咲的喜好.ogg",
+      "category": "日常语音",
+      "title": "千咲的喜好",
+      "duration": 10.972,
+      "event": "play_favor_word_qianxiao_sys_taste",
+      "text": "手工，剪裁，还有一些……计算。嗯，其实我还称得上擅长这些。",
+      "source": "zh/qianxiao_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 千咲的烦恼.ogg",
+      "category": "日常语音",
+      "title": "千咲的烦恼",
+      "duration": 16.97,
+      "event": "play_favor_word_qianxiao_sys_worry",
+      "text": "大概是表情太淡了吧，很多人总说我“难以接近”。其实我并不讨厌谁，只是不知道……应该怎么自然地靠近而已。",
+      "source": "zh/qianxiao_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 37.652,
+      "event": "play_favor_word_qianxiao_sys_foodlike",
+      "text": "巧克力棒……是以前同班同学塞给我的，说什么“总板着脸也会血糖低”，我不太理解的缘由。但吃了一根之后……就偶尔，会备着几盒。\n它确实在临时补能时表现得还算高效，能让大脑维持一段时间的清醒。主要是为了这个。\n……不过巧克力口味比草莓好吃，这点我倒是可以承认。",
+      "source": "zh/qianxiao_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 22.83,
+      "event": "play_favor_word_qianxiao_sys_foodhate",
+      "text": "辣的东西。在黑海岸时尝过了一些瑝珑菜，它们……很特别，我第一次为自己无法吃辣而生出懊恼。\n不过这种事，或许也能依靠锻炼而改变？我会多尝试的。",
+      "source": "zh/qianxiao_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 14.835,
+      "event": "play_favor_word_qianxiao_sys_dream",
+      "text": "……并没有什么很伟大的想法。我只是觉得，既然能看到，就不能假装看不到。如果我的能力能帮上一点忙，那就继续用下去。",
+      "source": "zh/qianxiao_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 30.922,
+      "event": "play_favor_word_qianxiao_sys_storyobj",
+      "text": "随身携带的小剪刀，是母亲送的礼物，据说陪伴她度过了身为裁缝的整个生涯，后来也跟随我剪开了穿在入学典礼那天的新制服，尺寸不太贴合，是我亲手改的。它像父母缝在我身上的某种隐形线，虽然不言语，却一直牵着我向前。",
+      "source": "zh/qianxiao_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 23.491,
+      "event": "play_favor_word_qianxiao_sys_storyexp",
+      "text": "在被戴上颈环的那天，家乡时隔多日下了一场大雨。我隔着玻璃看铅云翻滚暴雨倾盆，心里却奇异地收获了平静——共鸣力已经被束缚。我对自己说，你不会再被人讨厌了。",
+      "source": "zh/qianxiao_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于澄夏.ogg",
+      "category": "日常语音",
+      "title": "关于澄夏",
+      "duration": 36.515,
+      "event": "play_favor_word_qianxiao_sys_about_chengxia",
+      "text": "澄夏是第一个触及索诺拉背后“重置规律”的人。我们曾在据点中通宵计算数据，我靠咖啡维系大脑的运转，她却自始至终都能保持良好……甚至称得上“亢奋”的状态。我知道她对藏匿于这座城市背后的悲鸣真相抱有极大好奇，这或许是她身为研究人员的天性。就像她说的，最危险的方程，总要有人去求导。",
+      "source": "zh/qianxiao_sys_about_chengxia.ogg"
+    },
+    {
+      "file": "日常语音/14 关于波仔.ogg",
+      "category": "日常语音",
+      "title": "关于波仔",
+      "duration": 44.25,
+      "event": "play_favor_word_qianxiao_sys_about_bozai",
+      "text": "满载着爱意诞生、一贯善良可靠的「穗波守护神」——啊，它往往这样自我介绍。和波仔共处的时间，总会让人不自觉地放松下来。它会在我注意不到的角落悄悄跟上，用毛茸茸的身体蹭蹭我，问我今天需不需要来一杯咖啡。\n我能感受到它随和外表后掩匿的更巨大、更深刻的东西……或许，就是它想要回馈给那些人们的“爱”吧。",
+      "source": "zh/qianxiao_sys_about_bozai.ogg"
+    },
+    {
+      "file": "日常语音/15 关于卜灵.ogg",
+      "category": "日常语音",
+      "title": "关于卜灵",
+      "duration": 23.405,
+      "event": "play_favor_word_qianxiao_sys_about_buling",
+      "text": "很有意思的……道士。我记得，她是来自瑝珑梦州？经常听她说那些有趣的方言，向我介绍她随身携带的奇珍异宝，甚至承诺两件八折。或许……我可以买来看看。",
+      "source": "zh/qianxiao_sys_about_buling.ogg"
+    },
+    {
+      "file": "日常语音/16 关于守岸人.ogg",
+      "category": "日常语音",
+      "title": "关于守岸人",
+      "duration": 32.991,
+      "event": "play_favor_word_qianxiao_sys_about_shouanren",
+      "text": "在黑海岸休养期间，守岸人帮了我许多。初来乍到时我并不习惯，但最终，在黑海岸感受到了许多善意。守岸人曾带我去新枝地的海边看过星空，如此浩瀚，我想大概也曾有无数个夜晚，澄夏就在这片星空下，远望属于她的未来。",
+      "source": "zh/qianxiao_sys_about_shouanren.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 42.045,
+      "event": "play_favor_word_qianxiao_sys_birthcele",
+      "text": "生日啊……不只是纪念出生，也是确认你依然在这里的日子。对我来说，那已经足够重要了。\n所以……请继续健康、冷静、擅长解决问题、始终让人安心。愿你永远能度过顺心顺遂的每一日，愿永远能有人并肩与你同行。\n——这已经是我能想到的，最精炼且实用的祝福内容了。",
+      "source": "zh/qianxiao_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 23.985,
+      "event": "play_favor_word_qianxiao_idle_idle01",
+      "text": "唔……不对。是这个。",
+      "source": "zh/qianxiao_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 18.421,
+      "event": "play_favor_word_qianxiao_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/qianxiao_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 17.367,
+      "event": "play_favor_word_qianxiao_idle_idle03",
+      "text": "……去吧。",
+      "source": "zh/qianxiao_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 12.118,
+      "event": "play_favor_word_qianxiao_sys_introduction",
+      "text": "朽叶千咲，星炬工学学部，战术开发学科群，共鸣能力偏向结构解析……抱歉，好像还不是这么正式的氛围。",
+      "source": "zh/qianxiao_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 14.225,
+      "event": "play_favor_word_qianxiao_sys_gacha",
+      "text": "我会……切开这个死局。",
+      "source": "zh/qianxiao_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.53,
+      "event": "play_favor_word_qianxiao_sys_jointeam_01",
+      "text": "即刻，绞碎。",
+      "source": "zh/qianxiao_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 0.979,
+      "event": "play_favor_word_qianxiao_sys_jointeam_02",
+      "text": "裁剪开始。",
+      "source": "zh/qianxiao_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.023,
+      "event": "play_favor_word_qianxiao_sys_jointeam_03",
+      "text": "再并肩一次吧。",
+      "source": "zh/qianxiao_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 2.88,
+      "event": "play_favor_word_qianxiao_sys_rankup01",
+      "text": "……弦线，又清晰了一些。",
+      "source": "zh/qianxiao_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 5.532,
+      "event": "play_favor_word_qianxiao_sys_rankup02",
+      "text": "结构更复杂了，但也——能辨识得更为明晰。",
+      "source": "zh/qianxiao_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 5.501,
+      "event": "play_favor_word_qianxiao_sys_rankup03",
+      "text": "共鸣力还在拓展……没关系，我能控制。",
+      "source": "zh/qianxiao_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 11.075,
+      "event": "play_favor_word_qianxiao_sys_rankup04",
+      "text": "这并非偶然，也不是什么巧合所致。死局已出现裂口，这次……仍然并肩而战吧。",
+      "source": "zh/qianxiao_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 5.264,
+      "event": "play_favor_word_qianxiao_sys_rankup05",
+      "text": "无论通往何处，这一战，我会全力以赴。",
+      "source": "zh/qianxiao_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 1.394,
+      "event": "play_favor_word_qianxiao_atk_atk01_pro_01",
+      "text": "刹那，厘尽。",
+      "source": "zh/qianxiao_atk_atk01_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 1.383,
+      "event": "play_favor_word_qianxiao_atk_atk01_pro_02",
+      "text": "须臾，斩切！",
+      "source": "zh/qianxiao_atk_atk01_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 0.542,
+      "event": "play_favor_word_qianxiao_atk_atk03_pro_01",
+      "text": "裁除！",
+      "source": "zh/qianxiao_atk_atk03_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 普攻·四.ogg",
+      "category": "战斗语音",
+      "title": "普攻·四",
+      "duration": 0.504,
+      "event": "play_favor_word_qianxiao_atk_atk03_pro_02",
+      "text": "绞碎！",
+      "source": "zh/qianxiao_atk_atk03_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/05 普攻·五.ogg",
+      "category": "战斗语音",
+      "title": "普攻·五",
+      "duration": 0.402,
+      "event": "play_favor_word_qianxiao_atk_atk04_sp_01",
+      "text": "崩陨！",
+      "source": "zh/qianxiao_atk_atk04_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 普攻·六.ogg",
+      "category": "战斗语音",
+      "title": "普攻·六",
+      "duration": 0.76,
+      "event": "play_favor_word_qianxiao_atk_atk04_sp_02",
+      "text": "崩断万线。",
+      "source": "zh/qianxiao_atk_atk04_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/07 普攻·七.ogg",
+      "category": "战斗语音",
+      "title": "普攻·七",
+      "duration": 0.855,
+      "event": "play_favor_word_qianxiao_atk_atk04_sp_03",
+      "text": "命理断尽！",
+      "source": "zh/qianxiao_atk_atk04_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/08 普攻·八.ogg",
+      "category": "战斗语音",
+      "title": "普攻·八",
+      "duration": 0.757,
+      "event": "play_favor_word_qianxiao_skill_skill03_01",
+      "text": "线理收束。",
+      "source": "zh/qianxiao_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.487,
+      "event": "play_favor_word_qianxiao_atk_heavyatk01_01",
+      "text": "结断！",
+      "source": "zh/qianxiao_atk_heavyatk01_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.673,
+      "event": "play_favor_word_qianxiao_atk_heavyatk01_03",
+      "text": "误差回正。",
+      "source": "zh/qianxiao_atk_heavyatk01_03.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.969,
+      "event": "play_favor_word_qianxiao_skill_skill01_01",
+      "text": "死点已现。",
+      "source": "zh/qianxiao_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.839,
+      "event": "play_favor_word_qianxiao_skill_skill01_02",
+      "text": "解弦之眼！",
+      "source": "zh/qianxiao_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.852,
+      "event": "play_favor_word_qianxiao_skill_skill01_03",
+      "text": "纷裂尽显。",
+      "source": "zh/qianxiao_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.95,
+      "event": "play_favor_word_qianxiao_atk_heavyatk01_pro_01",
+      "text": "由此分裁！",
+      "source": "zh/qianxiao_atk_heavyatk01_pro_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 0.867,
+      "event": "play_favor_word_qianxiao_atk_heavyatk01_pro_02",
+      "text": "一并崩解。",
+      "source": "zh/qianxiao_atk_heavyatk01_pro_02.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.282,
+      "event": "play_favor_word_qianxiao_burst_burst01_01",
+      "text": "生灭，已定。",
+      "source": "zh/qianxiao_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.258,
+      "event": "play_favor_word_qianxiao_burst_burst01_02",
+      "text": "虚无，勘破！",
+      "source": "zh/qianxiao_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.434,
+      "event": "play_favor_word_qianxiao_burst_burst01_03",
+      "text": "即刻…送往末路。",
+      "source": "zh/qianxiao_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.021,
+      "event": "play_favor_word_qianxiao_skill_qte_01",
+      "text": "死弦已响。",
+      "source": "zh/qianxiao_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 0.648,
+      "event": "play_favor_word_qianxiao_skill_qte_02",
+      "text": "跃现！",
+      "source": "zh/qianxiao_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣回路·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·一",
+      "duration": 0.734,
+      "event": "play_favor_word_qianxiao_skill_skill04_01",
+      "text": "崩点锁定。",
+      "source": "zh/qianxiao_skill_skill04_01.ogg"
+    },
+    {
+      "file": "战斗语音/22 共鸣回路·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣回路·二",
+      "duration": 0.678,
+      "event": "play_favor_word_qianxiao_skill_skill04_02",
+      "text": "破绽标定。",
+      "source": "zh/qianxiao_skill_skill04_02.ogg"
+    },
+    {
+      "file": "战斗语音/23 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.673,
+      "event": "play_favor_word_qianxiao_com_behit_01",
+      "text": "……切口不深。",
+      "source": "zh/qianxiao_com_behit_01.ogg"
+    },
+    {
+      "file": "战斗语音/24 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.658,
+      "event": "play_favor_word_qianxiao_com_behitfly_01",
+      "text": "……计算失误。",
+      "source": "zh/qianxiao_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.581,
+      "event": "play_favor_word_qianxiao_com_hpdown01",
+      "text": "结构未乱。继续。",
+      "source": "zh/qianxiao_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/26 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.22,
+      "event": "play_favor_word_qianxiao_com_hpdown02",
+      "text": "弦断之前……还来得及。",
+      "source": "zh/qianxiao_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/27 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.339,
+      "event": "play_favor_word_qianxiao_com_hpdown03",
+      "text": "……疼。",
+      "source": "zh/qianxiao_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/28 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.651,
+      "event": "play_favor_word_qianxiao_com_die_01",
+      "text": "回不……去了。",
+      "source": "zh/qianxiao_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.893,
+      "event": "play_favor_word_qianxiao_com_die_02",
+      "text": "……到此为止吗。",
+      "source": "zh/qianxiao_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 4.062,
+      "event": "play_favor_word_qianxiao_com_die_03",
+      "text": "原来……这就是终点。",
+      "source": "zh/qianxiao_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/31 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.894,
+      "event": "play_favor_word_qianxiao_com_hxsummon",
+      "text": "霎那隐现。",
+      "source": "zh/qianxiao_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/32 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.694,
+      "event": "play_favor_word_qianxiao_com_hxchange",
+      "text": "瞬息之变。",
+      "source": "zh/qianxiao_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/33 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.502,
+      "event": "play_favor_word_qianxiao_com_engage",
+      "text": "…碍事。",
+      "source": "zh/qianxiao_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/34 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.776,
+      "event": "play_favor_word_qianxiao_com_fly_01",
+      "text": "轨迹准确。",
+      "source": "zh/qianxiao_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/35 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.98,
+      "event": "play_favor_word_qianxiao_com_scan",
+      "text": "结构……清晰可辨。",
+      "source": "zh/qianxiao_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/36 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 2.059,
+      "event": "play_favor_word_qianxiao_com_openbox_01",
+      "text": "嗯，得物尽其用。",
+      "source": "zh/qianxiao_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.18,
+      "event": "play_favor_word_qianxiao_com_openbox_02",
+      "text": "值回一点麻烦了。",
+      "source": "zh/qianxiao_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/38 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 4.754,
+      "event": "play_favor_word_qianxiao_com_openbox_03",
+      "text": "新的储备物资……能管几天用。",
+      "source": "zh/qianxiao_com_openbox_03.ogg"
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "id": "feibi",
+  "name": "菲比",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "ec87b63ef43a",
+  "updatedAt": "2026-12-09T07:52:03.612Z",
+  "counts": {
+    "daily": 30,
+    "battle": 30
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 18.352,
+      "event": "play_favor_word_feibi_sys_toplayer01",
+      "text": "嘘……你们怎么也在这里呀？啊，{PlayerName}，很抱歉，我是不是打扰到了你的休息？我只是路过想来看看你，没想到这些小家伙们也一起跟过来了……",
+      "source": "zh/feibi_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 19.346,
+      "event": "play_favor_word_feibi_sys_toplayer02",
+      "text": "{PlayerName}和阿布是怎么认识的呢？抱歉……我并不是想要窥探你的过去，只是觉得……你们彼此形影不离，互相信任，互相关怀，真的很好，就像……家人一样。",
+      "source": "zh/feibi_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 35.332,
+      "event": "play_favor_word_feibi_sys_toplayer03",
+      "text": "我明白，神职人员不应对声骸抱有「情感」，可它们是我重要的朋友，这一点永远不会改变。所以，我会在不舍弃这份牵绊的同时，认真履行作为教士的职责，这是岁主的考验，也是属于我的修习……其实，每次见到它们时我都想紧紧抱住它们……不行不行不行，一定要忍耐……",
+      "source": "zh/feibi_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 23.233,
+      "event": "play_favor_word_feibi_sys_toplayer04",
+      "text": "{PlayerName}似乎每天都在做很多事情，但是很少见到你休息……难道是，睡不着吗？如果是这样的话，请让我来帮你吧，只要用这个手杖轻轻一点，你的精神就可以放松下来……诶？为什么要后退呀，一点也不疼啊……",
+      "source": "zh/feibi_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 20.586,
+      "event": "play_favor_word_feibi_sys_toplayer05",
+      "text": "气球飞上晴空，声骸与人们共舞，彩虹倒映在每个欢笑的人眼中……看到桂冠落在你的头上时，我真的非常非常开心，这次狂欢节对我来说……是难以忘怀的，最为炫目的光景。",
+      "source": "zh/feibi_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 菲比的喜好.ogg",
+      "category": "日常语音",
+      "title": "菲比的喜好",
+      "duration": 24.929,
+      "event": "play_favor_word_feibi_sys_taste",
+      "text": "小的时候，我最喜欢去拂风水畔找我的朋友们，我们会一起躺在长满花的山坡上看云，听蒂蒂尔演奏好听的风琴曲，拉比贝尼编出各种样式的花环，让奔跑起来的风也带上月桂的味道……现在吗？现在……我会偷偷去。",
+      "source": "zh/feibi_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 菲比的烦恼.ogg",
+      "category": "日常语音",
+      "title": "菲比的烦恼",
+      "duration": 15.814,
+      "event": "play_favor_word_feibi_sys_worry",
+      "text": "我看到了……光辉下埋藏着的阴影。若曾经深信不疑的，其实并非正确的道路，那么……不，没什么，请不要在意……",
+      "source": "zh/feibi_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 33.483,
+      "event": "play_favor_word_feibi_sys_foodlike",
+      "text": "好香……是玛格烈特小姐和焙焙烤的披萨的味道……不行不行，这个月的披萨日已经过去了……嗯？你问什么是披萨日？其实是以前在孤儿院时，每个月里能吃到披萨的那一天，虽然现在已经不会再饿肚子，但作为教士仍应节制自我，不可沉迷口腹之欲，而且……在那天和大家一起分着吃的披萨，才是最好吃的呀。",
+      "source": "zh/feibi_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 34.836,
+      "event": "play_favor_word_feibi_sys_foodhate",
+      "text": "岁主赐予我们丰饶的土地，每一顿餐食都来之不易，祂亦言“身体乃是精神的宫殿”，我们应多食用对其有益之物，尤其是青枝果这样神圣的果实……对了，你要吃吗？这是从修会领受的圣餐，圣典曾言，分享之美德会令甜美加倍……\n呜……还是好酸……",
+      "source": "zh/feibi_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 28.157,
+      "event": "play_favor_word_feibi_sys_dream",
+      "text": "孩子和父母团聚，远航的水手平安回到家乡，渴望自由的人能够像海鸥一样去往任何地方……大家即使怀抱着不同的信仰，仍然能够站在一起，悲鸣也不会致人分离……诶？关于我自己吗？我自己……我……",
+      "source": "zh/feibi_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 16.898,
+      "event": "play_favor_word_feibi_sys_story_obj",
+      "text": "这个相片盒是爸爸送给我的礼物，我原本以为它早已和那艘商船一起沉入大海，但它又回到了我的手中，这对于我来说……是不敢再奢望更多的奇迹了。",
+      "source": "zh/feibi_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 39.432,
+      "event": "play_favor_word_feibi_sys_story_exp",
+      "text": "幼时的我从海岸边醒来，身边一片黑暗，我沿着海岸边走了很久很久，直到看到了提灯的光芒……温柔的教士们把我带到了明亮的屋子里，给予我食物和住所，我有了很多兄弟姐妹，他们都对我很好……在下着暴风雨的晚上，拉比和贝尼会悄悄来到我身边，陪我入睡，有它们在的夜晚很温暖，一点也不孤独……",
+      "source": "zh/feibi_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于布兰特.ogg",
+      "category": "日常语音",
+      "title": "关于布兰特",
+      "duration": 24.429,
+      "event": "play_favor_word_feibi_sys_about_bulante",
+      "text": "小时候妈妈给我讲过一个在风暴中追求自由的探险家的故事，见到舞台上的布兰特先生时，他就好像是从那个故事里走出来的船长一样，洒脱、正直、无拘无束。只是我有时也会觉得……布兰特先生始终承载着与他带来的欢笑等量的思念和悲伤。",
+      "source": "zh/feibi_sys_about_bulante.ogg"
+    },
+    {
+      "file": "日常语音/14 关于洛可可.ogg",
+      "category": "日常语音",
+      "title": "关于洛可可",
+      "duration": 19.629,
+      "event": "play_favor_word_feibi_sys_about_luokeke",
+      "text": "洛可可小姐或许看上去有些冷淡，但善意和温柔始终栖居于她的心中，又从她的心中满溢而出，变成欢笑温暖了周围的人。还有她的朋友佩洛……不知道，有没有机会和它成为朋友呢？",
+      "source": "zh/feibi_sys_about_luokeke.ogg"
+    },
+    {
+      "file": "日常语音/15 关于卡提希娅.ogg",
+      "category": "日常语音",
+      "title": "关于卡提希娅",
+      "duration": 19.439,
+      "event": "play_favor_word_feibi_sys_about_katixiya",
+      "text": "……我曾经做过一个梦，在梦中，漆黑的海面掀起风浪，在遮天蔽日的海潮之间，我似乎看到了圣女大人的身姿，她身上摇曳的影子像是她，却又仿佛不是她……",
+      "source": "zh/feibi_sys_about_katixiya.ogg"
+    },
+    {
+      "file": "日常语音/16 关于赞妮.ogg",
+      "category": "日常语音",
+      "title": "关于赞妮",
+      "duration": 20.155,
+      "event": "play_favor_word_feibi_sys_about_zanni",
+      "text": "在拉古那，并非所有人都对岁主怀有虔诚的信仰，对于修会中的一些教士而言，对岁主是否虔敬能够反映出一个人的品行……但赞妮小姐的勇敢和忠诚足以令人改变这种偏见，她是一个可靠的，值得尊敬的人。",
+      "source": "zh/feibi_sys_about_zanni.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 38.47,
+      "event": "play_favor_word_feibi_sys_birthcele",
+      "text": "锵锵——！祝你生日快乐！啊……这是，五彩纸屑！小时候过生日，爸爸妈妈都会这样为我庆祝，请收下这个，是用海蓝宝石镶嵌的青鸟，希望它能陪伴你跨越所有的惊涛骇浪，愿你的双眼永远明澈，愿幸运常伴你身旁……我深知你的命运并非神赐，而是由你亲手编织，无论你去往何方，我都会祈祷你能够平安喜乐。",
+      "source": "zh/feibi_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 9.974,
+      "event": "play_favor_word_feibi_idle_idle01",
+      "text": "……愿您的爱永远长存，永不止息。",
+      "source": "zh/feibi_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 20.184,
+      "event": "play_favor_word_feibi_idle_idle02",
+      "text": "咦……诶？原来你在这里呀……摸摸、摸摸……",
+      "source": "zh/feibi_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 14.66,
+      "event": "play_favor_word_feibi_idle_idle03",
+      "text": "唔……啊……！呼……",
+      "source": "zh/feibi_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 8.275,
+      "event": "play_favor_word_feibi_sys_introduction",
+      "text": "我是隐海修会的教士，菲比。岁主在上，愿你的旅途永远有爱与光明垂耀。",
+      "source": "zh/feibi_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 12.2,
+      "event": "play_favor_word_feibi_sys_gacha",
+      "text": "（语气词）",
+      "source": "zh/feibi_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 0.747,
+      "event": "play_favor_word_feibi_sys_jointeam_01",
+      "text": "交给我吧。",
+      "source": "zh/feibi_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4.529,
+      "event": "play_favor_word_feibi_sys_jointeam_02",
+      "text": "岁主在上，请允许我代为平息这场纷争。",
+      "source": "zh/feibi_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.871,
+      "event": "play_favor_word_feibi_sys_jointeam_03",
+      "text": "愿岁主指引迷失者的归途。",
+      "source": "zh/feibi_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 5.85,
+      "event": "play_favor_word_feibi_sys_rankup01",
+      "text": "这是……摇曳着波光的海面上，遥远的晴空。",
+      "source": "zh/feibi_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 5.992,
+      "event": "play_favor_word_feibi_sys_rankup02",
+      "text": "我是否已有足够的力量，去面对那些令我迷茫的阴影？",
+      "source": "zh/feibi_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 4.107,
+      "event": "play_favor_word_feibi_sys_rankup03",
+      "text": "因为你的光……让我看到了未曾见过的世界。",
+      "source": "zh/feibi_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 5.739,
+      "event": "play_favor_word_feibi_sys_rankup04",
+      "text": "谢谢你，我会让从你这里得到的光辉，照亮更多的人。",
+      "source": "zh/feibi_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 16.064,
+      "event": "play_favor_word_feibi_sys_rankup05",
+      "text": "自水中上升之后，我看到了金色的光芒……你给予我如此深重的恩典与教诲，也请允许我予以回应……你的愿望，亦是指引着我的福音。",
+      "source": "zh/feibi_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.657,
+      "event": "play_favor_word_feibi_atk_heavyatk02_01",
+      "text": "予以净化吧。",
+      "source": "zh/feibi_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.12,
+      "event": "play_favor_word_feibi_atk_heavyatk02_02",
+      "text": "忏悔吧。",
+      "source": "zh/feibi_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.783,
+      "event": "play_favor_word_feibi_skill_skill02_01",
+      "text": "降临吧。",
+      "source": "zh/feibi_skill_skill02_01.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.873,
+      "event": "play_favor_word_feibi_skill_skill02_02",
+      "text": "肃静！",
+      "source": "zh/feibi_skill_skill02_02.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.964,
+      "event": "play_favor_word_feibi_skill_skill03_01",
+      "text": "风的方向。",
+      "source": "zh/feibi_skill_skill03_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 0.721,
+      "event": "play_favor_word_feibi_skill_skill03_02",
+      "text": "在那边！",
+      "source": "zh/feibi_skill_skill03_02.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.104,
+      "event": "play_favor_word_feibi_skill_skill01_01",
+      "text": "请回应我。",
+      "source": "zh/feibi_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.775,
+      "event": "play_favor_word_feibi_skill_skill01_02",
+      "text": "审判！",
+      "source": "zh/feibi_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.116,
+      "event": "play_favor_word_feibi_burst_burst_01",
+      "text": "光辉的结晶啊，请降下恩典。",
+      "source": "zh/feibi_burst_burst_01.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.24,
+      "event": "play_favor_word_feibi_burst_burst_02",
+      "text": "光明，予以祝颂！",
+      "source": "zh/feibi_burst_burst_02.ogg"
+    },
+    {
+      "file": "战斗语音/11 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.443,
+      "event": "play_favor_word_feibi_skill_qte",
+      "text": "愿岁主护佑……",
+      "source": "zh/feibi_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/12 延奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·一",
+      "duration": 1.684,
+      "event": "play_favor_word_feibi_skill_exitskill_01",
+      "text": "请神侧耳聆听……",
+      "source": "zh/feibi_skill_exitskill_01.ogg"
+    },
+    {
+      "file": "战斗语音/13 延奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·二",
+      "duration": 1.837,
+      "event": "play_favor_word_feibi_skill_exitskill_02",
+      "text": "敬请光明垂耀。",
+      "source": "zh/feibi_skill_exitskill_02.ogg"
+    },
+    {
+      "file": "战斗语音/14 延奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "延奏技能·三",
+      "duration": 1.683,
+      "event": "play_favor_word_feibi_skill_exitskill_03",
+      "text": "以英白拉多之名。",
+      "source": "zh/feibi_skill_exitskill_03.ogg"
+    },
+    {
+      "file": "战斗语音/15 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.39,
+      "event": "play_favor_word_feibi_com_behitfly_01",
+      "text": "请小心！",
+      "source": "zh/feibi_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.782,
+      "event": "play_favor_word_feibi_com_behitfly_03",
+      "text": "别担心，并不疼。",
+      "source": "zh/feibi_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/17 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.572,
+      "event": "play_favor_word_feibi_com_hpdown01",
+      "text": "即使是荆棘之路……",
+      "source": "zh/feibi_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/18 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.328,
+      "event": "play_favor_word_feibi_com_hpdown02",
+      "text": "庇护……是我的职责！",
+      "source": "zh/feibi_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/19 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 4.054,
+      "event": "play_favor_word_feibi_com_hpdown03",
+      "text": "咽下苦难，才能予以拯救……",
+      "source": "zh/feibi_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/20 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.795,
+      "event": "play_favor_word_feibi_com_die_01",
+      "text": "沉入……海底……",
+      "source": "zh/feibi_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/21 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.299,
+      "event": "play_favor_word_feibi_com_die_02",
+      "text": "这不是离别……",
+      "source": "zh/feibi_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/22 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.164,
+      "event": "play_favor_word_feibi_com_die_03",
+      "text": "愿光明……与你同在。",
+      "source": "zh/feibi_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/23 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.709,
+      "event": "play_favor_word_feibi_skill_hxsummon",
+      "text": "嗯，让我们一起！",
+      "source": "zh/feibi_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/24 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.358,
+      "event": "play_favor_word_feibi_skill_hxchange",
+      "text": "这是岁主的赐福。",
+      "source": "zh/feibi_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/25 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2.405,
+      "event": "play_favor_word_feibi_com_engage",
+      "text": "……阴霾渐近，要小心。",
+      "source": "zh/feibi_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/26 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.259,
+      "event": "play_favor_word_feibi_com_fly_01",
+      "text": "像飞鸟那样……",
+      "source": "zh/feibi_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.436,
+      "event": "play_favor_word_feibi_com_scan",
+      "text": "是指引的光芒。",
+      "source": "zh/feibi_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.76,
+      "event": "play_favor_word_feibi_com_openbox_01",
+      "text": "珍惜来之不易的馈赠。",
+      "source": "zh/feibi_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.66,
+      "event": "play_favor_word_feibi_com_openbox_02",
+      "text": "属于你的幸运。",
+      "source": "zh/feibi_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3.193,
+      "event": "play_favor_word_feibi_com_openbox_03",
+      "text": "……祂的赐福为我们带来喜乐。",
+      "source": "zh/feibi_com_openbox_03.ogg"
+    }
+  ]
+}

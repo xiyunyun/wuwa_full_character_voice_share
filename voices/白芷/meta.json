@@ -1,0 +1,563 @@
+{
+  "id": "bailian",
+  "name": "白芷",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "fee5a833a7ed",
+  "updatedAt": "2026-12-09T07:52:00.721Z",
+  "counts": {
+    "daily": 31,
+    "battle": 30
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 27.132,
+      "event": "play_favor_word_baizhi_to_player01",
+      "text": "你的身上存在一些与“声音”有关的特性，和你保持接触……或许我能找到研究声态的突破口。不过，如果我的接触让你不适，请直接说明。虽然不太擅长处理这个，但我还是希望在满足求知欲的同时，也平衡好你的心情。",
+      "source": "zh/baizhi_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 36.166,
+      "event": "play_favor_word_baizhi_to_player02",
+      "text": "有人说回音生物是“灵魂”的具象体现，的确，它们的频段纯粹洁净，很符合人们对灵魂的想象。不过……忧昙是因回应我的愿望而现形，那些被你吸引、在你途经的地方翩跹着的隙声蝶，又是因为什么？这个问题，或许只有等你恢复记忆才能知道了。",
+      "source": "zh/baizhi_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 39.533,
+      "event": "play_favor_word_baizhi_to_player03",
+      "text": "会开始声态相关的研究，不是因为相信，而是因为质疑。我质疑回音不可具象的既有结论，不断调研……直至忧昙于冰原之中给我回应。现如今，那份质疑早已被新的质疑取代，但尚未证无就意味可能证有，直至……我再一次找出答案。",
+      "source": "zh/baizhi_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 41.651,
+      "event": "play_favor_word_baizhi_to_player04",
+      "text": "世界动态发展，却不是无迹可循，就像戈德堡机械，看似难以预测，其实只要按步骤推导，就能得出顺理成章的结果。所以，要想保证未来的小球不会脱出预期，我们能做的就是将每个步骤的不确定性降到最低。为了足够精准，我不介意曲折迂回的过程。你呢，你是更在意事实的那类人，还是更在意感受的那类人？",
+      "source": "zh/baizhi_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 46.509,
+      "event": "play_favor_word_baizhi_to_player05",
+      "text": "很奇怪的一点是，我们之中，明明你才是那个会被深入了解的人。但不知不觉间，却是我在向你敞开吐露，就像是……我也希望能被你了解到更多更多。这一点有些偏离我的初衷，不过意外的，我并不讨厌。或许……再和你接触下去，我还会有其他一反常态的表现，也会由此获得更多预料之外的感受。",
+      "source": "zh/baizhi_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 白芷的喜好.ogg",
+      "category": "日常语音",
+      "title": "白芷的喜好",
+      "duration": 22.311,
+      "event": "play_favor_word_baizhi_taste",
+      "text": "研究之外的时间，我会尽可能去瑝珑各地走走，品尝当地人的食物，观察当地人的生活……理论推导出的只有很小一部分，更多的必须实际体验才能得出结论。",
+      "source": "zh/baizhi_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 白芷的烦恼.ogg",
+      "category": "日常语音",
+      "title": "白芷的烦恼",
+      "duration": 21.938,
+      "event": "play_favor_word_baizhi_worry",
+      "text": "单纯相同的读音并不能让人做出反应，但放到特定的情景中，就会被无端联想成多种另类的含义，逗得人捧腹大笑。梗，这种缺乏准确划分和清晰定义的概念……很难理解。",
+      "source": "zh/baizhi_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 15.687,
+      "event": "play_favor_word_baizhi_food_favor",
+      "text": "冰镇后的时蔬水分不易流失，口感鲜甜更甚。如果你也偏好时蔬，可以试试冰镇香苏，会是不错的选择。",
+      "source": "zh/baizhi_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 10.6,
+      "event": "play_favor_word_baizhi_food_hate",
+      "text": "油炸食品闻起来确实很香，但考虑到它们对健康带来的负影响，还是尽量不吃为好。",
+      "source": "zh/baizhi_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 24.145,
+      "event": "play_favor_word_baizhi_dream",
+      "text": "海蚀现象的出现，与其说是颠覆了人类对世界的既有认知，不如说是延展了人类的视野，迫使我们不得不重新搭建一套认识世界的体系。虽然进展还很有限，但只要继续下去，我们一定能找到全新的答案。",
+      "source": "zh/baizhi_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 21.124,
+      "event": "play_favor_word_baizhi_story_obj",
+      "text": "手上的两枚指环，一枚用来铭记，提醒我不能忘却的，一枚用来展望，提醒我尚未抵达的。生命太过短暂，我必须带着他们的份一起往前走，永不停歇。",
+      "source": "zh/baizhi_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 34.794,
+      "event": "play_favor_word_baizhi_story_exp",
+      "text": "因感应到强烈而极致的渴望，忧昙以现在的形态呈现，来到我的身边。但时至今日，我对它、对其他回音生物的理解依旧有限，它们与人类认知中其他生命体完全不同……或许这也是忧昙回应我的原因——给予我一个解开谜题的机会。",
+      "source": "zh/baizhi_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 17.843,
+      "event": "play_favor_word_baizhi_about_yangyang",
+      "text": "有的人善于倾听，有的人善于开解，秧秧则两者兼备。和她相处，你用不着拘谨，只需要做你自己就好。",
+      "source": "zh/baizhi_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/14 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 25.609,
+      "event": "play_favor_word_baizhi_about_chixia",
+      "text": "刚认识的时候，还有些不知所措……炽霞的情绪总是饱满高涨，关注点也和我的截然不同。后来……逐渐明白了彼此的思考回路，行动起来反而有种别样的默契。正因为不同，才刚好互补吧。",
+      "source": "zh/baizhi_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/15 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 17.409,
+      "event": "play_favor_word_baizhi_about_motefei",
+      "text": "交集不多，但每次合作都很顺畅。体质原因火气比较旺盛，找他的话可以提前备点金铃子茶，按之前的量来看，一杯下去应该够他舒缓一天了。",
+      "source": "zh/baizhi_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/16 关于相里要.ogg",
+      "category": "日常语音",
+      "title": "关于相里要",
+      "duration": 15.296,
+      "event": "play_favor_word_baizhi_about_xiangliyao",
+      "text": "和他的天赋一样让人印象深刻的，是他那好说话的脾气。印象中，我还没见他对谁发过火，不管是怎么离谱的需求，他都能做到。",
+      "source": "zh/baizhi_about_xiangliyao.ogg"
+    },
+    {
+      "file": "日常语音/17 关于渊武.ogg",
+      "category": "日常语音",
+      "title": "关于渊武",
+      "duration": 24.873,
+      "event": "play_favor_word_baizhi_about_yuanwu",
+      "text": "同样的配比和用料，渊武泡的茶总是比店里卖的更清甜。他和我说没什么诀窍，只是用了十成真心的缘故。用真心……就能有这种效果吗？",
+      "source": "zh/baizhi_about_yuanwu.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 26.572,
+      "event": "play_favor_word_baizhi_birthcele",
+      "text": "庆贺诞生的日子，应该要有些优待……嗯，你再靠过来些……忧昙的拥抱可以舒缓身体的疲惫，它还是第一次对我以外的人这样做。生日快乐，漂泊者。这是它的心意，也是我的。",
+      "source": "zh/baizhi_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 5.663,
+      "event": "play_favor_word_baizhi_idle01",
+      "text": "嗯……可能性的指向，并不唯一。",
+      "source": "zh/baizhi_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 5.234,
+      "event": "play_favor_word_baizhi_idle02",
+      "text": "念念不忘，会有回响。",
+      "source": "zh/baizhi_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 3.763,
+      "event": "play_favor_word_baizhi_idle03",
+      "text": "（语气词）",
+      "source": "zh/baizhi_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 24.882,
+      "event": "play_favor_word_baizhi_introduction",
+      "text": "白芷，华胥研究院研究员。主攻回音声态，相关问题可以找我。嗯……其他方面的探讨我也不介意，只是非我擅长的领域，不排除无法给出答案的可能，能提前告知准备是最好的。",
+      "source": "zh/baizhi_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 7.531,
+      "event": "play_favor_word_baizhi_get_card",
+      "text": "华胥研究员，白芷。让我看看吧，由相遇推导出的必然性。",
+      "source": "zh/baizhi_get_card.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.952,
+      "event": "play_favor_word_baizhi_join_team_01",
+      "text": "多说无益，用行动检验结果吧。",
+      "source": "zh/baizhi_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.938,
+      "event": "play_favor_word_baizhi_join_team_02",
+      "text": "但愿，我们能更接近答案。",
+      "source": "zh/baizhi_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 3.515,
+      "event": "play_favor_word_baizhi_join_team_03",
+      "text": "这一次，我和忧昙会护大家周全。",
+      "source": "zh/baizhi_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 11.539,
+      "event": "play_favor_word_baizhi_rankup01",
+      "text": "思绪豁然开朗，和忧昙的共鸣也更加强烈……这种提升，是因为你的帮忙吧？",
+      "source": "zh/baizhi_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 11.327,
+      "event": "play_favor_word_baizhi_rankup02",
+      "text": "世间只有尚未认知之物，没有不可认知之物。距离所求真理，我似乎更近了一步。",
+      "source": "zh/baizhi_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 14.726,
+      "event": "play_favor_word_baizhi_rankup03",
+      "text": "能和忧昙做到的事，变得更多了。非唯一的可能性……原来我并不抗拒这样的感受。",
+      "source": "zh/baizhi_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 11.993,
+      "event": "play_favor_word_baizhi_rankup04",
+      "text": "力量满溢，超出了已知范畴。作为回馈，我会穷极这份由你赋予的未知。",
+      "source": "zh/baizhi_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 25.822,
+      "event": "play_favor_word_baizhi_rankup05",
+      "text": "又一次，你向我展现了无法言说的“秘法”。但比起其中原理，我更好奇做出这一切的你。接下来，你还会创造什么样的可能？这种程度的期待……很显然，你和其他所有人都不同，是例外的。",
+      "source": "zh/baizhi_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.15,
+      "event": "play_favor_word_baizhi_skill_01",
+      "text": "复愈。",
+      "source": "zh/baizhi_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.562,
+      "event": "play_favor_word_baizhi_skill_02",
+      "text": "传频。",
+      "source": "zh/baizhi_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.559,
+      "event": "play_favor_word_baizhi_skill_03",
+      "text": "弥合。",
+      "source": "zh/baizhi_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.1,
+      "event": "play_favor_word_baizhi_burst_skill_01",
+      "text": "弥生响彻。",
+      "source": "zh/baizhi_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.881,
+      "event": "play_favor_word_baizhi_burst_skill_02",
+      "text": "融雪回春。",
+      "source": "zh/baizhi_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 1.832,
+      "event": "play_favor_word_baizhi_burst_skill_03",
+      "text": "真理的通途。",
+      "source": "zh/baizhi_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 逆势回击.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击",
+      "duration": 0.792,
+      "event": "play_favor_word_baizhi_evasion_parry_attack",
+      "text": "弱点突破。",
+      "source": "zh/baizhi_evasion_parry_attack.ogg"
+    },
+    {
+      "file": "战斗语音/08 召唤忧昙.ogg",
+      "category": "战斗语音",
+      "title": "召唤忧昙",
+      "duration": 1.122,
+      "event": "play_favor_word_baizhi_summon",
+      "text": "起念。",
+      "source": "zh/baizhi_summon.ogg"
+    },
+    {
+      "file": "战斗语音/09 召回忧昙.ogg",
+      "category": "战斗语音",
+      "title": "召回忧昙",
+      "duration": 0.939,
+      "event": "play_favor_word_baizhi_callback",
+      "text": "俱寂。",
+      "source": "zh/baizhi_callback.ogg"
+    },
+    {
+      "file": "战斗语音/10 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.722,
+      "event": "play_favor_word_baizhi_behit_fly_01",
+      "text": "疏忽了。",
+      "source": "zh/baizhi_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.459,
+      "event": "play_favor_word_baizhi_behit_fly_02",
+      "text": "麻烦了。",
+      "source": "zh/baizhi_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.902,
+      "event": "play_favor_word_baizhi_behit_fly_03",
+      "text": "保持警惕。",
+      "source": "zh/baizhi_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.546,
+      "event": "play_favor_word_baizhi_hp70",
+      "text": "容错区间内。",
+      "source": "zh/baizhi_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/14 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.113,
+      "event": "play_favor_word_baizhi_hp50",
+      "text": "尚在…把握。",
+      "source": "zh/baizhi_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/15 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 2.738,
+      "event": "play_favor_word_baizhi_hp30",
+      "text": "必须…转换策略。",
+      "source": "zh/baizhi_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/16 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.068,
+      "event": "play_favor_word_baizhi_die_01",
+      "text": "验证失败。",
+      "source": "zh/baizhi_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.564,
+      "event": "play_favor_word_baizhi_die_02",
+      "text": "还没得出结论…",
+      "source": "zh/baizhi_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 4.026,
+      "event": "play_favor_word_baizhi_die_03",
+      "text": "朝闻道，夕死可矣。",
+      "source": "zh/baizhi_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 2.094,
+      "event": "play_favor_word_baizhi_hx_summon",
+      "text": "残响复现。",
+      "source": "zh/baizhi_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/20 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.475,
+      "event": "play_favor_word_baizhi_hx_change",
+      "text": "身载万象。",
+      "source": "zh/baizhi_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.295,
+      "event": "play_favor_word_baizhi_qte",
+      "text": "由我处理。",
+      "source": "zh/baizhi_qte.ogg"
+    },
+    {
+      "file": "战斗语音/22 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.708,
+      "event": "play_favor_word_baizhi_enter_battle",
+      "text": "一切就绪。",
+      "source": "zh/baizhi_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/23 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.388,
+      "event": "play_favor_word_baizhi_fly",
+      "text": "凭风。",
+      "source": "zh/baizhi_fly.ogg"
+    },
+    {
+      "file": "战斗语音/24 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 1.194,
+      "event": "play_favor_word_baizhi_hook",
+      "text": "借力。",
+      "source": "zh/baizhi_hook.ogg"
+    },
+    {
+      "file": "战斗语音/25 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.349,
+      "event": "play_favor_word_baizhi_scan",
+      "text": "有新发现。",
+      "source": "zh/baizhi_scan.ogg"
+    },
+    {
+      "file": "战斗语音/26 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.212,
+      "event": "play_favor_word_baizhi_dash",
+      "text": "（语气词）",
+      "source": "zh/baizhi_dash.ogg"
+    },
+    {
+      "file": "战斗语音/27 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 0.385,
+      "event": "play_favor_word_baizhi_fast_run",
+      "text": "（语气词）",
+      "source": "zh/baizhi_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3.228,
+      "event": "play_favor_word_baizhi_chest_01",
+      "text": "收下吧，文明的馈赠。",
+      "source": "zh/baizhi_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.767,
+      "event": "play_favor_word_baizhi_chest_02",
+      "text": "也好，算是不虚此行。",
+      "source": "zh/baizhi_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3.375,
+      "event": "play_favor_word_baizhi_chest_03",
+      "text": "你的发现，交由你来处置。",
+      "source": "zh/baizhi_chest_03.ogg"
+    }
+  ]
+}

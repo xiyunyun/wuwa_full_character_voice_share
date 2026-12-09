@@ -1,0 +1,527 @@
+{
+  "id": "xiakong",
+  "name": "夏空",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "b63418b7ca98",
+  "updatedAt": "2026-12-09T07:52:02.971Z",
+  "counts": {
+    "daily": 30,
+    "battle": 27
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 14.275,
+      "event": "play_favor_word_xiakong_sys_toplayer01",
+      "text": "长途跋涉后也累了吧？那就坐下来好好休息一下吧。今天你想听怎样的诗和音乐？是那英雄的史诗，还是那乡间充满着笑语的平凡生活。",
+      "source": "zh/xiakong_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 10.479,
+      "event": "play_favor_word_xiakong_sys_toplayer02",
+      "text": "虽然现实没有故事里剑与魔法的交织，但不存在并不意味着毫无意义。因为故事传递的美好与良善会让你更加热爱现实。",
+      "source": "zh/xiakong_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 21.554,
+      "event": "play_favor_word_xiakong_sys_toplayer03",
+      "text": "怎样才能快速找到我吗？我想想……我经常呆在夜晚的餐厅，街道的转角，还有房子的屋顶……坏了，光这么说也……但不管怎样，只要循着诗和音乐，我们终会相遇。",
+      "source": "zh/xiakong_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 16.982,
+      "event": "play_favor_word_xiakong_sys_toplayer04",
+      "text": "你察觉到了呀，这些诗里从来没有告别、再见的字眼，因为……在我眼中，告别是为了再次相遇，结尾如果弄得这么伤感、哭哭啼啼，再见面时不就会很难为情吗？",
+      "source": "zh/xiakong_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 18.468,
+      "event": "play_favor_word_xiakong_sys_toplayer05",
+      "text": "从远海而来的异乡人，初次登场就夺下狂欢节的桂冠，怎么样？很精彩的故事吧，我会将你的故事继续传唱下去，让它和风一样，跨过时间的海洋，在永恒中回响。",
+      "source": "zh/xiakong_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 夏空的喜好.ogg",
+      "category": "日常语音",
+      "title": "夏空的喜好",
+      "duration": 30.871,
+      "event": "play_favor_word_xiakong_sys_taste",
+      "text": "我很喜欢一种复调的音乐形式，叫做“恰空”。它演绎着人短暂的一生，开头是啼哭，紧接着是戏剧变化和生活的欢愉，转调之后又变成了衰老与悲伤……我想，属于我的诗篇也应当如此，不仅要吟唱那光辉灿烂的史诗，还有生命中被忽视的伤痛和离别，唯有正视一切才能真正地热爱世界。",
+      "source": "zh/xiakong_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 夏空的烦恼.ogg",
+      "category": "日常语音",
+      "title": "夏空的烦恼",
+      "duration": 18.96,
+      "event": "play_favor_word_xiakong_sys_worry",
+      "text": "旅途中我曾睡过各式各样的“床”，帐篷啊，树屋，石板……环境倒没有什么大不了，麻烦的是我躺下去后，偶尔想换个睡姿侧身时，头顶的犄角就会……呼，要是有完美尺寸的睡帽和角套就好了。",
+      "source": "zh/xiakong_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 16.79,
+      "event": "play_favor_word_xiakong_sys_foodlike",
+      "text": "无论怎样的食物，只要有诗歌和音乐，都会变得更加美味。来吧，我的朋友，点上一杯酒和一盘披萨，再配上诗与音乐的“调味酱”，然后耐心等待，当第一个音符响起时，就是品尝它们的最好时机了。",
+      "source": "zh/xiakong_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 37.32,
+      "event": "play_favor_word_xiakong_sys_foodhate",
+      "text": "有时候啊，食物的名字总是有迷惑性。有个旅行商人曾教过我一种“美食”的制作方法。用米糠和面粉做成饼干，商人叫它“鹿饼”。多可爱的名字，难道这种饼干是贴近自然，清新的味道？我咬下第一口，干巴巴，并没有什么味道……商人赶紧跑过来，抢过我手中的饼干，一头小鹿从丛林里冒了出来。鹿饼鹿饼，原来是小鹿吃的饼。",
+      "source": "zh/xiakong_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 24.225,
+      "event": "play_favor_word_xiakong_sys_dream",
+      "text": "我希望能一直走在路上。孩子的路，疯子的路，五彩的路，浪荡游子的路……在路上，我会遇见形形色色的人与故事。他们热爱生活，爱聊天，从不讲些无趣的东西，那些奇思妙想就像烟火筒不停地喷发火球、火花，然后砰的一声爆裂……",
+      "source": "zh/xiakong_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 16.405,
+      "event": "play_favor_word_xiakong_sys_story_obj",
+      "text": "这是我的第一把乐器，虽然它现在弹不出声音，但因为共鸣能力，我偶尔还能感知到它曾在我手中的模样……天真烂漫的女孩在斜阳的映衬下，于没有观众的舞台上表演。",
+      "source": "zh/xiakong_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 24.738,
+      "event": "play_favor_word_xiakong_sys_story_exp",
+      "text": "小时候，父亲曾反对过我学习诗和音乐，我不明白为什么，明明父亲自己都担任着唱诗班的指挥。直到诗和音乐在我的世界里占比越来越大，我才看清它们美丽之外的另一面——那些被人忽视的悲剧，而这些悲剧甚至会伤害到演奏者自己。",
+      "source": "zh/xiakong_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于珂莱塔.ogg",
+      "category": "日常语音",
+      "title": "关于珂莱塔",
+      "duration": 17.956,
+      "event": "play_favor_word_xiakong_sys_about_kelaita",
+      "text": "她是一位好买家，也是一位好卖家。无论是新潮还是复古的艺术品，珂莱塔她都会带着平等的眼光去审视作品本身。也是她让我明白艺术的“美”不会束缚于时代，总会有观众听得见你的声音。",
+      "source": "zh/xiakong_sys_about_kelaita.ogg"
+    },
+    {
+      "file": "日常语音/14 关于菲比.ogg",
+      "category": "日常语音",
+      "title": "关于菲比",
+      "duration": 19.619,
+      "event": "play_favor_word_xiakong_sys_about_feibi",
+      "text": "我曾想把关于修会的真相直接告诉她，但看见她虔诚地站在岁主雕像前，为拉古那每个人祈祷时，我便打消了这个念头。也许真相对这位善良的教士是一种伤害，就和我身上发生的一样。",
+      "source": "zh/xiakong_sys_about_feibi.ogg"
+    },
+    {
+      "file": "日常语音/15 关于布兰特.ogg",
+      "category": "日常语音",
+      "title": "关于布兰特",
+      "duration": 21.195,
+      "event": "play_favor_word_xiakong_sys_about_bulante",
+      "text": "他在舞台上是一位极具感染力的表演家。我有时会想象布兰特究竟会迎来怎样的结局？是经历无数冒险后，某一天忽然消失在人们的视野中……还是头发花白的他，抱着“剧团烈度”的酒瓶在船上一角讲述自己的传奇一生。",
+      "source": "zh/xiakong_sys_about_bulante.ogg"
+    },
+    {
+      "file": "日常语音/16 关于卡提希娅.ogg",
+      "category": "日常语音",
+      "title": "关于卡提希娅",
+      "duration": 16.742,
+      "event": "play_favor_word_xiakong_sys_about_katixiya",
+      "text": "圣女，罪人？关于卡提希娅的故事还存在着许多疑点，像这样不完整的故事，我绝不会向他人传唱，毕竟故事要划上句号才会成为吟游诗人传颂的“历史”。",
+      "source": "zh/xiakong_sys_about_katixiya.ogg"
+    },
+    {
+      "file": "日常语音/17 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 15.958,
+      "event": "play_favor_word_xiakong_sys_birthcele",
+      "text": "在这星光灿烂的夜晚，我向那位今日诞生的幸运之子献上最诚挚的祝福。想好生日愿望了吗？等等，千万不要说出来。想好的话就坐下来吧，演奏就要开始了。",
+      "source": "zh/xiakong_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/18 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 19.767,
+      "event": "play_favor_word_xiakong_idle_idle01",
+      "text": "似乎还缺了点什么……",
+      "source": "zh/xiakong_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 8.339,
+      "event": "play_favor_word_xiakong_idle_idle02",
+      "text": "完美地协调。",
+      "source": "zh/xiakong_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 6.087,
+      "event": "play_favor_word_xiakong_idle_idle03",
+      "text": "（语气词）",
+      "source": "zh/xiakong_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/21 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 13.702,
+      "event": "play_favor_word_xiakong_sys_introduction",
+      "text": "英雄的故事将被吟游诗人一直传唱下去，不必为我喝彩和献上鲜花，我不过是传唱者的普通一员，初次见面，传闻中的大英雄，你可以叫我夏空。",
+      "source": "zh/xiakong_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/22 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 3.819,
+      "event": "play_favor_word_xiakong_sys_gacha",
+      "text": "听，一颗星星落地作响！",
+      "source": "zh/xiakong_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/23 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.642,
+      "event": "play_favor_word_xiakong_sys_jointeam_01",
+      "text": "启程吧！让我的诗为你照亮前进的道路！",
+      "source": "zh/xiakong_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4.459,
+      "event": "play_favor_word_xiakong_sys_jointeam_02",
+      "text": "有人说，故事的传唱者最终也会成为故事的一部分。",
+      "source": "zh/xiakong_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.635,
+      "event": "play_favor_word_xiakong_sys_jointeam_03",
+      "text": "诗篇的灵感正在涌现！",
+      "source": "zh/xiakong_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/26 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 4.472,
+      "event": "play_favor_word_xiakong_sys_rankup01",
+      "text": "很奇妙吧，文字和音乐带来的力量也是一种奇迹。",
+      "source": "zh/xiakong_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 6.374,
+      "event": "play_favor_word_xiakong_sys_rankup02",
+      "text": "……这是一种发声练习，要不要跟着我一起做？",
+      "source": "zh/xiakong_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 11.856,
+      "event": "play_favor_word_xiakong_sys_rankup03",
+      "text": "饼干盒曼陀铃！装满豆子的水瓶沙锤……有趣吧，乐器的意义是由我们去赋予的，演奏者想要传达的情感永远不会“跑调”。",
+      "source": "zh/xiakong_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 23.981,
+      "event": "play_favor_word_xiakong_sys_rankup04",
+      "text": "那是一个辽阔的世界，我们越过广袤的平原，探索地下的迷宫遗迹。最后，一路向前的我们推开了餐厅厚重的大门，丢下几袋贝币开始歌唱我们的传奇。至于内容有没有艺术加工过……哈哈，用浪漫迎接现实可是一种独特的生活方式。",
+      "source": "zh/xiakong_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 10.035,
+      "event": "play_favor_word_xiakong_sys_rankup05",
+      "text": "该给这篇故事写上结尾了，写给你我旅途中经历的一切，最终章的标题就叫——未完待续。",
+      "source": "zh/xiakong_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 2.421,
+      "event": "play_favor_word_xiakong_atk_atk04_mkf",
+      "text": "华丽的序曲。",
+      "source": "zh/xiakong_atk_atk04_mkf.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 2.047,
+      "event": "play_favor_word_xiakong_atk_atk04_qin",
+      "text": "独奏时间。",
+      "source": "zh/xiakong_atk_atk04_qin.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 1.271,
+      "event": "play_favor_word_xiakong_atk_atk04_gu",
+      "text": "完美收尾。",
+      "source": "zh/xiakong_atk_atk04_gu.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.457,
+      "event": "play_favor_word_xiakong_skill_skill01_01",
+      "text": "前奏。",
+      "source": "zh/xiakong_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.495,
+      "event": "play_favor_word_xiakong_skill_skill01_02",
+      "text": "复调。",
+      "source": "zh/xiakong_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.507,
+      "event": "play_favor_word_xiakong_skill_skill01_03",
+      "text": "快一点。",
+      "source": "zh/xiakong_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.635,
+      "event": "play_favor_word_xiakong_burst_burst01_01",
+      "text": "开演时间到。",
+      "source": "zh/xiakong_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.485,
+      "event": "play_favor_word_xiakong_burst_burst01_02",
+      "text": "听，命运的多重奏。",
+      "source": "zh/xiakong_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.61,
+      "event": "play_favor_word_xiakong_burst_burst01_03",
+      "text": "为你献上，诗与终曲。",
+      "source": "zh/xiakong_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.104,
+      "event": "play_favor_word_xiakong_skill_qte",
+      "text": "谢谢你的欣赏。",
+      "source": "zh/xiakong_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/11 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.621,
+      "event": "play_favor_word_xiakong_com_behitfly_01",
+      "text": "呃，错音了。",
+      "source": "zh/xiakong_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.789,
+      "event": "play_favor_word_xiakong_com_behitfly_02",
+      "text": "该认真了。",
+      "source": "zh/xiakong_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/13 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 0.923,
+      "event": "play_favor_word_xiakong_com_hpdown01",
+      "text": "音调变低了。",
+      "source": "zh/xiakong_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/14 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.612,
+      "event": "play_favor_word_xiakong_com_hpdown02",
+      "text": "美好与悲剧共存。",
+      "source": "zh/xiakong_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/15 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.587,
+      "event": "play_favor_word_xiakong_com_hpdown03",
+      "text": "最后一个音符……",
+      "source": "zh/xiakong_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/16 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.772,
+      "event": "play_favor_word_xiakong_com_die_01",
+      "text": "咏叹调，在哭泣……",
+      "source": "zh/xiakong_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.255,
+      "event": "play_favor_word_xiakong_com_die_02",
+      "text": "诗篇，终会再次唱响。",
+      "source": "zh/xiakong_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.802,
+      "event": "play_favor_word_xiakong_com_die_03",
+      "text": "旋律，消散了。",
+      "source": "zh/xiakong_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.967,
+      "event": "play_favor_word_xiakong_skill_hxsummon",
+      "text": "优美的和声。",
+      "source": "zh/xiakong_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/20 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 0.924,
+      "event": "play_favor_word_xiakong_skill_hxchange",
+      "text": "眼见为实。",
+      "source": "zh/xiakong_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/21 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.859,
+      "event": "play_favor_word_xiakong_com_engage",
+      "text": "开始调音。",
+      "source": "zh/xiakong_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/22 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 0.706,
+      "event": "play_favor_word_xiakong_com_fly_01",
+      "text": "放轻松~",
+      "source": "zh/xiakong_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.095,
+      "event": "play_favor_word_xiakong_com_scan",
+      "text": "别样的惊喜。",
+      "source": "zh/xiakong_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/24 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.768,
+      "event": "play_favor_word_xiakong_com_dash_01",
+      "text": "把握好节奏。",
+      "source": "zh/xiakong_com_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/25 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3.363,
+      "event": "play_favor_word_xiakong_com_openbox_01",
+      "text": "这次可不是故事里的“宝箱怪”。",
+      "source": "zh/xiakong_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/26 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.195,
+      "event": "play_favor_word_xiakong_com_openbox_02",
+      "text": "你也有一双抓住灵感的眼睛嘛。",
+      "source": "zh/xiakong_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/27 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.415,
+      "event": "play_favor_word_xiakong_com_openbox_03",
+      "text": "幸运的旋律。",
+      "source": "zh/xiakong_com_openbox_03.ogg"
+    }
+  ]
+}

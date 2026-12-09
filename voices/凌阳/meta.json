@@ -1,0 +1,743 @@
+{
+  "id": "lingyang",
+  "name": "凌阳",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "da7b1860c32a",
+  "updatedAt": "2026-12-09T07:52:00.714Z",
+  "counts": {
+    "daily": 35,
+    "battle": 46
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 13.758,
+      "event": "play_favor_word_lingyang_to_player01",
+      "text": "别看我块头小，我的力气可是很大的，任何体力活都不在话下！如果你有什么需要帮忙的，不要犹豫，告诉我就对啦，我很乐意效劳！",
+      "source": "zh/lingyang_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 29.971,
+      "event": "play_favor_word_lingyang_to_player02",
+      "text": "身上的这些绷带，大多是练舞时受的伤，有些也是野外战斗时留下的。只要习惯了，就一点也不痛啦。倒是你手腕上的这个绷带……也是战斗时留下的伤吗？如果能让我和你同行就好了……比起我自己，我更不希望看到他人受伤。",
+      "source": "zh/lingyang_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 32.251,
+      "event": "play_favor_word_lingyang_to_player03",
+      "text": "我始终相信，言语是有力量的。瑝珑有句成语叫“一语成谶”，如果戏谑的玩笑可能会偶然成真，那些美好的祝愿，也一定会在不经意间实现。所以祝福的话，一定要毫不吝惜地大声说出来，无论说多少遍都不为过。如果神明真的存在，这样，他们才能更好地接收到我们的心愿。这大抵，就是我喜欢讲“吉祥话”的原因吧。",
+      "source": "zh/lingyang_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 41.812,
+      "event": "play_favor_word_lingyang_to_player04",
+      "text": "我也很想带你回我的“故乡”转转，但那里已经没什么值得欣赏的风景了——它已经成为了一片无音区，连生灵的哀嚎都听不到，只剩下一片死寂……相比之下，我还是更喜欢热闹的鼓声。如果有一天，我们能够战胜悲鸣，待到万物复苏，我一定会带你去看高高的古树，飞舞的流萤，还有林间的星河……嗯，一定会的，一定……",
+      "source": "zh/lingyang_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 35.203,
+      "event": "play_favor_word_lingyang_to_player05",
+      "text": "虽然现在我已经不再害怕以这副样貌去示人了，但无论怎么看，我和人类，果然还是有很多不同吧。并不是所有人都可以坦然接受这副异类的样貌。很多时候，即使向人伸出了援手，对方也会将其误认为“利爪”……你的心里是怎么想的呢？这样的我，会让你感到害怕吗？",
+      "source": "zh/lingyang_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 凌阳的喜好.ogg",
+      "category": "日常语音",
+      "title": "凌阳的喜好",
+      "duration": 43.464,
+      "event": "play_favor_word_lingyang_taste",
+      "text": "我喜欢观察人类，想认识每个前来观看狮子舞的观众，了解他们的故事。狮子舞的观众们来自四面八方，每个人的经历，个性和气质都截然不同，就像……树叶一样？我从来没有找到过两片完全相同的树叶，想来，人类也是这样的吧——每个人都是独一无二的存在。在我面前的你更是如此，你身上的一切都让我感到好奇……所以，能不能让我也再多了解你一点呢？",
+      "source": "zh/lingyang_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 凌阳的烦恼.ogg",
+      "category": "日常语音",
+      "title": "凌阳的烦恼",
+      "duration": 55.864,
+      "event": "play_favor_word_lingyang_worry",
+      "text": "正所谓“擂什么鼓，舞什么狮”，狮子舞没有固定的曲牌，舞与乐的配合尤为重要。瑞狮团的成员都需要兼修五方先生的舞狮课和七星先生的鼓乐课……这也是我最烦恼的事情。鼓乐的话， 我总是掌握不好鼓点的节拍，舞狮我倒是更加擅长，可我又老是因为舞得太过忘我而忽略了鼓乐的指引……虽说最后还是能顺利完成演出，但都是多亏了我的师兄弟们，他们往往都会改变鼓点来跟上我的节奏。用师父的话来说，我这属于“偏科”的典型案例了。",
+      "source": "zh/lingyang_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 24.14,
+      "event": "play_favor_word_lingyang_food_favor",
+      "text": "尝试过“五分熟”的烤肉吗？香中带嫩，嫩中带滑，再辅以秘制的小香料……嘿，悄悄告诉你吧，今州城最近大火的“五分熟”烤串，就是我发明的哦！",
+      "source": "zh/lingyang_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 9.048,
+      "event": "play_favor_word_lingyang_food_hate",
+      "text": "唔……你倒是提醒了我，也不知道那些我不爱吃的蔬菜，能不能被“烧烤”拯救回来呀？",
+      "source": "zh/lingyang_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 33.441,
+      "event": "play_favor_word_lingyang_dream",
+      "text": "“辟邪求吉，扫除恐惧，守护繁荣”，我希望我能将狮舞的意义传递下去。师父教给过我，“毋要好高骛远，眼高手低”。我也明白，自己的修习还远远不够，但就和“登高采青”一样，只要一步一步，踩好每一个梅花桩，不管多“高”的地方，总会登上。",
+      "source": "zh/lingyang_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 35.076,
+      "event": "play_favor_word_lingyang_story_obj",
+      "text": "为什么会随身带着这个狮头啊？其实，刚来到今州城的时候，我是很害怕将狮头摘下的，因为那样……会暴露我最原本的样子。只要躲在“狮头”里面，我就能暂时地将自己隐藏起来，避免引起他人奇怪的目光，然后……只需要心无旁骛地去舞动就好了。或许那时的我是觉得，只有呆在狮头里的时候，才能够安心地做自己吧。",
+      "source": "zh/lingyang_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 25.852,
+      "event": "play_favor_word_lingyang_story_exp",
+      "text": "不知道为什么，大家好像都对我的尾巴特别感兴趣。 师兄们也经常偷偷跟在我的身后击打小鼓，为尾巴的一举一动配上鼓点……我其实也没法很好地控制尾巴的动作，那更像是某种……条件反射？如果感到开心的话——比方说现在，尾巴好像趁我一不注意，就摇起来了。",
+      "source": "zh/lingyang_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 57.289,
+      "event": "play_favor_word_lingyang_about_jiyan",
+      "text": "在今州，狮子舞发源于庆祝凯旋的战舞，后来逐渐被赋予了“旗开得胜”的寓意，人们以此来祝福每一次出征都是凯旋，鼓舞士气。因为这个原因，瑞狮团经常会奔走在各个区域的军事营地之间，为将士们做阵前演出。我记得，我第一次在阵前演出担任“狮首”时，出了不少错误。那位大将军却给了我许多鼓励。其实他私下里，并不像表面看起来一样严肃吧？也难怪士兵们会如此爱戴那位将军了……真是一位强大而又温柔的人啊。",
+      "source": "zh/lingyang_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/14 关于鉴心.ogg",
+      "category": "日常语音",
+      "title": "关于鉴心",
+      "duration": 37.025,
+      "event": "play_favor_word_lingyang_about_jianxin",
+      "text": "狮子舞“寓武于舞”，其步法与架势多以瑝珑传统的拳法与武术为基础，讲究一个大开大合，狂放外露。那位道长的拳法，跟狮子舞的气质则完全相反，可我却亲眼见识过她一拳击倒七名壮汉的场面。以静制动，以柔克刚，风仪拳法，果然名不虚传。",
+      "source": "zh/lingyang_about_jianxin.ogg"
+    },
+    {
+      "file": "日常语音/15 关于桃祈.ogg",
+      "category": "日常语音",
+      "title": "关于桃祈",
+      "duration": 36.24,
+      "event": "play_favor_word_lingyang_about_taoqi",
+      "text": "都说七星鼓的鼓声通天，连恶鬼凶兽都能吓跑，要在七星鼓的鼓声中悠然安睡，只是想想都觉得不可能。那位粉色头发的姐姐倒真是令我开了眼界……我后来才知道，原来她就是天工的事务长。转头再看看今州城周围各类坚固的防御工事……或许她平时真的是太累了吧？希望今后的夜里，她都能拥有安然的好梦。",
+      "source": "zh/lingyang_about_taoqi.ogg"
+    },
+    {
+      "file": "日常语音/16 关于渊武.ogg",
+      "category": "日常语音",
+      "title": "关于渊武",
+      "duration": 31.567,
+      "event": "play_favor_word_lingyang_about_yuanwu",
+      "text": "渊武叔的拳馆收留了很多流浪猫，我经常会带着自己抓到的群彩过去，作为和它们“切磋”的报酬。不知它们是否也跟着渊武叔学到了一些“雷煌拳”的门道呢？我想试着在它们身上找些灵感。不过渊武叔做的小鱼干的确很好吃就是啦！",
+      "source": "zh/lingyang_about_yuanwu.ogg"
+    },
+    {
+      "file": "日常语音/17 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 45.212,
+      "event": "play_favor_word_lingyang_about_motefei",
+      "text": "莫特斐先生总是把一副“生人勿近”的样子摆在脸上，很多人都是因此才不敢接近他，认为他是个不怎么好说话的人。大部分人不知道的是，莫特斐先生给今州城的小孩子们发明了许许多多的玩具，之前还帮助我们设计过瑞狮团的周边呢。在我看来，他也是一位非常富有童心的人呐。总之不用怕啦！只要礼貌地和他讲清楚你的想法，他就一定会想办法帮你实现的。",
+      "source": "zh/lingyang_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/18 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 17.55,
+      "event": "play_favor_word_lingyang_about_chixia",
+      "text": "你说炽霞啊，哼哼，她可是我的竞争对手呢。下次，我可绝对不会再输给她了……什么比赛？当然是比——谁帮助的人更多啦。",
+      "source": "zh/lingyang_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/19 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 21.971,
+      "event": "play_favor_word_lingyang_about_yangyang",
+      "text": "秧秧的歌声真的很好听呀。之前我三番五次地想介绍她来剧院兼职驻唱，但是都被她拒绝了。她总是说“在那么多人面前演唱很不好意思”……要我说呢，这种事就和舞狮一样，只要有了迈出第一步的勇气，之后的事就都不成问题啦！",
+      "source": "zh/lingyang_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/20 关于白芷.ogg",
+      "category": "日常语音",
+      "title": "关于白芷",
+      "duration": 17.397,
+      "event": "play_favor_word_lingyang_about_baizhi",
+      "text": "白芷身边那只奇特的回音生物……我记得，是叫忧昙吧？我曾把它当做了和我一样的存在，还以为自己找到了同类。可惜……只是一场误会罢了。",
+      "source": "zh/lingyang_about_baizhi.ogg"
+    },
+    {
+      "file": "日常语音/21 生日祝福 (1).ogg",
+      "category": "日常语音",
+      "title": "生日祝福 (1)",
+      "duration": 27.064,
+      "event": "play_favor_word_lingyang_birthcele",
+      "text": "生日快乐！一岁一礼，一寸欢喜。祝你岁岁皆如意，年年定称心。万喜万般宜，万事皆可期！嘿嘿，我还为你设计了一套专属狮舞，把我对你的祝福都融合了进去。我想把它跳给你看。可以的话，能为我多留出一点时间吗？因为……这一舞，可能会有点长喔。",
+      "source": "zh/lingyang_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/21 生日祝福 (2).ogg",
+      "category": "日常语音",
+      "title": "生日祝福 (2)",
+      "duration": 28.26,
+      "event": "play_favor_word_lingyang_birthcele",
+      "text": "生日快乐！一岁一礼，一寸欢喜。祝你岁岁皆如意，年年定称心。万喜万般宜，万事皆可期！嘿嘿，我还为你设计了一套专属狮舞，把我对你的祝福都融合了进去。我想把它跳给你看。可以的话，能为我多留出一点时间吗？因为……这一舞，可能会有点长喔。",
+      "source": "zh/lingyang_birthcele_2.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 9.126,
+      "event": "play_favor_word_lingyang_idle01",
+      "text": "嗷呜——起狮！今年的采青比赛也不能输啊！",
+      "source": "zh/lingyang_idle01.ogg"
+    },
+    {
+      "file": "日常语音/23 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 6.696,
+      "event": "play_favor_word_lingyang_idle02",
+      "text": "热身结束，随时可以上场！",
+      "source": "zh/lingyang_idle02.ogg"
+    },
+    {
+      "file": "日常语音/24 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 11.872,
+      "event": "play_favor_word_lingyang_idle03",
+      "text": "嗯？……是幻听吗？没有鼓声，好不习惯……",
+      "source": "zh/lingyang_idle03.ogg"
+    },
+    {
+      "file": "日常语音/25 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 13.911,
+      "event": "play_favor_word_lingyang_introduction",
+      "text": "我叫凌阳，比起我摘下狮头后的这幅模样，可能大家更习惯的，还是那位梅花桩上的“狮首”吧？希望相处之后，你能记住这个原原本本的我呀。",
+      "source": "zh/lingyang_introduction.ogg"
+    },
+    {
+      "file": "日常语音/26 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 7.303,
+      "event": "play_favor_word_lingyang_get_card",
+      "text": "开场见礼——诸邪避散，岁岁平安！",
+      "source": "zh/lingyang_get_card.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 4,
+      "event": "play_favor_word_lingyang_join_team_01",
+      "text": "嗯？有什么新鲜事吗，带上我吧！",
+      "source": "zh/lingyang_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/28 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4.408,
+      "event": "play_favor_word_lingyang_join_team_02",
+      "text": "嘘……我是瞒着师父偷偷跑出来的……",
+      "source": "zh/lingyang_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/29 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.34,
+      "event": "play_favor_word_lingyang_join_team_03",
+      "text": "每个人都要平平安安。",
+      "source": "zh/lingyang_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 3.848,
+      "event": "play_favor_word_lingyang_rankup01",
+      "text": "哈，又学会了新的招式！",
+      "source": "zh/lingyang_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 5.476,
+      "event": "play_favor_word_lingyang_rankup02",
+      "text": "有了你的帮助……我就更不能松懈了！一定要更加勤奋练习才行。",
+      "source": "zh/lingyang_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 13.939,
+      "event": "play_favor_word_lingyang_rankup03",
+      "text": "“过了山，眼界就开阔了”……原来是这个意思。谢谢你将我带到这里。这次，让我试试挑战再高一点的梅花桩吧。",
+      "source": "zh/lingyang_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/33 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 26.618,
+      "event": "play_favor_word_lingyang_rankup04",
+      "text": "师父说过，即使能力再强，也不可失去对“最高桩”的敬畏之心——人外有人，天外有天，常怀敬畏，方明谦卑。修行永无止境，我会怀着这种敬畏之心，继续磨砺。更何况，我的面前，现在就有一位仍需追逐的人呢。",
+      "source": "zh/lingyang_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/34 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 34.845,
+      "event": "play_favor_word_lingyang_rankup05",
+      "text": "相传，狮子舞的步伐，是古代真人仰观天象，以斗宿魁罡为源创造而来。步伐臻至大成，则如有神助，可从天地之间汲取力量，体内自成宇宙。呼……这一境界，我终于窥到了。虽说还有些距离，但至少，现在的我，可以更好地保护你了吧。",
+      "source": "zh/lingyang_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 常态攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "常态攻击·一",
+      "duration": 1,
+      "event": "play_favor_word_lingyang_atk01",
+      "text": "别怕痛哦。",
+      "source": "zh/lingyang_atk01.ogg"
+    },
+    {
+      "file": "战斗语音/02 常态攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "常态攻击·二",
+      "duration": 0.868,
+      "event": "play_favor_word_lingyang_atk02",
+      "text": "接好了！",
+      "source": "zh/lingyang_atk02.ogg"
+    },
+    {
+      "file": "战斗语音/03 常态攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "常态攻击·三",
+      "duration": 0.629,
+      "event": "play_favor_word_lingyang_atk03",
+      "text": "喝啊——！",
+      "source": "zh/lingyang_atk03.ogg"
+    },
+    {
+      "file": "战斗语音/04 常态攻击·四.ogg",
+      "category": "战斗语音",
+      "title": "常态攻击·四",
+      "duration": 2.192,
+      "event": "play_favor_word_lingyang_atk04",
+      "text": "步踏天罡！",
+      "source": "zh/lingyang_atk04.ogg"
+    },
+    {
+      "file": "战斗语音/05 常态攻击·五.ogg",
+      "category": "战斗语音",
+      "title": "常态攻击·五",
+      "duration": 1.73,
+      "event": "play_favor_word_lingyang_atk05",
+      "text": "旋纲蹑星！",
+      "source": "zh/lingyang_atk05.ogg"
+    },
+    {
+      "file": "战斗语音/06 常态攻击·六.ogg",
+      "category": "战斗语音",
+      "title": "常态攻击·六",
+      "duration": 2.379,
+      "event": "play_favor_word_lingyang_atk06",
+      "text": "擂鼓，起狮！",
+      "source": "zh/lingyang_atk06.ogg"
+    },
+    {
+      "file": "战斗语音/07 空中攻击·一.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·一",
+      "duration": 1.178,
+      "event": "play_favor_word_lingyang_airatk02_01",
+      "text": "小心了！",
+      "source": "zh/lingyang_airatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 空中攻击·二.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·二",
+      "duration": 1.096,
+      "event": "play_favor_word_lingyang_airatk02_02",
+      "text": "接这一招！",
+      "source": "zh/lingyang_airatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 空中攻击·三.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击·三",
+      "duration": 1.089,
+      "event": "play_favor_word_lingyang_airatk02_03",
+      "text": "喝——哈！",
+      "source": "zh/lingyang_airatk02_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.967,
+      "event": "play_favor_word_lingyang_skill_01",
+      "text": "聚气凝神！",
+      "source": "zh/lingyang_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.111,
+      "event": "play_favor_word_lingyang_skill_02",
+      "text": "破煞！",
+      "source": "zh/lingyang_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.034,
+      "event": "play_favor_word_lingyang_skill_03",
+      "text": "试试这一式！",
+      "source": "zh/lingyang_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.087,
+      "event": "play_favor_word_lingyang_burst_skill_01",
+      "text": "演出……该谢幕了！",
+      "source": "zh/lingyang_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.092,
+      "event": "play_favor_word_lingyang_burst_skill_02",
+      "text": "狮鼓长鸣，祸殃不侵！",
+      "source": "zh/lingyang_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.795,
+      "event": "play_favor_word_lingyang_burst_skill_03",
+      "text": "行狮伏妖，魑魅见惊！",
+      "source": "zh/lingyang_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 成功闪避·一.ogg",
+      "category": "战斗语音",
+      "title": "成功闪避·一",
+      "duration": 1.474,
+      "event": "play_favor_word_lingyang_evasion_success_01",
+      "text": "差一点喔。",
+      "source": "zh/lingyang_evasion_success_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 成功闪避·二.ogg",
+      "category": "战斗语音",
+      "title": "成功闪避·二",
+      "duration": 1.305,
+      "event": "play_favor_word_lingyang_evasion_success_02",
+      "text": "信步回旋。",
+      "source": "zh/lingyang_evasion_success_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 成功闪避·三.ogg",
+      "category": "战斗语音",
+      "title": "成功闪避·三",
+      "duration": 1.187,
+      "event": "play_favor_word_lingyang_evasion_success_03",
+      "text": "从容不迫。",
+      "source": "zh/lingyang_evasion_success_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 逆势回击·一.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击·一",
+      "duration": 1.911,
+      "event": "play_favor_word_lingyang_evasion_parry_attack_01",
+      "text": "不赖嘛。",
+      "source": "zh/lingyang_evasion_parry_attack_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 逆势回击·二.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击·二",
+      "duration": 1.878,
+      "event": "play_favor_word_lingyang_evasion_parry_attack_02",
+      "text": "接住咯。",
+      "source": "zh/lingyang_evasion_parry_attack_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 逆势回击·三.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击·三",
+      "duration": 2.018,
+      "event": "play_favor_word_lingyang_evasion_parry_attack_03",
+      "text": "还差得远呢。",
+      "source": "zh/lingyang_evasion_parry_attack_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.441,
+      "event": "play_favor_word_lingyang_behit_fly_01",
+      "text": "……不痛。",
+      "source": "zh/lingyang_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 0.353,
+      "event": "play_favor_word_lingyang_behit_fly_02",
+      "text": "（语气词）",
+      "source": "zh/lingyang_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 0.545,
+      "event": "play_favor_word_lingyang_behit_fly_03",
+      "text": "（语气词）",
+      "source": "zh/lingyang_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·四.ogg",
+      "category": "战斗语音",
+      "title": "受击·四",
+      "duration": 1.877,
+      "event": "play_favor_word_lingyang_behit_fly_04",
+      "text": "要摔了！",
+      "source": "zh/lingyang_behit_fly_04.ogg"
+    },
+    {
+      "file": "战斗语音/26 受击·五.ogg",
+      "category": "战斗语音",
+      "title": "受击·五",
+      "duration": 1.916,
+      "event": "play_favor_word_lingyang_behit_fly_05",
+      "text": "大意了！",
+      "source": "zh/lingyang_behit_fly_05.ogg"
+    },
+    {
+      "file": "战斗语音/27 受击·六.ogg",
+      "category": "战斗语音",
+      "title": "受击·六",
+      "duration": 2.041,
+      "event": "play_favor_word_lingyang_behit_fly_06",
+      "text": "（语气词）",
+      "source": "zh/lingyang_behit_fly_06.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 2.757,
+      "event": "play_favor_word_lingyang_hp70",
+      "text": "该认真起来了。",
+      "source": "zh/lingyang_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.379,
+      "event": "play_favor_word_lingyang_hp50",
+      "text": "要把节奏找回来……",
+      "source": "zh/lingyang_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/30 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.863,
+      "event": "play_favor_word_lingyang_hp30",
+      "text": "绝不认输……",
+      "source": "zh/lingyang_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.164,
+      "event": "play_favor_word_lingyang_die_01",
+      "text": "鼓声，还没有停……",
+      "source": "zh/lingyang_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.451,
+      "event": "play_favor_word_lingyang_die_02",
+      "text": "双脚……好沉……",
+      "source": "zh/lingyang_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/33 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.72,
+      "event": "play_favor_word_lingyang_die_03",
+      "text": "演出……结束了吗……",
+      "source": "zh/lingyang_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 2.029,
+      "event": "play_favor_word_lingyang_hx_summon",
+      "text": "嗷呜！",
+      "source": "zh/lingyang_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/35 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 2.031,
+      "event": "play_favor_word_lingyang_hx_change",
+      "text": "我藏起来啦。",
+      "source": "zh/lingyang_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/36 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.301,
+      "event": "play_favor_word_lingyang_qte_01",
+      "text": "该我上场了！",
+      "source": "zh/lingyang_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 2.293,
+      "event": "play_favor_word_lingyang_qte_02",
+      "text": "别怕，交给我吧！",
+      "source": "zh/lingyang_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/38 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 3.795,
+      "event": "play_favor_word_lingyang_enter_battle",
+      "text": "危险的气息……",
+      "source": "zh/lingyang_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/39 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.266,
+      "event": "play_favor_word_lingyang_fly",
+      "text": "越高越好啊。",
+      "source": "zh/lingyang_fly.ogg"
+    },
+    {
+      "file": "战斗语音/40 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.584,
+      "event": "play_favor_word_lingyang_hook",
+      "text": "（语气词）",
+      "source": "zh/lingyang_hook.ogg"
+    },
+    {
+      "file": "战斗语音/41 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.93,
+      "event": "play_favor_word_lingyang_scan",
+      "text": "找到你啦。",
+      "source": "zh/lingyang_scan.ogg"
+    },
+    {
+      "file": "战斗语音/42 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 1.486,
+      "event": "play_favor_word_lingyang_dash",
+      "text": "行如风。",
+      "source": "zh/lingyang_dash.ogg"
+    },
+    {
+      "file": "战斗语音/43 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 1.784,
+      "event": "play_favor_word_lingyang_fast_run",
+      "text": "动如雨。",
+      "source": "zh/lingyang_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/44 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3.669,
+      "event": "play_favor_word_lingyang_chest_01",
+      "text": "八方来财，值得庆祝！",
+      "source": "zh/lingyang_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/45 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 1.723,
+      "event": "play_favor_word_lingyang_chest_02",
+      "text": "都归你啦。",
+      "source": "zh/lingyang_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/46 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3.273,
+      "event": "play_favor_word_lingyang_chest_03",
+      "text": "好运来临，可是挡不住的喔。",
+      "source": "zh/lingyang_chest_03.ogg"
+    }
+  ]
+}

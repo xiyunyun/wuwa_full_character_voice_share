@@ -1,0 +1,644 @@
+{
+  "id": "kmola",
+  "name": "珂莱塔",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "b8ed11691120",
+  "updatedAt": "2026-12-09T07:52:00.799Z",
+  "counts": {
+    "daily": 31,
+    "battle": 39
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 24.666,
+      "event": "play_favor_word_kelaita_sys_toplayer01",
+      "text": "见到你之前，我曾在「祖父」那了解过一些你的事迹，但拉古那地处遥远，那些终究是与过去有关的传闻，我真正感兴趣的是当下的你。不过实际情况的确如他所言，你的到来是打破平衡的加码，而我也受你启发，打破了桎梏自身的平衡。",
+      "source": "zh/kelaita_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 19.208,
+      "event": "play_favor_word_kelaita_sys_toplayer02",
+      "text": "动作要又轻又快、稳定而准确，搭住腰胯，攀上肩臂，借由旋转时的离心力将自己的手脚甩出去，构成一道弧线……你看，这样说起来，格斗和交谊舞其实是带有共同之处的。",
+      "source": "zh/kelaita_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 21.003,
+      "event": "play_favor_word_kelaita_sys_toplayer03",
+      "text": "家族和形形色色的人都打交道，富人，穷人，甚至是初来乍到又一无所有的年轻人，这其中我最看好的，是那些能从眼睛中看得到强烈渴望的人——不知道自己想要什么的人，往往什么都想要，却什么都难以得到。",
+      "source": "zh/kelaita_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 15.651,
+      "event": "play_favor_word_kelaita_sys_toplayer04",
+      "text": "我发现，和你合作总是很愉快，嗯……那种并非交际的愉快。所以说，不论是谈生意还是增进感情，是你的话，我都非常欢迎。",
+      "source": "zh/kelaita_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 22.749,
+      "event": "play_favor_word_kelaita_sys_toplayer05",
+      "text": "你的眼睛很漂亮，尤其是专注盯着某样东西的时候，会发出亮亮的光彩……诶，我有点想要。所以更多地，将我放在你视线所及的地方吧？这样一来，你眼中的光彩，也算是因我而生的了。",
+      "source": "zh/kelaita_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 珂莱塔的喜好.ogg",
+      "category": "日常语音",
+      "title": "珂莱塔的喜好",
+      "duration": 26.27,
+      "event": "play_favor_word_kelaita_sys_taste",
+      "text": "艺术的美，不该因观赏者的经历、偏好、认知而设限。新潮的流行还是复古的派系，又或者是超现实的前卫作品，本质来说只是立足点不同而已。我欣赏创作者在其中投入的情感和追求，所以我为它们介绍能欣赏的买家，让它们的美回馈创作者，呈现更多的价值。",
+      "source": "zh/kelaita_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 珂莱塔的烦恼.ogg",
+      "category": "日常语音",
+      "title": "珂莱塔的烦恼",
+      "duration": 50.309,
+      "event": "play_favor_word_kelaita_sys_worry",
+      "text": "很久之前，我曾目睹过一场无法忘却的暴雨。它潮湿、粘腻，带着淡淡的铁锈腥气，而我沉默着站在原地，束手无策。在那以后，我还经历过其他的雨，不同的是我迎雨而行，试图在雨水将一切冲刷干净前讨回血债。现在想想，也许我讨厌的并不是雨，而是雨所带来的东西，毕竟，行走在雨天是很难保持体面的，所以人们总在雨中暴露出更意想不到的那一面，我们都是。",
+      "source": "zh/kelaita_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 22.745,
+      "event": "play_favor_word_kelaita_sys_foodlike",
+      "text": "就口味而言，我其实没太多偏好，只是同样的食物和不同的人一起吃，所代表的含义是完全不同的。比如，家族里就有这么一种说法……只有我们共饮过一瓶蜜露、同食过一份橙果派，那才真算是一家人。怎么样，下次要一起试试吗？",
+      "source": "zh/kelaita_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 24.549,
+      "event": "play_favor_word_kelaita_sys_foodhate",
+      "text": "你出席过那种所谓高雅的传统晚宴吗？份量不大，排场却不少。银碗、玻璃樽、宝石点缀的盘子轮番上场，为了向客人充分展示主人的家藏，好好的一顿饭硬是拆出了几十个不必要的步骤……得体和讲究，可不是这种繁文缛节的意思啊。",
+      "source": "zh/kelaita_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 27.259,
+      "event": "play_favor_word_kelaita_sys_dream",
+      "text": "莫塔里的荣耀，由每一个莫塔里人创造，也由每一个莫塔里人延续。世界远比我们在拉古那、在黎那汐塔所见的更加辽阔，从前莫塔里人开拓，未来也必无不同。眼下，好时机已然来到，我只需瞧准它、抓住它，再往前迈上一步，或不止一步。",
+      "source": "zh/kelaita_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 33.235,
+      "event": "play_favor_word_kelaita_sys_story_obj",
+      "text": "每位参与特殊事务的家族成员，都有与代号相同的指代物，而我的……没错，正是那些随时出现在我指尖和身侧的欧泊。璀璨、耀眼，看起来很漂亮吧？但其实它们并不是真正的珠宝，只是用能力重塑出的虹色晶体。装饰也好，弹药也罢，我催动它们，带来由我缔造的绚烂。",
+      "source": "zh/kelaita_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 30.695,
+      "event": "play_favor_word_kelaita_sys_story_exp",
+      "text": "我的过去在家族不是秘密，对那些总打交道的老朋友来说，也不陌生……被遗弃的孤女、没落旁支的后裔、受瞩目的大小姐、行动利落的执行人，她们都是我，也不止是我。要想在危险的边缘游走，就要习惯不止一面的身份，而为了家族的明天，我可以是任何莫塔里需要的身份。",
+      "source": "zh/kelaita_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于布兰特.ogg",
+      "category": "日常语音",
+      "title": "关于布兰特",
+      "duration": 26.655,
+      "event": "play_favor_word_kelaita_sys_about_bulante",
+      "text": "引领众人航行的船长，当他在甲板上远眺海洋，眼中展露的究竟是欲望，还是无私和热忱？家族曾向他发出过邀请，但他拒绝了，一艘船是容不下两个船长的，一个船长也不会抛弃他自己的船。所以，立场一致的合作伙伴，现在这关系就刚好。",
+      "source": "zh/kelaita_sys_about_bulante.ogg"
+    },
+    {
+      "file": "日常语音/14 关于洛可可.ogg",
+      "category": "日常语音",
+      "title": "关于洛可可",
+      "duration": 29.206,
+      "event": "play_favor_word_kelaita_sys_about_luokeke",
+      "text": "说起来，有件事我一直很好奇……她的那个箱子，佩洛，到底能装下多少东西？新设计的装置、戏服，剧团那些家伙们偷藏的美酒，亮晶晶的海荧石和贝壳，嗯……还有洛可可的想法和心意。很多事，洛可可不会亲自说出口，但佩洛会。",
+      "source": "zh/kelaita_sys_about_luokeke.ogg"
+    },
+    {
+      "file": "日常语音/15 关于菲比.ogg",
+      "category": "日常语音",
+      "title": "关于菲比",
+      "duration": 26.638,
+      "event": "play_favor_word_kelaita_sys_about_feibi",
+      "text": "小百合纯洁无垢、含苞待放，她的善良与她的虔诚一般不容置疑，可若是没有足够的力量，善良和虔诚只会使人陷入盲信的歧途。无意冒犯，但这是每个信徒都会面临的困境——自己信仰的，究竟是某种被目的塑造的伪相，还是具有切实意义的准则和信条？",
+      "source": "zh/kelaita_sys_about_feibi.ogg"
+    },
+    {
+      "file": "日常语音/16 关于赞妮.ogg",
+      "category": "日常语音",
+      "title": "关于赞妮",
+      "duration": 24.626,
+      "event": "play_favor_word_kelaita_sys_about_zanni",
+      "text": "她对额外的、超负荷的、繁冗低效的烂摊子感到厌烦，因为她总能出色地、轻易地、保质保量地完成工作。这两者并不矛盾，甚至说，这两者其实互为前提。家族在接活上管得不严，要是有棘手的需求，你尽可以试着找她，只要有相符的报酬。",
+      "source": "zh/kelaita_sys_about_zanni.ogg"
+    },
+    {
+      "file": "日常语音/17 关于弗朗西斯.ogg",
+      "category": "日常语音",
+      "title": "关于弗朗西斯",
+      "duration": 30.837,
+      "event": "play_favor_word_kelaita_sys_about_fulangxisi",
+      "text": "有的人靠血脉和出身筛选家人，而有的人则不因此受限，将践行同种理念的人作为家人。我永远感激他为我提供的庇护、机遇、眼界……以及身为一个莫塔里应具备的骄傲。家族的意志在他身上展露无遗，而我也会像他一样，成为以自己的行动带领家族前行的、真正的莫塔里。",
+      "source": "zh/kelaita_sys_about_fulangxisi.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 39.238,
+      "event": "play_favor_word_kelaita_sys_birthcele",
+      "text": "生日快乐，{PlayerName}。实话说，自从知道你的生日后，我就一直为给你准备什么礼物而发愁。值得被称道的珍宝你应该有不少了，要独一无二、对你有用、叫你喜欢，最好还能让你看到它就想起我……所以，送你一把用我的能力重塑出的短枪吧，被亲赠的枪，意味着被允许做任何事情……无论你是不是家族的成员，以珂莱塔·莫塔里的名义，这句话对你永久生效。",
+      "source": "zh/kelaita_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 5.967,
+      "event": "play_favor_word_kelaita_idle_idle01",
+      "text": "砰，白点被染成红色了。",
+      "source": "zh/kelaita_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 20.483,
+      "event": "play_favor_word_kelaita_idle_idle02",
+      "text": "（语气词）",
+      "source": "zh/kelaita_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 5.637,
+      "event": "play_favor_word_kelaita_idle_idle03",
+      "text": "璀璨或是死亡？两者本就一体。",
+      "source": "zh/kelaita_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 32.059,
+      "event": "play_favor_word_kelaita_sys_introduction",
+      "text": "珂莱塔·莫塔里，莫塔里家族的次女，在某些场合你也可以称呼我为，欧泊。我擅长发掘价值，也擅长解决麻烦，要谈生意还是交朋友，你都可以找我。至于更亲密无间的合作……可以啊，不过，信仰、生命，还有关于未来可能性，将这些作为代价也没有关系吗？",
+      "source": "zh/kelaita_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 13.535,
+      "event": "play_favor_word_kelaita_sys_gacha",
+      "text": "命运带你来我面前，而我开出相应的条件……你不会想要拒绝的，对吧？",
+      "source": "zh/kelaita_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 3.712,
+      "event": "play_favor_word_kelaita_sys_jointeam_01",
+      "text": "那么，让我们向彼此展现价值吧。",
+      "source": "zh/kelaita_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 4.849,
+      "event": "play_favor_word_kelaita_sys_jointeam_02",
+      "text": "看吧？我总会选择正确的站边，你的那边。",
+      "source": "zh/kelaita_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 5.556,
+      "event": "play_favor_word_kelaita_sys_jointeam_03",
+      "text": "新投资，新买卖……合作愉快，你不会失望的。",
+      "source": "zh/kelaita_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 5.374,
+      "event": "play_favor_word_kelaita_sys_rankup01",
+      "text": "更多东西被纳入可重塑的范畴，你的付出，很有成效。",
+      "source": "zh/kelaita_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 9.439,
+      "event": "play_favor_word_kelaita_sys_rankup02",
+      "text": "令人愉悦的、不容拒绝的力量。好吧，现在我们共同拥有的秘密，又多了一个。",
+      "source": "zh/kelaita_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 10.734,
+      "event": "play_favor_word_kelaita_sys_rankup03",
+      "text": "你的慷慨一如往昔，反倒是我，该如何给出相应的回报？无法定义的价值，往往才最昂贵。",
+      "source": "zh/kelaita_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 10.92,
+      "event": "play_favor_word_kelaita_sys_rankup04",
+      "text": "欧泊的色泽越发耀眼……原来，比起已成型的珠宝，你更享受亲手打磨的过程。",
+      "source": "zh/kelaita_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 24.608,
+      "event": "play_favor_word_kelaita_sys_rankup05",
+      "text": "很不错，相当好，请继续下去……没想到我会这么说吗？因为……我喜欢你所带来的感受，也不打算掩饰由你引发的贪婪，所以负责到底吧，我想要得到的、我所能给予的，都远不止现在这程度。",
+      "source": "zh/kelaita_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 1.146,
+      "event": "play_favor_word_kelaita_atk_dodgeatk_01",
+      "text": "还差得远呐。",
+      "source": "zh/kelaita_atk_dodgeatk_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 1.756,
+      "event": "play_favor_word_kelaita_skill_skill01_sp_03",
+      "text": "……逃得掉吗？",
+      "source": "zh/kelaita_skill_skill01_sp_03.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 1.721,
+      "event": "play_favor_word_kelaita_atk_dodgeatk_03",
+      "text": "是时候，说再见了。",
+      "source": "zh/kelaita_atk_dodgeatk_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 1.632,
+      "event": "play_favor_word_kelaita_atk_heavyatk02_01",
+      "text": "我将使你臣服。",
+      "source": "zh/kelaita_atk_heavyatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 2.313,
+      "event": "play_favor_word_kelaita_atk_heavyatk02_02",
+      "text": "我将诠释璀璨。",
+      "source": "zh/kelaita_atk_heavyatk02_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 1.589,
+      "event": "play_favor_word_kelaita_atk_heavyatk02_03",
+      "text": "我将设下筵席。",
+      "source": "zh/kelaita_atk_heavyatk02_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.534,
+      "event": "play_favor_word_kelaita_skill_skill01_01",
+      "text": "噤声。",
+      "source": "zh/kelaita_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.506,
+      "event": "play_favor_word_kelaita_skill_skill01_02",
+      "text": "应变。",
+      "source": "zh/kelaita_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.623,
+      "event": "play_favor_word_kelaita_skill_skill01_03",
+      "text": "缴械。",
+      "source": "zh/kelaita_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.38,
+      "event": "play_favor_word_kelaita_skill_skill01_sp_01",
+      "text": "像这样……呵。",
+      "source": "zh/kelaita_skill_skill01_sp_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.715,
+      "event": "play_favor_word_kelaita_skill_skill01_sp_02",
+      "text": "找到了，你的破绽。",
+      "source": "zh/kelaita_skill_skill01_sp_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 0.893,
+      "event": "play_favor_word_kelaita_atk_dodgeatk_02",
+      "text": "放弃抵抗吧。",
+      "source": "zh/kelaita_atk_dodgeatk_02.ogg"
+    },
+    {
+      "file": "战斗语音/13 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.228,
+      "event": "play_favor_word_kelaita_burst_burst01_01",
+      "text": "世界在我手中。",
+      "source": "zh/kelaita_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 1.481,
+      "event": "play_favor_word_kelaita_burst_burst01_02",
+      "text": "我为荣耀加码。",
+      "source": "zh/kelaita_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 1.741,
+      "event": "play_favor_word_kelaita_burst_burst01_03",
+      "text": "胜利向我倾斜。",
+      "source": "zh/kelaita_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 2.835,
+      "event": "play_favor_word_kelaita_burst_burst02_01",
+      "text": "至此，艺术已成。",
+      "source": "zh/kelaita_burst_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 1.565,
+      "event": "play_favor_word_kelaita_burst_burst02_02",
+      "text": "以莫塔里的名义。",
+      "source": "zh/kelaita_burst_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣解放·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·六",
+      "duration": 3.364,
+      "event": "play_favor_word_kelaita_burst_burst02_03",
+      "text": "敬请见证，新浪潮。",
+      "source": "zh/kelaita_burst_burst02_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 2.291,
+      "event": "play_favor_word_kelaita_skill_qte",
+      "text": "以此，向您致意。",
+      "source": "zh/kelaita_skill_qte.ogg"
+    },
+    {
+      "file": "战斗语音/20 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.169,
+      "event": "play_favor_word_kelaita_com_behitfly_01",
+      "text": "很顽固嘛。",
+      "source": "zh/kelaita_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/21 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 0.972,
+      "event": "play_favor_word_kelaita_com_behitfly_02",
+      "text": "惹错人了。",
+      "source": "zh/kelaita_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/22 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.385,
+      "event": "play_favor_word_kelaita_com_behitfly_03",
+      "text": "荒唐而无礼。",
+      "source": "zh/kelaita_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/23 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.137,
+      "event": "play_favor_word_kelaita_com_hpdown01",
+      "text": "还不够呢。",
+      "source": "zh/kelaita_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/24 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.79,
+      "event": "play_favor_word_kelaita_com_hpdown02",
+      "text": "这点程度，继续。",
+      "source": "zh/kelaita_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/25 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.422,
+      "event": "play_favor_word_kelaita_com_hpdown03",
+      "text": "我会…讨回血债。",
+      "source": "zh/kelaita_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/26 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3.118,
+      "event": "play_favor_word_kelaita_com_die_01",
+      "text": "荣耀，属于莫塔里。",
+      "source": "zh/kelaita_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.141,
+      "event": "play_favor_word_kelaita_com_die_02",
+      "text": "死亡…不是终点。",
+      "source": "zh/kelaita_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/28 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.805,
+      "event": "play_favor_word_kelaita_com_die_03",
+      "text": "红色，黯淡的红色……",
+      "source": "zh/kelaita_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/29 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.608,
+      "event": "play_favor_word_kelaita_skill_hxsummon",
+      "text": "一起上。",
+      "source": "zh/kelaita_skill_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/30 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.195,
+      "event": "play_favor_word_kelaita_skill_hxchange",
+      "text": "认得出我来吗？",
+      "source": "zh/kelaita_skill_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/31 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.192,
+      "event": "play_favor_word_kelaita_com_engage",
+      "text": "利落地解决吧。",
+      "source": "zh/kelaita_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/32 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.392,
+      "event": "play_favor_word_kelaita_com_fly_01",
+      "text": "比白鸽更轻盈。",
+      "source": "zh/kelaita_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.558,
+      "event": "play_favor_word_kelaita_com_hook_01",
+      "text": "抓到了哦。",
+      "source": "zh/kelaita_com_hook_01.ogg"
+    },
+    {
+      "file": "战斗语音/34 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.581,
+      "event": "play_favor_word_kelaita_com_scan",
+      "text": "……藏在那里啊。",
+      "source": "zh/kelaita_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/35 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.877,
+      "event": "play_favor_word_kelaita_com_dash_01",
+      "text": "跟得上我吗？",
+      "source": "zh/kelaita_com_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/36 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 0.839,
+      "event": "play_favor_word_kelaita_com_fastclimb_01",
+      "text": "无往不利。",
+      "source": "zh/kelaita_com_fastclimb_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.887,
+      "event": "play_favor_word_kelaita_com_openbox_01",
+      "text": "怎么样，有看得上的吗？",
+      "source": "zh/kelaita_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/38 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 4.377,
+      "event": "play_favor_word_kelaita_com_openbox_02",
+      "text": "成色不错……看吧，这也是投资的一种呢。",
+      "source": "zh/kelaita_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/39 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.498,
+      "event": "play_favor_word_kelaita_com_openbox_03",
+      "text": "财富嘛，总是聚少成多。",
+      "source": "zh/kelaita_com_openbox_03.ogg"
+    }
+  ]
+}

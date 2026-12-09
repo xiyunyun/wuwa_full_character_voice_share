@@ -1,0 +1,599 @@
+{
+  "id": "changli",
+  "name": "长离",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "17dcc54ae9db",
+  "updatedAt": "2026-12-09T07:52:01.276Z",
+  "counts": {
+    "daily": 31,
+    "battle": 34
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 8.502,
+      "event": "play_favor_word_changli_sys_to_player01",
+      "text": "难得你有闲暇来我这里，我正巧处理完事务，若是不急着走，便来与我手谈一局吧？",
+      "source": "zh/changli_sys_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 22.238,
+      "event": "play_favor_word_changli_sys_to_player02",
+      "text": "觉得我很了解你的过去？并不尽然，那些史书典籍中的只言片语，或许是曾经的“你”为自己留下的游丝般的引导，而我只是一个有幸接过游丝的引路人，是助你串联起过去与未来的契机。",
+      "source": "zh/changli_sys_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 26.433,
+      "event": "play_favor_word_changli_sys_to_player03",
+      "text": "策士如同深潭，寂静无底的表面往往意味着暗流涌动，师父曾经教导我，当认为自己身处危险时，首先警戒那些最沉默的人。不过……在与你相处的时候，一切尽在不言中，就连寂静也会令人心安呢。",
+      "source": "zh/changli_sys_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 25.515,
+      "event": "play_favor_word_changli_sys_to_player04",
+      "text": "我的剑是玄渺师父教我的，只是尚未学成他便已经仙逝，我只能靠他留下的手记摸索五成，自创五成。初见时只觉得你的剑招有些熟悉，现在我明白了，一切自有因果，并不是你的剑像师父，而是他的剑像你。",
+      "source": "zh/changli_sys_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 26.142,
+      "event": "play_favor_word_changli_sys_to_player05",
+      "text": "我找到了你，将你带出那方蜃境，便证明我已经有了足够的力量达成所愿，你能够将自己置于未解的变局中，其中所需的胆识非常人所能及，我相信你必将抵达终点，只要你需要，无论多少次，我的计策和火焰都能为你所用。",
+      "source": "zh/changli_sys_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 长离的喜好.ogg",
+      "category": "日常语音",
+      "title": "长离的喜好",
+      "duration": 11.291,
+      "event": "play_favor_word_changli_sys_taste",
+      "text": "弈棋布势之道，如同万物运转，每时每刻都处于变易之中……嗯，甚是有趣啊。",
+      "source": "zh/changli_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 长离的烦恼.ogg",
+      "category": "日常语音",
+      "title": "长离的烦恼",
+      "duration": 19.597,
+      "event": "play_favor_word_changli_sys_worry",
+      "text": "因为离火的存在，我的体温会比寻常人高一些，虽然不至于影响生活，但如果是在盛夏时节，不论是今汐做的消暑糕点，还是散华团的小雪鸽，都总是化得更快……唉。",
+      "source": "zh/changli_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 16.896,
+      "event": "play_favor_word_changli_sys_foodlike",
+      "text": "这倒反而难住我了，世间佳肴各有其妙，但如果说印象最深刻的……很久之前在饿极时得到的一碗斋饭，那个味道我永远不会忘记。",
+      "source": "zh/changli_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 19.86,
+      "event": "play_favor_word_changli_sys_foodhate",
+      "text": "这倒是不曾想过，走过饿殍遍野的荒途，便觉得如今的一切都弥足珍贵，况且今州之外还有更多有趣的吃食，个中万般滋味，纵使再云游十年，也未必能尝尽呢。",
+      "source": "zh/changli_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 20.561,
+      "event": "play_favor_word_changli_sys_dream",
+      "text": "太平盛世，海晏河清，我会尽全力辅佐继续前行之人走向那个未来。或许此生无法亲眼得见……但到时若你还会回到今州，便在这里为我斟一杯淡茶吧。",
+      "source": "zh/changli_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 23.468,
+      "event": "play_favor_word_changli_sys_story_obj",
+      "text": "之前赠予你的羽毛？是我的心火化成，世间仅此一对，只要带着它便永远不会被离火所伤。如果你愿意，我还能够靠它感知到你的位置，但若是落入居心不良的人手中……呵呵。",
+      "source": "zh/changli_sys_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 39.462,
+      "event": "play_favor_word_changli_sys_story_exp",
+      "text": "为什么我会放弃长史的官职自请来到今州？其实并没有什么复杂的原因，于公，彼时今州历经弯刀之役，又尚未选出令尹，中央庭自然不会坐视不管；于私，乘霄山与我的师父颇有渊源，他曾说我终会在那里找到所寻之人，我从前并未读懂师父的用意，但现在……你看，冥冥之中，一切自有指引。",
+      "source": "zh/changli_sys_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于今汐.ogg",
+      "category": "日常语音",
+      "title": "关于今汐",
+      "duration": 18.98,
+      "event": "play_favor_word_changli_sys_about_jinxi",
+      "text": "今汐是个聪颖努力的好孩子，假以时日定能成长为独当一面的令尹，只是一直在带领人们前行的她，偶尔也需要有放下身份做回“汐”的时刻，届时，还要拜托漂泊者多多照拂了。",
+      "source": "zh/changli_sys_about_jinxi.ogg"
+    },
+    {
+      "file": "日常语音/14 关于忌炎.ogg",
+      "category": "日常语音",
+      "title": "关于忌炎",
+      "duration": 16.555,
+      "event": "play_favor_word_changli_sys_about_jiyan",
+      "text": "我初到今州时暂代了部分边庭事务，案牍累卷中夜归相关的内容从未有过任何差池。今州未定令尹的那几年间，也是因那位将军的存在，才令边防与民心都安稳无虞。",
+      "source": "zh/changli_sys_about_jiyan.ogg"
+    },
+    {
+      "file": "日常语音/15 关于散华.ogg",
+      "category": "日常语音",
+      "title": "关于散华",
+      "duration": 12.901,
+      "event": "play_favor_word_changli_sys_about_sanhua",
+      "text": "散华看上去冰冷沉默，作为护卫的她时刻紧绷，未曾松懈分毫，但其实不论是今汐还是我，一直都希望她能试着依赖一下身边的人。",
+      "source": "zh/changli_sys_about_sanhua.ogg"
+    },
+    {
+      "file": "日常语音/16 关于鉴心.ogg",
+      "category": "日常语音",
+      "title": "关于鉴心",
+      "duration": 23.928,
+      "event": "play_favor_word_changli_sys_about_jianxin",
+      "text": "虽不同属一门，但我们的修行之道亦有相通之处，那孩子通透的心境实属难得，她所见的世界也一定与她的双眼一样澄澈。之前在茶馆偶遇，她看我的眼神……似乎是察觉到了什么，端给我的金银莲子羹，味道很是不错呢。",
+      "source": "zh/changli_sys_about_jianxin.ogg"
+    },
+    {
+      "file": "日常语音/17 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 18.911,
+      "event": "play_favor_word_changli_sys_about_chixia",
+      "text": "炽霞人如其名，是像火焰一样明亮热情的人，我初到今州的时候，她带着我品尝了许多今州本地的美食，嗯……许多人忌惮的那道手撕鸡，我倒是觉得辣度刚刚好。",
+      "source": "zh/changli_sys_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 32.506,
+      "event": "play_favor_word_changli_sys_birthcele",
+      "text": "今天是你的生辰。来，早年我游方四海时，见过许多不同的庆生习俗，都很有趣，这些盒子里是你的生日贺礼，祝你岁岁年年，平安顺遂，如月之恒，如日之升……嗯？太多了？那就当是提前送你未来的贺礼吧，若来年我还在你身边，便能为你准备更称心意的礼物了。",
+      "source": "zh/changli_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 19.66,
+      "event": "play_favor_word_changli_com_idle01",
+      "text": "（语气词）",
+      "source": "zh/changli_com_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 7.692,
+      "event": "play_favor_word_changli_com_idle02",
+      "text": "（语气词）",
+      "source": "zh/changli_com_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 7.822,
+      "event": "play_favor_word_changli_com_idle03",
+      "text": "此间当下，便是最好的时光了。",
+      "source": "zh/changli_com_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 13.965,
+      "event": "play_favor_word_changli_sys_introduction",
+      "text": "我是长离，今州令尹参事。久仰漂泊者大名，如今终于到了相见的时候，贵客若是在今州遇到什么不便，请务必告诉我。",
+      "source": "zh/changli_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 14.18,
+      "event": "play_favor_word_changli_sys_gacha",
+      "text": "尘世千古，方圆之间……与你棋逢对手，实乃大幸。",
+      "source": "zh/changli_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 1.347,
+      "event": "play_favor_word_changli_sys_jointeam_01",
+      "text": "入局之刻。",
+      "source": "zh/changli_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 3.241,
+      "event": "play_favor_word_changli_sys_jointeam_02",
+      "text": "计定于内，势成于外。",
+      "source": "zh/changli_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.102,
+      "event": "play_favor_word_changli_sys_jointeam_03",
+      "text": "这次的对手是谁呢？",
+      "source": "zh/changli_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 7.384,
+      "event": "play_favor_word_changli_sys_rankup01",
+      "text": "剑无成法，因敌变化而制胜……运筹布势亦有相通之处。",
+      "source": "zh/changli_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 10.189,
+      "event": "play_favor_word_changli_sys_rankup02",
+      "text": "哦？这种力量流动的感觉……与以往似有不同，陪我再练一遍，可好？",
+      "source": "zh/changli_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 19.475,
+      "event": "play_favor_word_changli_sys_rankup03",
+      "text": "师父仙去之后，我便在摸爬滚打中偷学百家之长，悟百家之道，被书斋老板满街追打也是常事，如今却能得你不求回报地倾囊相授，这对幼时的我来说，真是有些奢侈的幸福了。",
+      "source": "zh/changli_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 13.973,
+      "event": "play_favor_word_changli_sys_rankup04",
+      "text": "没想到对力量的控制还能有所精进，既承了你如此重的师恩，我也应该报答你才是，所以……你有什么愿望？",
+      "source": "zh/changli_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 24.939,
+      "event": "play_favor_word_changli_sys_rankup05",
+      "text": "从你身上习得之物，非珍贵二字所不能企及……我自以为生灭如常，但如今却觉得，蜉蝣若能在朝暮间触碰磐石的鸿鹄之志，亦是一件幸事。漂泊者，只要丹煌离火还能够燃烧，我就会一直在你身边。",
+      "source": "zh/changli_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 普攻·一.ogg",
+      "category": "战斗语音",
+      "title": "普攻·一",
+      "duration": 0.788,
+      "event": "play_favor_word_changli_bat_atk04_01",
+      "text": "洞若观火。",
+      "source": "zh/changli_bat_atk04_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 普攻·二.ogg",
+      "category": "战斗语音",
+      "title": "普攻·二",
+      "duration": 1.073,
+      "event": "play_favor_word_changli_bat_atksp04_01",
+      "text": "刃随神至。",
+      "source": "zh/changli_bat_atksp04_01.ogg"
+    },
+    {
+      "file": "战斗语音/03 普攻·三.ogg",
+      "category": "战斗语音",
+      "title": "普攻·三",
+      "duration": 1.109,
+      "event": "play_favor_word_changli_bat_atksp04_02",
+      "text": "心眼入神。",
+      "source": "zh/changli_bat_atksp04_02.ogg"
+    },
+    {
+      "file": "战斗语音/04 空中攻击.ogg",
+      "category": "战斗语音",
+      "title": "空中攻击",
+      "duration": 1.554,
+      "event": "play_favor_word_changli_bat_fallingatk02_01",
+      "text": "灰飞烟灭！",
+      "source": "zh/changli_bat_fallingatk02_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 2.184,
+      "event": "play_favor_word_changli_bat_skill_01",
+      "text": "离火，天倾。",
+      "source": "zh/changli_bat_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 2.275,
+      "event": "play_favor_word_changli_bat_skill_02",
+      "text": "炽翎，瞬烬。",
+      "source": "zh/changli_bat_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 2.003,
+      "event": "play_favor_word_changli_bat_skill_03",
+      "text": "侵分，灭形！",
+      "source": "zh/changli_bat_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.618,
+      "event": "play_favor_word_changli_bat_burst01_01",
+      "text": "丹煌行令。",
+      "source": "zh/changli_bat_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 3.092,
+      "event": "play_favor_word_changli_bat_burst01_02",
+      "text": "火急奉行。",
+      "source": "zh/changli_bat_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/10 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.706,
+      "event": "play_favor_word_changli_bat_burst01_03",
+      "text": "谁才是樊笼之鸟呢？",
+      "source": "zh/changli_bat_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/11 共鸣解放·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·四",
+      "duration": 0.725,
+      "event": "play_favor_word_changli_bat_burst02_01",
+      "text": "征！",
+      "source": "zh/changli_bat_burst02_01.ogg"
+    },
+    {
+      "file": "战斗语音/12 共鸣解放·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·五",
+      "duration": 0.694,
+      "event": "play_favor_word_changli_bat_burst02_02",
+      "text": "断。",
+      "source": "zh/changli_bat_burst02_02.ogg"
+    },
+    {
+      "file": "战斗语音/13 成功闪避.ogg",
+      "category": "战斗语音",
+      "title": "成功闪避",
+      "duration": 1.933,
+      "event": "play_favor_word_changli_bat_limitdodge_01",
+      "text": "慎勿轻速呀。",
+      "source": "zh/changli_bat_limitdodge_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 逆势回击.ogg",
+      "category": "战斗语音",
+      "title": "逆势回击",
+      "duration": 1.544,
+      "event": "play_favor_word_changli_bat_counteratk_01",
+      "text": "转圆从方。",
+      "source": "zh/changli_bat_counteratk_01.ogg"
+    },
+    {
+      "file": "战斗语音/15 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.543,
+      "event": "play_favor_word_changli_com_behitfly_01",
+      "text": "有些难办呐。",
+      "source": "zh/changli_com_behitfly_01.ogg"
+    },
+    {
+      "file": "战斗语音/16 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 3.134,
+      "event": "play_favor_word_changli_com_behitfly_02",
+      "text": "一着恶手……",
+      "source": "zh/changli_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/17 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 2.679,
+      "event": "play_favor_word_changli_com_behitfly_03",
+      "text": "无碍。",
+      "source": "zh/changli_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/18 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 3.058,
+      "event": "play_favor_word_changli_com_hpdown01",
+      "text": "弃子争先。",
+      "source": "zh/changli_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/19 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.356,
+      "event": "play_favor_word_changli_com_hpdown02",
+      "text": "无须担忧。",
+      "source": "zh/changli_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/20 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.758,
+      "event": "play_favor_word_changli_com_die_01",
+      "text": "生灭如常……",
+      "source": "zh/changli_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/21 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 2.41,
+      "event": "play_favor_word_changli_com_die_02",
+      "text": "失算了……",
+      "source": "zh/changli_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/22 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.367,
+      "event": "play_favor_word_changli_com_die_03",
+      "text": "逢危须弃，无妨……",
+      "source": "zh/changli_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/23 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.439,
+      "event": "play_favor_word_changli_bat_hxsummon",
+      "text": "显形。",
+      "source": "zh/changli_bat_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/24 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.112,
+      "event": "play_favor_word_changli_bat_hxchange",
+      "text": "万类化生。",
+      "source": "zh/changli_bat_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/25 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 1.661,
+      "event": "play_favor_word_changli_bat_qte01",
+      "text": "协契断金。",
+      "source": "zh/changli_bat_qte01.ogg"
+    },
+    {
+      "file": "战斗语音/26 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 0.969,
+      "event": "play_favor_word_changli_bat_qte02",
+      "text": "落翎！",
+      "source": "zh/changli_bat_qte02.ogg"
+    },
+    {
+      "file": "战斗语音/27 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.744,
+      "event": "play_favor_word_changli_com_engage",
+      "text": "来者不善呢。",
+      "source": "zh/changli_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/28 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 2.223,
+      "event": "play_favor_word_changli_com_fly_01",
+      "text": "乘风扶摇。",
+      "source": "zh/changli_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.15,
+      "event": "play_favor_word_changli_com_hook_01",
+      "text": "（语气词）",
+      "source": "zh/changli_com_hook_01.ogg"
+    },
+    {
+      "file": "战斗语音/30 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 1.839,
+      "event": "play_favor_word_changli_com_scan",
+      "text": "……找到了。",
+      "source": "zh/changli_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/31 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.68,
+      "event": "play_favor_word_changli_com_dash_01",
+      "text": "倍道兼行。",
+      "source": "zh/changli_com_dash_01.ogg"
+    },
+    {
+      "file": "战斗语音/32 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.024,
+      "event": "play_favor_word_changli_com_openbox_01",
+      "text": "是你喜欢的吗？",
+      "source": "zh/changli_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/33 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.18,
+      "event": "play_favor_word_changli_com_openbox_02",
+      "text": "嗯……亮晶晶的。",
+      "source": "zh/changli_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/34 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 1.203,
+      "event": "play_favor_word_changli_com_openbox_03",
+      "text": "对你有用便好。",
+      "source": "zh/changli_com_openbox_03.ogg"
+    }
+  ]
+}

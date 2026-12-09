@@ -1,0 +1,563 @@
+{
+  "id": "yuanwu",
+  "name": "渊武",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "eb7cfec98c07",
+  "updatedAt": "2026-12-09T07:52:01.869Z",
+  "counts": {
+    "daily": 31,
+    "battle": 30
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 16.899,
+      "event": "play_favor_word_yuanwu_to_player01",
+      "text": "你好，今日前来，是想锻炼呢，还是想做调养？当然，光是聊聊天也可以。稍等，我去为你沏一壶茶。",
+      "source": "zh/yuanwu_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 25.5,
+      "event": "play_favor_word_yuanwu_to_player02",
+      "text": "对于我们武者来说，锻炼当然很重要。但也不是所有人都需要锻炼，每个人都有适合自己的路子。毕竟，已经不是光靠拳头就能解决问题的时代了。又或者说，光靠拳头，从来就不能真正解决什么问题。",
+      "source": "zh/yuanwu_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 33.035,
+      "event": "play_favor_word_yuanwu_to_player03",
+      "text": "那些真真假假的传言……如果大家愿意谈论，我不会阻止。一来可以提供一些不算有趣的谈资，供大家消遣；二来可以放出风声，钓上几条不算聪明的鱼儿；三来……不管别人怎么说，你肯定都能保持自己的判断，又或者说，我接纳你对我的全部理解。",
+      "source": "zh/yuanwu_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 33.177,
+      "event": "play_favor_word_yuanwu_to_player04",
+      "text": "我确实伤害过别人，用拳头，以及拳头之外的东西。如果放着不管，会有更多无辜的人遭殃……有些事，还是让有经验的人来做比较好。啊，我无意解释那些传言，我只是觉得，是时候让你更了解我了，友谊是建立在充分的了解之上的。",
+      "source": "zh/yuanwu_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 24.858,
+      "event": "play_favor_word_yuanwu_to_player05",
+      "text": "都说生意场上无朋友，我确实很多年都没有遇到过你这般交心的朋友。拳馆不缺客人，但从客人到好友的，只有你一个。今后还请多多指教，吾友。",
+      "source": "zh/yuanwu_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 渊武的喜好.ogg",
+      "category": "日常语音",
+      "title": "渊武的喜好",
+      "duration": 11.301,
+      "event": "play_favor_word_yuanwu_taste",
+      "text": "尽情锻炼后来上一杯热腾腾的清茶，茶的清新淡雅可以缓解肌肉酸痛。很有效的，你也试试。",
+      "source": "zh/yuanwu_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 渊武的烦恼.ogg",
+      "category": "日常语音",
+      "title": "渊武的烦恼",
+      "duration": 14.433,
+      "event": "play_favor_word_yuanwu_worry",
+      "text": "今州地处边塞，天气变化难测，给小咪晾的鱼干没有那么容易保存……唔，我再想想别的法子。",
+      "source": "zh/yuanwu_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 16.745,
+      "event": "play_favor_word_yuanwu_food_favor",
+      "text": "今州烩做法简单，用料扎实。远走他乡时，这是我唯一能复刻出来的家乡味道了，怎么吃都吃不厌。",
+      "source": "zh/yuanwu_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 9.772,
+      "event": "play_favor_word_yuanwu_food_hate",
+      "text": "我不太擅长吃难嚼的东西……啊，跟牙口没关系，单纯就是不喜欢唇齿间黏黏糊糊的感觉。",
+      "source": "zh/yuanwu_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 10.135,
+      "event": "play_favor_word_yuanwu_dream",
+      "text": "先顾好这一方天地，有余裕的话，还想保八方平安吧，哈哈。",
+      "source": "zh/yuanwu_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 9.294,
+      "event": "play_favor_word_yuanwu_story_obj",
+      "text": "想知道保温杯里装的养生秘诀？哈哈，真的只是普通的热茶而已啊。",
+      "source": "zh/yuanwu_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 14.374,
+      "event": "play_favor_word_yuanwu_story_exp",
+      "text": "刚极易折，柔过无骨。刚柔并济、亦收亦放才能长久。练拳如此，经营如此，人生亦如此。",
+      "source": "zh/yuanwu_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于凌阳.ogg",
+      "category": "日常语音",
+      "title": "关于凌阳",
+      "duration": 16.148,
+      "event": "play_favor_word_yuanwu_about_lingyang",
+      "text": "凌阳经常来拳馆门口找小咪玩，每次来都会带几条新鲜的群彩。这应该是小咪陪他练习灵敏度的报酬吧，真是个懂事的孩子啊。",
+      "source": "zh/yuanwu_about_lingyang.ogg"
+    },
+    {
+      "file": "日常语音/14 关于鉴心.ogg",
+      "category": "日常语音",
+      "title": "关于鉴心",
+      "duration": 13.341,
+      "event": "play_favor_word_yuanwu_about_jianxin",
+      "text": "如果一餐简简单单的粥饭就能寻得鉴心这样的陪练，那可真是求之不得……啊，当然，就算不陪练，光是来吃饭也可以。",
+      "source": "zh/yuanwu_about_jianxin.ogg"
+    },
+    {
+      "file": "日常语音/15 关于丹瑾.ogg",
+      "category": "日常语音",
+      "title": "关于丹瑾",
+      "duration": 10.517,
+      "event": "play_favor_word_yuanwu_about_danjin",
+      "text": "能从丹瑾的剑招中感受到一股肃杀的剑气……有点担心这孩子背负了什么太过沉重的东西。",
+      "source": "zh/yuanwu_about_danjin.ogg"
+    },
+    {
+      "file": "日常语音/16 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 12.348,
+      "event": "play_favor_word_yuanwu_about_chixia",
+      "text": "每天开门，都能看到炽霞在街道中穿梭活跃的身影。嗯，我也不能输给年轻人啊。",
+      "source": "zh/yuanwu_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/17 关于漂泊者.ogg",
+      "category": "日常语音",
+      "title": "关于漂泊者",
+      "duration": 13.742,
+      "event": "play_favor_word_yuanwu_about_zhujue",
+      "text": "神采斐然，气韵自成。这份从容不迫的气度不是一朝一夕可以练就的。我能感觉到，你所经历的，远比我多得多。",
+      "source": "zh/yuanwu_about_zhujue.ogg"
+    },
+    {
+      "file": "日常语音/18 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 30.749,
+      "event": "play_favor_word_yuanwu_birthcele",
+      "text": "你平时总是东走西忙，生日就好好放松一下吧？订制按摩仪，特制清芬茶，还有未来一整年的健康管理表……身体是最重要的，在为他人奔忙之前，要先照顾好自己啊。",
+      "source": "zh/yuanwu_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/19 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 4.796,
+      "event": "play_favor_word_yuanwu_idle01",
+      "text": "嗯？呵......是闻到小鱼干的气味了吗？",
+      "source": "zh/yuanwu_idle01.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 10.307,
+      "event": "play_favor_word_yuanwu_idle02",
+      "text": "（语气词）",
+      "source": "zh/yuanwu_idle02.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 4.071,
+      "event": "play_favor_word_yuanwu_idle03",
+      "text": "（语气词）",
+      "source": "zh/yuanwu_idle03.ogg"
+    },
+    {
+      "file": "日常语音/22 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 16.531,
+      "event": "play_favor_word_yuanwu_introduction",
+      "text": "你好，我叫渊武，经营一家拳馆。店不算大，但每一个客人我都会用心对待。有空的话，欢迎过来坐坐。",
+      "source": "zh/yuanwu_introduction.ogg"
+    },
+    {
+      "file": "日常语音/23 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 8.632,
+      "event": "play_favor_word_yuanwu_get_card",
+      "text": "无论是锻炼身体，还是调息养生，有需要都可以来找我。",
+      "source": "zh/yuanwu_get_card.ogg"
+    },
+    {
+      "file": "日常语音/24 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.435,
+      "event": "play_favor_word_yuanwu_join_team_01",
+      "text": "蓄势待发。",
+      "source": "zh/yuanwu_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 1.806,
+      "event": "play_favor_word_yuanwu_join_team_02",
+      "text": "希望能帮上你的忙。",
+      "source": "zh/yuanwu_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.66,
+      "event": "play_favor_word_yuanwu_join_team_03",
+      "text": "偶尔散散心也不错。",
+      "source": "zh/yuanwu_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/27 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 12.476,
+      "event": "play_favor_word_yuanwu_rankup01",
+      "text": "久违的酥麻感在周身脉络里游走……这就是你的力量？呵呵，看来要花些时间适应了。",
+      "source": "zh/yuanwu_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 16.35,
+      "event": "play_favor_word_yuanwu_rankup02",
+      "text": "适应之后，这股力量又强大又柔顺，倒是和雷煌拳有共通之处。",
+      "source": "zh/yuanwu_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 10.211,
+      "event": "play_favor_word_yuanwu_rankup03",
+      "text": "不仅拳法精进不少，就连雷光都更加闪耀。托你的福，兴许能多摆平几桩不平之事。",
+      "source": "zh/yuanwu_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 19.751,
+      "event": "play_favor_word_yuanwu_rankup04",
+      "text": "多谢你，这样的力量，让我感觉自己回到了最年轻气盛之时。都说时光是最宝贵的财富，那你给予我的力量岂不是无价之宝？呵呵，容我好好想一想，该怎么回礼才好。",
+      "source": "zh/yuanwu_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 24.358,
+      "event": "play_favor_word_yuanwu_rankup05",
+      "text": "既然你赠予了我珍贵的宝物，那我也应该回敬相配的礼物——拿着这枚茶宠，你可以尽情使用瑝珑境内任何一家武馆、茶庄。而且……只要把它递给掌柜，无论发生什么状况，我都会尽快赶到你身旁。",
+      "source": "zh/yuanwu_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.099,
+      "event": "play_favor_word_yuanwu_skill_01",
+      "text": "霆霓。",
+      "source": "zh/yuanwu_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.199,
+      "event": "play_favor_word_yuanwu_skill_02",
+      "text": "闪影。",
+      "source": "zh/yuanwu_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.215,
+      "event": "play_favor_word_yuanwu_skill_03",
+      "text": "掣电。",
+      "source": "zh/yuanwu_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣技能·四.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·四",
+      "duration": 1.146,
+      "event": "play_favor_word_yuanwu_skill_04",
+      "text": "雳卦于掌。",
+      "source": "zh/yuanwu_skill_04.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣技能·五.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·五",
+      "duration": 1.506,
+      "event": "play_favor_word_yuanwu_skill_05",
+      "text": "意达八方。",
+      "source": "zh/yuanwu_skill_05.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣技能·六.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·六",
+      "duration": 1.453,
+      "event": "play_favor_word_yuanwu_skill_06",
+      "text": "收亦是放。",
+      "source": "zh/yuanwu_skill_06.ogg"
+    },
+    {
+      "file": "战斗语音/07 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.377,
+      "event": "play_favor_word_yuanwu_burst_skill_01",
+      "text": "雷霆万钧！",
+      "source": "zh/yuanwu_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.512,
+      "event": "play_favor_word_yuanwu_burst_skill_02",
+      "text": "重耀晦光！",
+      "source": "zh/yuanwu_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 1.687,
+      "event": "play_favor_word_yuanwu_burst_skill_03",
+      "text": "烁影极意！",
+      "source": "zh/yuanwu_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2.643,
+      "event": "play_favor_word_yuanwu_behit_fly_01",
+      "text": "无妨。",
+      "source": "zh/yuanwu_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2.041,
+      "event": "play_favor_word_yuanwu_behit_fly_02",
+      "text": "再来。",
+      "source": "zh/yuanwu_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 1.462,
+      "event": "play_favor_word_yuanwu_behit_fly_03",
+      "text": "（语气词）",
+      "source": "zh/yuanwu_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.861,
+      "event": "play_favor_word_yuanwu_hp70",
+      "text": "轻伤，不必在意。",
+      "source": "zh/yuanwu_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/14 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.595,
+      "event": "play_favor_word_yuanwu_hp50",
+      "text": "尚能坚持。",
+      "source": "zh/yuanwu_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/15 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.772,
+      "event": "play_favor_word_yuanwu_hp30",
+      "text": "亟需休整。",
+      "source": "zh/yuanwu_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/16 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 0.721,
+      "event": "play_favor_word_yuanwu_die_01",
+      "text": "（语气词）",
+      "source": "zh/yuanwu_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.797,
+      "event": "play_favor_word_yuanwu_die_02",
+      "text": "雷暴……将息……",
+      "source": "zh/yuanwu_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 4.5,
+      "event": "play_favor_word_yuanwu_die_03",
+      "text": "刚极……易折……",
+      "source": "zh/yuanwu_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.64,
+      "event": "play_favor_word_yuanwu_hx_summon",
+      "text": "为我所用。",
+      "source": "zh/yuanwu_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/20 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.253,
+      "event": "play_favor_word_yuanwu_hx_change",
+      "text": "混淆视听。",
+      "source": "zh/yuanwu_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/21 变奏技能.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能",
+      "duration": 1.411,
+      "event": "play_favor_word_yuanwu_qte",
+      "text": "协同作战。",
+      "source": "zh/yuanwu_qte.ogg"
+    },
+    {
+      "file": "战斗语音/22 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 0.722,
+      "event": "play_favor_word_yuanwu_enter_battle",
+      "text": "当心。",
+      "source": "zh/yuanwu_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/23 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 1.314,
+      "event": "play_favor_word_yuanwu_fly",
+      "text": "随风而行。",
+      "source": "zh/yuanwu_fly.ogg"
+    },
+    {
+      "file": "战斗语音/24 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 1.591,
+      "event": "play_favor_word_yuanwu_hook",
+      "text": "迅如雷闪。",
+      "source": "zh/yuanwu_hook.ogg"
+    },
+    {
+      "file": "战斗语音/25 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 3.26,
+      "event": "play_favor_word_yuanwu_scan",
+      "text": "好东西，收着吧。",
+      "source": "zh/yuanwu_scan.ogg"
+    },
+    {
+      "file": "战斗语音/26 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 0.512,
+      "event": "play_favor_word_yuanwu_dash",
+      "text": "（语气词）",
+      "source": "zh/yuanwu_dash.ogg"
+    },
+    {
+      "file": "战斗语音/27 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 1.216,
+      "event": "play_favor_word_yuanwu_fast_run",
+      "text": "（语气词）",
+      "source": "zh/yuanwu_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3.278,
+      "event": "play_favor_word_yuanwu_chest_01",
+      "text": "有什么能用的可以收起来，以备不时之需。",
+      "source": "zh/yuanwu_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/29 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.578,
+      "event": "play_favor_word_yuanwu_chest_02",
+      "text": "合你心意便好。",
+      "source": "zh/yuanwu_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/30 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.266,
+      "event": "play_favor_word_yuanwu_chest_03",
+      "text": "意外之喜。",
+      "source": "zh/yuanwu_chest_03.ogg"
+    }
+  ]
+}

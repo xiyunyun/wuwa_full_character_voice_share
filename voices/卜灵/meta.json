@@ -1,0 +1,680 @@
+{
+  "id": "buling",
+  "name": "卜灵",
+  "quality": 4,
+  "avatar": "头像.png",
+  "voiceVersion": "c2b538d34196",
+  "updatedAt": "2026-12-09T07:52:02.348Z",
+  "counts": {
+    "daily": 32,
+    "battle": 42
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 37.525,
+      "event": "play_favor_word_buling_sys_toplayer01",
+      "text": "我找到个新的遗址，要不要一起去探险？等等，让我先在论坛上开个新帖，起个有噱头的名字。五旬老太为何深夜在废墟中徘徊？城市极阴处为何溢出诡异黑气？你觉得哪个比较好？一会记得扮演出很怕鬼的样子哦，我相信你可以。你问结果是什么？哈哈哈，当然是等大家的好奇心被钓上来之后再最后讲清原因，打破大家的幻想。来来，我先教你一些最新的论坛黑话。",
+      "source": "zh/buling_sys_toplayer01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 31.003,
+      "event": "play_favor_word_buling_sys_toplayer02",
+      "text": "越危急的时刻似乎越能全神贯注、有所精进。我很久没有在道馆里专心修行过了，平时也习惯避免冲突和战斗的发生，可每一次与残响对抗时，越危险的境地，越是没有人敢靠近和打扰的地方，我反而会更容易把心放空，认真起来，短暂重归澄净，心神合一凝聚于术法之上。这应该也可以算是认真的修行吧？",
+      "source": "zh/buling_sys_toplayer02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 27.541,
+      "event": "play_favor_word_buling_sys_toplayer03",
+      "text": "以一己之力窥探天机是最有意思的事！我也和其他人一样，对自己的命运感到好奇，但算人不算己是规矩。虽然我并不相信窥探自身命运会遭到天谴、福报折损，但是一旦有结果，自己正在践行的存世之道必将受到影响。相比之下，还是放下好奇比较好，我想凭我自己所想而活着。",
+      "source": "zh/buling_sys_toplayer03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 29.736,
+      "event": "play_favor_word_buling_sys_toplayer04",
+      "text": "云游四方的好处就是可以到访许多地方，体验许多当地特殊的文化和乐趣。我每次都玩到钱袋见底才开始接单工作，可总是做不了几单又会忍不住把钱全部花光。其实我是个胆小的人，因为不止见过众多繁华的地区，还见了太多覆灭的城市，所以只敢感受当下，不愿意考虑过于遥远的未来。",
+      "source": "zh/buling_sys_toplayer04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 25.711,
+      "event": "play_favor_word_buling_sys_toplayer05",
+      "text": "第一次见我摘下耳机的样子吗？唔……也是，我们之前的相遇似乎都是在没有危险的地方。嘿嘿，其实它是为了保护我而存在的。之前摘下都是为了定位到残象所在，这一次，是为了听清你的声音。听我讲了这么久，这次该老板讲讲自己的事了吧？",
+      "source": "zh/buling_sys_toplayer05.ogg"
+    },
+    {
+      "file": "日常语音/06 卜灵的喜好.ogg",
+      "category": "日常语音",
+      "title": "卜灵的喜好",
+      "duration": 5.04,
+      "event": "play_favor_word_buling_sys_taste",
+      "text": "打游戏啊，黑海岸里有好多游戏卡带呢。有时间的话，我们联机？",
+      "source": "zh/buling_sys_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 卜灵的烦恼.ogg",
+      "category": "日常语音",
+      "title": "卜灵的烦恼",
+      "duration": 20.494,
+      "event": "play_favor_word_buling_sys_worry",
+      "text": "好像已经很多年没有回过道馆了，回去当然是想回去的啦，不过……万一回去之后师父考察我这些年道法术式、拳脚功夫有没有长进，我……呃……总之，我肯定不是不敢回去！我只是云游四方的修行还没有完成。",
+      "source": "zh/buling_sys_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 10.591,
+      "event": "play_favor_word_buling_sys_foodlike",
+      "text": "鱼丝面味道老灵了，烧好的面放在高汤里，再加上鱼丝做浇头，啧啧……梦州特色美食，你一定要尝尝。",
+      "source": "zh/buling_sys_foodlike.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 6.622,
+      "event": "play_favor_word_buling_sys_foodhate",
+      "text": "一口辣椒吃下去，浑身上下直冒火，肚子疼上一天一夜。",
+      "source": "zh/buling_sys_foodhate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 9.514,
+      "event": "play_favor_word_buling_sys_dream",
+      "text": "“驱鬼方士”这个名号源自人们对残象和不可测的危险的恐惧，什么时候卜灵让这个名号不灵了，那才好。",
+      "source": "zh/buling_sys_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 26.036,
+      "event": "play_favor_word_buling_sys_storyobj",
+      "text": "这个耳机是研究院的朋友帮我改装的，它可以隔绝残象的频率，让我平时免受杂音干扰。只有接到大单，上门“驱鬼”时我才会摘下来，聆听、定位未成型残象的方位。不过耳机里平时可未必一直没声音哦，它现在就在放歌，你要听吗？造想乐队的新歌，“我们要逃至天际——去寻找红树——”",
+      "source": "zh/buling_sys_storyobj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 20.674,
+      "event": "play_favor_word_buling_sys_storyexp",
+      "text": "在这个世界上，不止残象能杀人，恐惧也能杀人；不止医生能救人，相信也能救人。有时，执着地告诉人们世间无鬼，是为了从恐惧中救人。有时，坚定地告诉人们世间有鬼，是为了从绝望中救人。",
+      "source": "zh/buling_sys_storyexp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于鉴心.ogg",
+      "category": "日常语音",
+      "title": "关于鉴心",
+      "duration": 25.582,
+      "event": "play_favor_word_buling_sys_about_jianxin",
+      "text": "她和我一样，偏科得厉害。上次各门比武大会时，十陵道长说她是只知出拳的一根筋，我刚想试她一试，不知何时出现的掌风就直接击碎了我的阵法与符箓。不过！硬拳头本来就不是我的强项，借力打力才是明智之举。我看以她的心性，说不定下次都不需要出力，耍耍嘴皮就能赢她一次……？",
+      "source": "zh/buling_sys_about_jianxin.ogg"
+    },
+    {
+      "file": "日常语音/14 关于釉瑚.ogg",
+      "category": "日常语音",
+      "title": "关于釉瑚",
+      "duration": 31.452,
+      "event": "play_favor_word_buling_sys_about_youhu",
+      "text": "釉瑚大师帮我的不少客户鉴定过宝贝，消除他们心中的恐惧与疑虑，可她对我从来不像对别人那样认真。她上次拿出个崭新的蛋壳陶杯对我说胎薄均匀，颜色纯正，是上古时代的珍宝，五百贝币得之已是大赚。我说这陶杯邪阴相伴，有些不祥，或需七百贝币请符镇压才可保持有者日日平安。你猜，最后结果如何？",
+      "source": "zh/buling_sys_about_youhu.ogg"
+    },
+    {
+      "file": "日常语音/15 关于秋水.ogg",
+      "category": "日常语音",
+      "title": "关于秋水",
+      "duration": 27.328,
+      "event": "play_favor_word_buling_sys_about_qiushui",
+      "text": "我们没见过几面，可我却总觉得他是个很熟悉的朋友。为什么？因为我本以为自己游历四方拥有的朋友已经够多了，他认识的人却比我还要多！无论走到哪里，我都能在朋友口中听到他的名字。那个理论怎么说的来着，世界上任意两个人都可以通过几个人相识？那我们大概会经常同时出现在很多人的相识链上吧。",
+      "source": "zh/buling_sys_about_qiushui.ogg"
+    },
+    {
+      "file": "日常语音/16 关于椿.ogg",
+      "category": "日常语音",
+      "title": "关于椿",
+      "duration": 21.736,
+      "event": "play_favor_word_buling_sys_about_chun",
+      "text": "她嘛……是个有意思的人。加入黑海岸之前，她曾经对我出手，我哪里打得过她，当然脚底抹油立刻开溜，她紧追不舍，很快就跑到了我引她到达的残象聚集之处。她陷在残象中仰头对着我笑，我坐在树上对着她笑……有意思，有意思极了。",
+      "source": "zh/buling_sys_about_chun.ogg"
+    },
+    {
+      "file": "日常语音/17 关于安可.ogg",
+      "category": "日常语音",
+      "title": "关于安可",
+      "duration": 29.05,
+      "event": "play_favor_word_buling_sys_about_anke",
+      "text": "每次去探索鬼怪故事发生地，我都喜欢叫她一起去。她不害怕，还喜欢新的冒险，有时在论坛上同步转播探险过程，她还会自己创造一些故事情节，自带演出效果吸引人们前来观看。等到揭露并无鬼怪的真相时，我们会一起躲在屏幕后面大笑，然后销号失踪。你想知道我们在论坛上的昵称？我叫地上仙，她叫天下咩。",
+      "source": "zh/buling_sys_about_anke.ogg"
+    },
+    {
+      "file": "日常语音/18 关于守岸人.ogg",
+      "category": "日常语音",
+      "title": "关于守岸人",
+      "duration": 13.258,
+      "event": "play_favor_word_buling_sys_about_shouanren",
+      "text": "扼守不入，万象之外……可脱身出世未必是好事。这不是卜算的结果。我算不到她，但看得到啊。",
+      "source": "zh/buling_sys_about_shouanren.ogg"
+    },
+    {
+      "file": "日常语音/19 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 27.86,
+      "event": "play_favor_word_buling_sys_birthcele",
+      "text": "今天是你的生日？嚯……这样的生辰八字可真不多见！嘿嘿，我曾经说过，你是破局之人，现在看来，这所谓的局，可还要大得多呢。嗯？哎呀你别想得太沉重，我的意思是这是我见过最好的命数了！什么都别担心，相信你自己就会事事顺遂的，生日快乐！",
+      "source": "zh/buling_sys_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 24.378,
+      "event": "play_favor_word_buling_idle_idle01",
+      "text": "让我算算这里的气运如何，嗯……哦？唉……哈，我就知道！",
+      "source": "zh/buling_idle_idle01.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 21.692,
+      "event": "play_favor_word_buling_idle_idle02",
+      "text": "有人回帖了？嗯？什么？不相信我的话！唉，真固执……",
+      "source": "zh/buling_idle_idle02.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 13.045,
+      "event": "play_favor_word_buling_idle_idle03",
+      "text": "唔……丢掉的宝贝在……嗯？嘿，找到了。",
+      "source": "zh/buling_idle_idle03.ogg"
+    },
+    {
+      "file": "日常语音/23 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 6.119,
+      "event": "play_favor_word_buling_sys_introduction",
+      "text": "梦州方士卜灵不仅卜卦灵，驱鬼祈福，测字解签，法宝符箓……样样都灵！",
+      "source": "zh/buling_sys_introduction.ogg"
+    },
+    {
+      "file": "日常语音/24 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 3.878,
+      "event": "play_favor_word_buling_sys_gacha",
+      "text": "老板，今天想咨询什么项目？",
+      "source": "zh/buling_sys_gacha.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 2.448,
+      "event": "play_favor_word_buling_sys_jointeam_01",
+      "text": "卜灵在场，万事都灵的啦。",
+      "source": "zh/buling_sys_jointeam_01.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 1.97,
+      "event": "play_favor_word_buling_sys_jointeam_02",
+      "text": "今日宜出行。",
+      "source": "zh/buling_sys_jointeam_02.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 1.336,
+      "event": "play_favor_word_buling_sys_jointeam_03",
+      "text": "去点有意思的地方吧！",
+      "source": "zh/buling_sys_jointeam_03.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 5.709,
+      "event": "play_favor_word_buling_sys_rankup01",
+      "text": "云篆成书，气贯符胆，符画落笔如有神助。",
+      "source": "zh/buling_sys_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 7.298,
+      "event": "play_favor_word_buling_sys_rankup02",
+      "text": "天地万物，本音清朗，今后再出言念咒，威力会大大增强吧！",
+      "source": "zh/buling_sys_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 7.086,
+      "event": "play_favor_word_buling_sys_rankup03",
+      "text": "炁印交辉，灵窍通明，这下指掌掐诀可做到真正的千变万化了。",
+      "source": "zh/buling_sys_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 8.398,
+      "event": "play_favor_word_buling_sys_rankup04",
+      "text": "踏罡合度，步转阴阳，地脉天罡的气机流转已皆在我身！",
+      "source": "zh/buling_sys_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 26.738,
+      "event": "play_favor_word_buling_sys_rankup05",
+      "text": "多次点化后，我好像在你身上探到了些过往没算到的东西。似有困境，却……看不清明。师父说，若是我无法看清，那必是这世间最为高深之事。没关系，即便我对于它而言只是沧海一粟，等到能看清的那一天，也定会帮你一起，破枷锁，换命局。",
+      "source": "zh/buling_sys_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 重击·一.ogg",
+      "category": "战斗语音",
+      "title": "重击·一",
+      "duration": 0.951,
+      "event": "play_favor_word_buling_atk_heavyatk01_a_01",
+      "text": "过山雷鸣。",
+      "source": "zh/buling_atk_heavyatk01_a_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 重击·二.ogg",
+      "category": "战斗语音",
+      "title": "重击·二",
+      "duration": 0.98,
+      "event": "play_favor_word_buling_atk_heavyatk01_a_02",
+      "text": "雷诀，破。",
+      "source": "zh/buling_atk_heavyatk01_a_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 重击·三.ogg",
+      "category": "战斗语音",
+      "title": "重击·三",
+      "duration": 0.91,
+      "event": "play_favor_word_buling_atk_heavyatk01_a_03",
+      "text": "借力打力。",
+      "source": "zh/buling_atk_heavyatk01_a_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 重击·四.ogg",
+      "category": "战斗语音",
+      "title": "重击·四",
+      "duration": 0.973,
+      "event": "play_favor_word_buling_atk_heavyatk01_b_01",
+      "text": "灵符，去。",
+      "source": "zh/buling_atk_heavyatk01_b_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 重击·五.ogg",
+      "category": "战斗语音",
+      "title": "重击·五",
+      "duration": 1.03,
+      "event": "play_favor_word_buling_atk_heavyatk01_b_02",
+      "text": "颐卦，变。",
+      "source": "zh/buling_atk_heavyatk01_b_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 重击·六.ogg",
+      "category": "战斗语音",
+      "title": "重击·六",
+      "duration": 0.947,
+      "event": "play_favor_word_buling_atk_heavyatk01_b_03",
+      "text": "雷出山中。",
+      "source": "zh/buling_atk_heavyatk01_b_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 重击·七.ogg",
+      "category": "战斗语音",
+      "title": "重击·七",
+      "duration": 1.004,
+      "event": "play_favor_word_buling_atk_heavyatk02_a_01",
+      "text": "双雷相叠。",
+      "source": "zh/buling_atk_heavyatk02_a_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 重击·八.ogg",
+      "category": "战斗语音",
+      "title": "重击·八",
+      "duration": 0.965,
+      "event": "play_favor_word_buling_atk_heavyatk02_a_02",
+      "text": "给你回回血。",
+      "source": "zh/buling_atk_heavyatk02_a_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 重击·九.ogg",
+      "category": "战斗语音",
+      "title": "重击·九",
+      "duration": 0.861,
+      "event": "play_favor_word_buling_atk_heavyatk02_a_03",
+      "text": "喘口气吧。",
+      "source": "zh/buling_atk_heavyatk02_a_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 重击·十.ogg",
+      "category": "战斗语音",
+      "title": "重击·十",
+      "duration": 0.912,
+      "event": "play_favor_word_buling_atk_heavyatk02_b_01",
+      "text": "二山相重。",
+      "source": "zh/buling_atk_heavyatk02_b_01.ogg"
+    },
+    {
+      "file": "战斗语音/11 重击·十一.ogg",
+      "category": "战斗语音",
+      "title": "重击·十一",
+      "duration": 0.689,
+      "event": "play_favor_word_buling_atk_heavyatk02_b_02",
+      "text": "安静。",
+      "source": "zh/buling_atk_heavyatk02_b_02.ogg"
+    },
+    {
+      "file": "战斗语音/12 重击·十二.ogg",
+      "category": "战斗语音",
+      "title": "重击·十二",
+      "duration": 1.035,
+      "event": "play_favor_word_buling_atk_heavyatk02_b_03",
+      "text": "加点生命值。",
+      "source": "zh/buling_atk_heavyatk02_b_03.ogg"
+    },
+    {
+      "file": "战斗语音/13 重击·十三.ogg",
+      "category": "战斗语音",
+      "title": "重击·十三",
+      "duration": 11.14,
+      "event": "play_favor_word_buling_atk_heavyatk03_01",
+      "text": "太贪心了吗……",
+      "source": "zh/buling_atk_heavyatk03_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 重击·十四.ogg",
+      "category": "战斗语音",
+      "title": "重击·十四",
+      "duration": 11.113,
+      "event": "play_favor_word_buling_atk_heavyatk03_02",
+      "text": "没人看到吧？",
+      "source": "zh/buling_atk_heavyatk03_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 重击·十五.ogg",
+      "category": "战斗语音",
+      "title": "重击·十五",
+      "duration": 10.14,
+      "event": "play_favor_word_buling_atk_heavyatk03_03",
+      "text": "手生，有点手生了……",
+      "source": "zh/buling_atk_heavyatk03_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 0.384,
+      "event": "play_favor_word_buling_skill_skill01_01",
+      "text": "听雷！​​",
+      "source": "zh/buling_skill_skill01_01.ogg"
+    },
+    {
+      "file": "战斗语音/17 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 0.384,
+      "event": "play_favor_word_buling_skill_skill01_02",
+      "text": "诛灭！",
+      "source": "zh/buling_skill_skill01_02.ogg"
+    },
+    {
+      "file": "战斗语音/18 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 0.487,
+      "event": "play_favor_word_buling_skill_skill01_03",
+      "text": "禁恶！",
+      "source": "zh/buling_skill_skill01_03.ogg"
+    },
+    {
+      "file": "战斗语音/19 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 2.789,
+      "event": "play_favor_word_buling_burst_burst01_01",
+      "text": "五雷发声，敕妖灭形！",
+      "source": "zh/buling_burst_burst01_01.ogg"
+    },
+    {
+      "file": "战斗语音/20 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.806,
+      "event": "play_favor_word_buling_burst_burst01_02",
+      "text": "雷霆号令，通彻幽冥！",
+      "source": "zh/buling_burst_burst01_02.ogg"
+    },
+    {
+      "file": "战斗语音/21 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 2.69,
+      "event": "play_favor_word_buling_burst_burst01_03",
+      "text": "天雷引动，万鬼无踪！",
+      "source": "zh/buling_burst_burst01_03.ogg"
+    },
+    {
+      "file": "战斗语音/22 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 2.343,
+      "event": "play_favor_word_buling_skill_qte_01",
+      "text": "诸邪退散。",
+      "source": "zh/buling_skill_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/23 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 2.849,
+      "event": "play_favor_word_buling_skill_qte_02",
+      "text": "代天奉行。",
+      "source": "zh/buling_skill_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/24 变奏技能·三.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·三",
+      "duration": 2.727,
+      "event": "play_favor_word_buling_skill_qte_03",
+      "text": "召请神助。",
+      "source": "zh/buling_skill_qte_03.ogg"
+    },
+    {
+      "file": "战斗语音/25 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 1.952,
+      "event": "play_favor_word_buling_com_behitfly_02",
+      "text": "倒霉。",
+      "source": "zh/buling_com_behitfly_02.ogg"
+    },
+    {
+      "file": "战斗语音/26 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 1.555,
+      "event": "play_favor_word_buling_com_behitfly_03",
+      "text": "麻烦。",
+      "source": "zh/buling_com_behitfly_03.ogg"
+    },
+    {
+      "file": "战斗语音/27 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 0.832,
+      "event": "play_favor_word_buling_com_hpdown01",
+      "text": "小意思。",
+      "source": "zh/buling_com_hpdown01.ogg"
+    },
+    {
+      "file": "战斗语音/28 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 1.037,
+      "event": "play_favor_word_buling_com_hpdown02",
+      "text": "我可要认真了。",
+      "source": "zh/buling_com_hpdown02.ogg"
+    },
+    {
+      "file": "战斗语音/29 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 1.712,
+      "event": "play_favor_word_buling_com_hpdown03",
+      "text": "我的护身符呢？",
+      "source": "zh/buling_com_hpdown03.ogg"
+    },
+    {
+      "file": "战斗语音/30 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 2.115,
+      "event": "play_favor_word_buling_com_die_01",
+      "text": "术法有尽……",
+      "source": "zh/buling_com_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/31 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 1.916,
+      "event": "play_favor_word_buling_com_die_02",
+      "text": "上神怜我……",
+      "source": "zh/buling_com_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/32 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 2.038,
+      "event": "play_favor_word_buling_com_die_03",
+      "text": "不可从命……",
+      "source": "zh/buling_com_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/33 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 0.737,
+      "event": "play_favor_word_buling_com_hxsummon",
+      "text": "真灵听令。",
+      "source": "zh/buling_com_hxsummon.ogg"
+    },
+    {
+      "file": "战斗语音/34 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.485,
+      "event": "play_favor_word_buling_com_hxchange",
+      "text": "护身化形。",
+      "source": "zh/buling_com_hxchange.ogg"
+    },
+    {
+      "file": "战斗语音/35 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 1.43,
+      "event": "play_favor_word_buling_com_engage",
+      "text": "有“鬼”么赶跑就好啦。",
+      "source": "zh/buling_com_engage.ogg"
+    },
+    {
+      "file": "战斗语音/36 滑翔·一.ogg",
+      "category": "战斗语音",
+      "title": "滑翔·一",
+      "duration": 1.043,
+      "event": "play_favor_word_buling_com_fly_01",
+      "text": "游逛四方！",
+      "source": "zh/buling_com_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/37 滑翔·二.ogg",
+      "category": "战斗语音",
+      "title": "滑翔·二",
+      "duration": 0.73,
+      "event": "play_favor_word_buling_com_fly_02",
+      "text": "呜呼——",
+      "source": "zh/buling_com_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/38 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 0.989,
+      "event": "play_favor_word_buling_com_scan",
+      "text": "大吉大利！",
+      "source": "zh/buling_com_scan.ogg"
+    },
+    {
+      "file": "战斗语音/39 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 1.246,
+      "event": "play_favor_word_buling_com_accelerate",
+      "text": "时至而行！",
+      "source": "zh/buling_com_accelerate.ogg"
+    },
+    {
+      "file": "战斗语音/40 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 1.153,
+      "event": "play_favor_word_buling_com_openbox_01",
+      "text": "早就算到啦。",
+      "source": "zh/buling_com_openbox_01.ogg"
+    },
+    {
+      "file": "战斗语音/41 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 2.243,
+      "event": "play_favor_word_buling_com_openbox_02",
+      "text": "正财大运，吉时也。",
+      "source": "zh/buling_com_openbox_02.ogg"
+    },
+    {
+      "file": "战斗语音/42 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 2.651,
+      "event": "play_favor_word_buling_com_openbox_03",
+      "text": "好东西！拍照，发帖！",
+      "source": "zh/buling_com_openbox_03.ogg"
+    }
+  ]
+}

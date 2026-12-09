@@ -1,0 +1,554 @@
+{
+  "id": "jueyuan",
+  "name": "维里奈",
+  "quality": 5,
+  "avatar": "头像.png",
+  "voiceVersion": "8e44bda94a8b",
+  "updatedAt": "2026-12-09T07:52:03.386Z",
+  "counts": {
+    "daily": 32,
+    "battle": 28
+  },
+  "lines": [
+    {
+      "file": "日常语音/01 心声·一.ogg",
+      "category": "日常语音",
+      "title": "心声·一",
+      "duration": 17.5,
+      "event": "play_favor_word_weilinai_to_player01",
+      "text": "你知道吗，你身边的那束小花很喜欢你哦，我都听到了。植物的语言安静但真诚，我可以把它们说的话讲给你听。",
+      "source": "zh/weilinai_to_player01.ogg"
+    },
+    {
+      "file": "日常语音/02 心声·二.ogg",
+      "category": "日常语音",
+      "title": "心声·二",
+      "duration": 27,
+      "event": "play_favor_word_weilinai_to_player02",
+      "text": "上次深夜在无光之森周围遇到了我？不好意思，我都没注意到，当时应该在等待一朵夜息香盛开吧。对于花朵来说，绽放的瞬间花了它们一生的努力，要是有人记下来，也许它们也会感到开心呢？",
+      "source": "zh/weilinai_to_player02.ogg"
+    },
+    {
+      "file": "日常语音/03 心声·三.ogg",
+      "category": "日常语音",
+      "title": "心声·三",
+      "duration": 29,
+      "event": "play_favor_word_weilinai_to_player03",
+      "text": "当、当然可以不说植物相关的话题，我也不是什么时候都呆在花房里。嗯、嗯......你喜欢吃森栖锅吗，里面的菌菇种类……啊、诶？这、菌菇可不算植物，是真菌哦！",
+      "source": "zh/weilinai_to_player03.ogg"
+    },
+    {
+      "file": "日常语音/04 心声·四.ogg",
+      "category": "日常语音",
+      "title": "心声·四",
+      "duration": 12.5,
+      "event": "play_favor_word_weilinai_to_player04",
+      "text": "不忙的时候，要不要一起出去转转？不带任何目的乱转的话，也许世界都会不一样了呢。要试试吗？",
+      "source": "zh/weilinai_to_player04.ogg"
+    },
+    {
+      "file": "日常语音/05 心声·五.ogg",
+      "category": "日常语音",
+      "title": "心声·五",
+      "duration": 35,
+      "event": "play_favor_word_weilinai_to_player05",
+      "text": "说起来，我们两个就像被风吹向天空的蒲公英种子，可能会经历水土不服、风吹雨淋，也有可能在某个雨后彩虹的日子落地发芽。漂泊者，同为异乡人，希望你无论何时，身处何地，都对下一秒抱有期待。我想这就是生命的意义吧。",
+      "source": "zh/weilinai_to_player05.ogg"
+    },
+    {
+      "file": "日常语音/06 维里奈的喜好.ogg",
+      "category": "日常语音",
+      "title": "维里奈的喜好",
+      "duration": 33,
+      "event": "play_favor_word_weilinai_taste",
+      "text": "没事的时候，我会喜欢一个人到处走走。今州城里的每一片砖瓦都有些不同，有些缝隙里还生着一些坚强的小花。小巷里的摊点总是人很多，热腾腾上升的蒸汽让大家都很开心。看着这些，我就觉得这里有种、有种……“烟火气”？是这样说吗？",
+      "source": "zh/weilinai_taste.ogg"
+    },
+    {
+      "file": "日常语音/07 维里奈的烦恼.ogg",
+      "category": "日常语音",
+      "title": "维里奈的烦恼",
+      "duration": 31.809,
+      "event": "play_favor_word_weilinai_worry",
+      "text": "总有人拿终端生成的图片，说这是新发现的植物……虽然大家想看到新鲜东西的想法是好的，但这样总会误导别人吧。科普工作容不得半点马虎的，我总想着帮大家分辨这些，可是……还是不够，要怎么做呢……",
+      "source": "zh/weilinai_worry.ogg"
+    },
+    {
+      "file": "日常语音/08 喜欢的食物.ogg",
+      "category": "日常语音",
+      "title": "喜欢的食物",
+      "duration": 14.5,
+      "event": "play_favor_word_weilinai_food_favor",
+      "text": "妈妈说过，喝牛奶能让人长高，就像花草也要喝营养液一样？不过牛奶喝起来让人暖乎乎的，大概就是幸福的感觉吧。",
+      "source": "zh/weilinai_food_favor.ogg"
+    },
+    {
+      "file": "日常语音/09 讨厌的食物.ogg",
+      "category": "日常语音",
+      "title": "讨厌的食物",
+      "duration": 15,
+      "event": "play_favor_word_weilinai_food_hate",
+      "text": "我不太喜欢吃太大份太多油的食物，比如说牛排之类的……倒不是说这些不好吃，只是吃不完的话，会很浪费，那样可不好……",
+      "source": "zh/weilinai_food_hate.ogg"
+    },
+    {
+      "file": "日常语音/10 抱负和理想.ogg",
+      "category": "日常语音",
+      "title": "抱负和理想",
+      "duration": 17.561,
+      "event": "play_favor_word_weilinai_dream",
+      "text": "植物的生态里，平衡和制约是一门难解的学问。要是能培育出可以安抚那些凶暴残象的花朵，前线战士们的辛苦会不会少一点呢？",
+      "source": "zh/weilinai_dream.ogg"
+    },
+    {
+      "file": "日常语音/11 凝音·一.ogg",
+      "category": "日常语音",
+      "title": "凝音·一",
+      "duration": 32,
+      "event": "play_favor_word_weilinai_story_obj",
+      "text": "这本探险笔记里，记载的不仅仅是那些植物呢，我翻给你看。有个老奶奶用一生去等一株花绽放，有个冒险家拼尽全力为一株草留念。这些故事缠绕在这些叶片里，开出一朵朵美丽的花。记住他们吧，当时的维里奈就是这样想的。",
+      "source": "zh/weilinai_story_obj.ogg"
+    },
+    {
+      "file": "日常语音/12 凝音·二.ogg",
+      "category": "日常语音",
+      "title": "凝音·二",
+      "duration": 38.5,
+      "event": "play_favor_word_weilinai_story_exp",
+      "text": "小时候，我总以为让人看见这些花就好了，大家喜欢上这些花，自然就会去保护它们。但其实，人们看见美丽的花会想摘下，获得昂贵的花会想炫耀。沉静下来、沉静下来，我对自己说：维里奈，你要记得植物生命的含义，要记得爸爸妈妈的嘱托。",
+      "source": "zh/weilinai_story_exp.ogg"
+    },
+    {
+      "file": "日常语音/13 关于秧秧.ogg",
+      "category": "日常语音",
+      "title": "关于秧秧",
+      "duration": 15.341,
+      "event": "play_favor_word_weilinai_about_yangyang",
+      "text": "先前秧秧姐姐问了我很多关于植物培育的知识。她很耐心地听我说了很久很久，和她呆在一起，像微风吹过……呼。",
+      "source": "zh/weilinai_about_yangyang.ogg"
+    },
+    {
+      "file": "日常语音/14 关于炽霞.ogg",
+      "category": "日常语音",
+      "title": "关于炽霞",
+      "duration": 18,
+      "event": "play_favor_word_weilinai_about_chixia",
+      "text": "炽霞姐姐给我吃过一勺冠军辣酱……居、居然有这么辣的品种，到底是什么，现在想想都……啊，维里奈冒烟了。",
+      "source": "zh/weilinai_about_chixia.ogg"
+    },
+    {
+      "file": "日常语音/15 关于白芷.ogg",
+      "category": "日常语音",
+      "title": "关于白芷",
+      "duration": 18.565,
+      "event": "play_favor_word_weilinai_about_baizhi",
+      "text": "白芷白芷，其实就是清芬草吧……人们可能总觉得白芷姐姐冷漠，但其实，清芬草在很冷的时候也能开出最美的花，内心一定是非常温暖的吧。",
+      "source": "zh/weilinai_about_baizhi.ogg"
+    },
+    {
+      "file": "日常语音/16 关于莫特斐.ogg",
+      "category": "日常语音",
+      "title": "关于莫特斐",
+      "duration": 20.765,
+      "event": "play_favor_word_weilinai_about_motefei",
+      "text": "莫特斐先生在科学研究上非常认真，认真到让人担心了……毕竟，再怎样都该好好睡觉吧，可我半夜出门观察植物的时候，远远还能看见他的研究室亮着灯呢。",
+      "source": "zh/weilinai_about_motefei.ogg"
+    },
+    {
+      "file": "日常语音/17 关于安可.ogg",
+      "category": "日常语音",
+      "title": "关于安可",
+      "duration": 19.286,
+      "event": "play_favor_word_weilinai_about_anke",
+      "text": "安可宝宝有好多乖乖点子呢，还总抓着我问很多奇怪的问题，嗯……得找到答案告诉她才行。为什么叫安可宝宝？因为我们在玩扮演游戏。",
+      "source": "zh/weilinai_about_anke.ogg"
+    },
+    {
+      "file": "日常语音/18 关于卡卡罗.ogg",
+      "category": "日常语音",
+      "title": "关于卡卡罗",
+      "duration": 15.5,
+      "event": "play_favor_word_weilinai_about_kakaluo",
+      "text": "之前去野外收集数据的时候遇到了他，看上去实在是不太能亲近……但他送了我一些花种，都是非常珍稀的品种，真厉害啊。",
+      "source": "zh/weilinai_about_kakaluo.ogg"
+    },
+    {
+      "file": "日常语音/19 生日祝福.ogg",
+      "category": "日常语音",
+      "title": "生日祝福",
+      "duration": 19.873,
+      "event": "play_favor_word_weilinai_birthcele",
+      "text": "这、这株星星花送给你，花语是……奇迹和希望，祝、祝你生日快乐！我很少直接送人礼物所以……总之，要幸福哦。",
+      "source": "zh/weilinai_birthcele.ogg"
+    },
+    {
+      "file": "日常语音/20 闲趣·一.ogg",
+      "category": "日常语音",
+      "title": "闲趣·一",
+      "duration": 7,
+      "event": "play_favor_word_weilinai_idle01",
+      "text": "让我看看……嗯，今天也有好好生长呢。",
+      "source": "zh/weilinai_idle01.ogg"
+    },
+    {
+      "file": "日常语音/21 闲趣·二.ogg",
+      "category": "日常语音",
+      "title": "闲趣·二",
+      "duration": 5.5,
+      "event": "play_favor_word_weilinai_idle02",
+      "text": "（语气词）",
+      "source": "zh/weilinai_idle02.ogg"
+    },
+    {
+      "file": "日常语音/22 闲趣·三.ogg",
+      "category": "日常语音",
+      "title": "闲趣·三",
+      "duration": 7,
+      "event": "play_favor_word_weilinai_idle03",
+      "text": "嘘……有听到吗，这是抽芽的声音呢。",
+      "source": "zh/weilinai_idle03.ogg"
+    },
+    {
+      "file": "日常语音/23 自我介绍.ogg",
+      "category": "日常语音",
+      "title": "自我介绍",
+      "duration": 22,
+      "event": "play_favor_word_weilinai_introduction",
+      "text": "我是维里奈，要是你看到了什么感兴趣的植物，一定要告诉我。欸？要我加入你的野外调研队？当、当然可以，我很开心！不过野外可是很危险的，千万小心，跟紧我哦。",
+      "source": "zh/weilinai_introduction.ogg"
+    },
+    {
+      "file": "日常语音/24 初奏.ogg",
+      "category": "日常语音",
+      "title": "初奏",
+      "duration": 6.5,
+      "event": "play_favor_word_weilinai_get_card",
+      "text": "……这朵花送给你，要开心呀。",
+      "source": "zh/weilinai_get_card.ogg"
+    },
+    {
+      "file": "日常语音/25 入队·一.ogg",
+      "category": "日常语音",
+      "title": "入队·一",
+      "duration": 4.5,
+      "event": "play_favor_word_weilinai_join_team_01",
+      "text": "野外调研？维里奈明白了。",
+      "source": "zh/weilinai_join_team_01.ogg"
+    },
+    {
+      "file": "日常语音/26 入队·二.ogg",
+      "category": "日常语音",
+      "title": "入队·二",
+      "duration": 2.408,
+      "event": "play_favor_word_weilinai_join_team_02",
+      "text": "希望能有新发现。",
+      "source": "zh/weilinai_join_team_02.ogg"
+    },
+    {
+      "file": "日常语音/27 入队·三.ogg",
+      "category": "日常语音",
+      "title": "入队·三",
+      "duration": 2.5,
+      "event": "play_favor_word_weilinai_join_team_03",
+      "text": "要一起去看看风景吗？",
+      "source": "zh/weilinai_join_team_03.ogg"
+    },
+    {
+      "file": "日常语音/28 突破·一.ogg",
+      "category": "日常语音",
+      "title": "突破·一",
+      "duration": 8,
+      "event": "play_favor_word_weilinai_rankup01",
+      "text": "萌芽，这是生命的起点，从这一刻起，就可以期待一个奇迹。",
+      "source": "zh/weilinai_rankup01.ogg"
+    },
+    {
+      "file": "日常语音/29 突破·二.ogg",
+      "category": "日常语音",
+      "title": "突破·二",
+      "duration": 7,
+      "event": "play_favor_word_weilinai_rankup02",
+      "text": "生长，这时候呼吸都变得轻盈……",
+      "source": "zh/weilinai_rankup02.ogg"
+    },
+    {
+      "file": "日常语音/30 突破·三.ogg",
+      "category": "日常语音",
+      "title": "突破·三",
+      "duration": 10,
+      "event": "play_favor_word_weilinai_rankup03",
+      "text": "盛放——呼……感觉自己都有些紧张，真漂亮呢！",
+      "source": "zh/weilinai_rankup03.ogg"
+    },
+    {
+      "file": "日常语音/31 突破·四.ogg",
+      "category": "日常语音",
+      "title": "突破·四",
+      "duration": 9.5,
+      "event": "play_favor_word_weilinai_rankup04",
+      "text": "你看，结出了小小的果子！又是一个小小的奇迹呢，但生命不会只停留在这里哦。",
+      "source": "zh/weilinai_rankup04.ogg"
+    },
+    {
+      "file": "日常语音/32 突破·五.ogg",
+      "category": "日常语音",
+      "title": "突破·五",
+      "duration": 25,
+      "event": "play_favor_word_weilinai_rankup05",
+      "text": "最近我总在想，生命究竟是以何种形式生长呢？有树木扎根在大地，也有飞鸟翱翔于天空……生命太过多姿多彩，看到你的时候，我也总有些新的发现……要听听吗？",
+      "source": "zh/weilinai_rankup05.ogg"
+    },
+    {
+      "file": "战斗语音/01 共鸣技能·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·一",
+      "duration": 1.5,
+      "event": "play_favor_word_weilinai_skill_01",
+      "text": "生长吧！",
+      "source": "zh/weilinai_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/02 共鸣技能·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·二",
+      "duration": 1.5,
+      "event": "play_favor_word_weilinai_skill_02",
+      "text": "看看脚下。",
+      "source": "zh/weilinai_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/03 共鸣技能·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣技能·三",
+      "duration": 1.5,
+      "event": "play_favor_word_weilinai_skill_03",
+      "text": "光合转换。",
+      "source": "zh/weilinai_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/04 共鸣解放·一.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·一",
+      "duration": 3.5,
+      "event": "play_favor_word_weilinai_burst_skill_01",
+      "text": "万物有灵。",
+      "source": "zh/weilinai_burst_skill_01.ogg"
+    },
+    {
+      "file": "战斗语音/05 共鸣解放·二.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·二",
+      "duration": 2.5,
+      "event": "play_favor_word_weilinai_burst_skill_02",
+      "text": "不痛不痛了。",
+      "source": "zh/weilinai_burst_skill_02.ogg"
+    },
+    {
+      "file": "战斗语音/06 共鸣解放·三.ogg",
+      "category": "战斗语音",
+      "title": "共鸣解放·三",
+      "duration": 3,
+      "event": "play_favor_word_weilinai_burst_skill_03",
+      "text": "晒足太阳吧！",
+      "source": "zh/weilinai_burst_skill_03.ogg"
+    },
+    {
+      "file": "战斗语音/07 受击·一.ogg",
+      "category": "战斗语音",
+      "title": "受击·一",
+      "duration": 2,
+      "event": "play_favor_word_weilinai_behit_fly_01",
+      "text": "没关系的。",
+      "source": "zh/weilinai_behit_fly_01.ogg"
+    },
+    {
+      "file": "战斗语音/08 受击·二.ogg",
+      "category": "战斗语音",
+      "title": "受击·二",
+      "duration": 2,
+      "event": "play_favor_word_weilinai_behit_fly_02",
+      "text": "小心一点。",
+      "source": "zh/weilinai_behit_fly_02.ogg"
+    },
+    {
+      "file": "战斗语音/09 受击·三.ogg",
+      "category": "战斗语音",
+      "title": "受击·三",
+      "duration": 2.5,
+      "event": "play_favor_word_weilinai_behit_fly_03",
+      "text": "呜……",
+      "source": "zh/weilinai_behit_fly_03.ogg"
+    },
+    {
+      "file": "战斗语音/10 重伤·一.ogg",
+      "category": "战斗语音",
+      "title": "重伤·一",
+      "duration": 1.423,
+      "event": "play_favor_word_weilinai_hp70",
+      "text": "你还好吗？",
+      "source": "zh/weilinai_hp70.ogg"
+    },
+    {
+      "file": "战斗语音/11 重伤·二.ogg",
+      "category": "战斗语音",
+      "title": "重伤·二",
+      "duration": 2.5,
+      "event": "play_favor_word_weilinai_hp50",
+      "text": "注意安全。",
+      "source": "zh/weilinai_hp50.ogg"
+    },
+    {
+      "file": "战斗语音/12 重伤·三.ogg",
+      "category": "战斗语音",
+      "title": "重伤·三",
+      "duration": 3.5,
+      "event": "play_favor_word_weilinai_hp30",
+      "text": "我、我没事……",
+      "source": "zh/weilinai_hp30.ogg"
+    },
+    {
+      "file": "战斗语音/13 力竭·一.ogg",
+      "category": "战斗语音",
+      "title": "力竭·一",
+      "duration": 3,
+      "event": "play_favor_word_weilinai_die_01",
+      "text": "进入休眠期……",
+      "source": "zh/weilinai_die_01.ogg"
+    },
+    {
+      "file": "战斗语音/14 力竭·二.ogg",
+      "category": "战斗语音",
+      "title": "力竭·二",
+      "duration": 3.195,
+      "event": "play_favor_word_weilinai_die_02",
+      "text": "凋零……是自然规律。",
+      "source": "zh/weilinai_die_02.ogg"
+    },
+    {
+      "file": "战斗语音/15 力竭·三.ogg",
+      "category": "战斗语音",
+      "title": "力竭·三",
+      "duration": 3.5,
+      "event": "play_favor_word_weilinai_die_03",
+      "text": "没关系，只是睡一觉……",
+      "source": "zh/weilinai_die_03.ogg"
+    },
+    {
+      "file": "战斗语音/16 声骸异能·召唤.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·召唤",
+      "duration": 1.394,
+      "event": "play_favor_word_weilinai_hx_summon",
+      "text": "演化规律！",
+      "source": "zh/weilinai_hx_summon.ogg"
+    },
+    {
+      "file": "战斗语音/17 声骸异能·变身.ogg",
+      "category": "战斗语音",
+      "title": "声骸异能·变身",
+      "duration": 1.5,
+      "event": "play_favor_word_weilinai_hx_change",
+      "text": "模仿行为！",
+      "source": "zh/weilinai_hx_change.ogg"
+    },
+    {
+      "file": "战斗语音/18 变奏技能·一.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·一",
+      "duration": 0.641,
+      "event": "play_favor_word_weilinai_qte_01",
+      "text": "绽放吧！",
+      "source": "zh/weilinai_qte_01.ogg"
+    },
+    {
+      "file": "战斗语音/19 变奏技能·二.ogg",
+      "category": "战斗语音",
+      "title": "变奏技能·二",
+      "duration": 1,
+      "event": "play_favor_word_weilinai_qte_02",
+      "text": "就交给我吧。",
+      "source": "zh/weilinai_qte_02.ogg"
+    },
+    {
+      "file": "战斗语音/20 进战提醒.ogg",
+      "category": "战斗语音",
+      "title": "进战提醒",
+      "duration": 2,
+      "event": "play_favor_word_weilinai_enter_battle",
+      "text": "不许伤害大家。",
+      "source": "zh/weilinai_enter_battle.ogg"
+    },
+    {
+      "file": "战斗语音/21 滑翔.ogg",
+      "category": "战斗语音",
+      "title": "滑翔",
+      "duration": 3,
+      "event": "play_favor_word_weilinai_fly",
+      "text": "好像蒲公英啊。",
+      "source": "zh/weilinai_fly.ogg"
+    },
+    {
+      "file": "战斗语音/22 钩索.ogg",
+      "category": "战斗语音",
+      "title": "钩索",
+      "duration": 0.5,
+      "event": "play_favor_word_weilinai_hook",
+      "text": "咦呀——！",
+      "source": "zh/weilinai_hook.ogg"
+    },
+    {
+      "file": "战斗语音/23 感知.ogg",
+      "category": "战斗语音",
+      "title": "感知",
+      "duration": 2.5,
+      "event": "play_favor_word_weilinai_scan",
+      "text": "少见的收获。",
+      "source": "zh/weilinai_scan.ogg"
+    },
+    {
+      "file": "战斗语音/24 冲刺.ogg",
+      "category": "战斗语音",
+      "title": "冲刺",
+      "duration": 1.5,
+      "event": "play_favor_word_weilinai_dash",
+      "text": "迎风生长吧。",
+      "source": "zh/weilinai_dash.ogg"
+    },
+    {
+      "file": "战斗语音/25 纵跑.ogg",
+      "category": "战斗语音",
+      "title": "纵跑",
+      "duration": 2,
+      "event": "play_favor_word_weilinai_fast_run",
+      "text": "加速——！",
+      "source": "zh/weilinai_fast_run.ogg"
+    },
+    {
+      "file": "战斗语音/26 获得补给·一.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·一",
+      "duration": 3,
+      "event": "play_favor_word_weilinai_chest_01",
+      "text": "不错的收获。",
+      "source": "zh/weilinai_chest_01.ogg"
+    },
+    {
+      "file": "战斗语音/27 获得补给·二.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·二",
+      "duration": 3.5,
+      "event": "play_favor_word_weilinai_chest_02",
+      "text": "箱子里也长着小花呀。",
+      "source": "zh/weilinai_chest_02.ogg"
+    },
+    {
+      "file": "战斗语音/28 获得补给·三.ogg",
+      "category": "战斗语音",
+      "title": "获得补给·三",
+      "duration": 3.5,
+      "event": "play_favor_word_weilinai_chest_03",
+      "text": "大自然的馈赠，好好收藏哦。",
+      "source": "zh/weilinai_chest_03.ogg"
+    }
+  ]
+}
