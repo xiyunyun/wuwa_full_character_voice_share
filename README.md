@@ -97,9 +97,11 @@ npm run pack
 New-Item -ItemType Directory -Force release | Out-Null
 Copy-Item README.md,NOTICE.md,LICENSE,THIRD_PARTY_NOTICES.md "dist/WuWa Voice Manager-win32-x64/" -Force
 Copy-Item licenses "dist/WuWa Voice Manager-win32-x64/licenses" -Recurse -Force
-Compress-Archive -Path "dist/WuWa Voice Manager-win32-x64" -DestinationPath release/WuWa-Voice-Manager-win32-x64.zip -Force
-Compress-Archive -Path voices -DestinationPath release/voices.zip -Force
+tar -a -c -f release/WuWa-Voice-Manager-win32-x64.zip -C dist "WuWa Voice Manager-win32-x64"
+tar -a -c -f release/voices.zip -C . voices
 ```
+
+> 用 `tar` 而不是 `Compress-Archive`，是为了生成路径分隔符标准的 zip，跨平台解压更兼容。
 
 ## 语音素材说明
 
