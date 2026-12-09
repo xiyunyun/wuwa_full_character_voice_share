@@ -98,12 +98,13 @@
         <div class="wave-card">
           <canvas id="wave"></canvas>
           <div class="wave-hint" id="wave-hint">加载波形…</div>
-          <div class="wave-tip">拖动波形可框选片段</div>
+          <div class="wave-tip">拖动波形框选片段 · 双击取消选区</div>
         </div>
 
         <div class="selection-bar" id="selection-bar" hidden>
           <span class="sel-label">已选 <b id="sel-range">0:00 - 0:00</b></span>
           <span class="sel-dur" id="sel-dur"></span>
+          <span class="sel-hint">播放循环于选区 · 仅选区内可点击</span>
           <div class="spacer"></div>
           <button class="pill-btn" id="btn-sel-clear">清除选区</button>
           <button class="pill-btn accent" id="btn-sel-export">导出片段</button>

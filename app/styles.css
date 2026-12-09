@@ -789,6 +789,13 @@ button {
   font-variant-numeric: tabular-nums;
 }
 
+.sel-hint {
+  font-size: 11px;
+  color: var(--accent-ink);
+  opacity: 0.8;
+  white-space: nowrap;
+}
+
 .controls {
   display: flex;
   align-items: center;

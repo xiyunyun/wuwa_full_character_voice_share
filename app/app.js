@@ -441,9 +441,14 @@
     const sel = state.selection;
     const valid = sel && sel.end - sel.start >= 0.1;
     els.selectionBar.hidden = !valid;
-    if (!valid) return;
+    if (!valid) {
+      els.btnPlay.title = els.audio.paused ? '播放（空格）' : '暂停（空格）';
+      canvas.style.cursor = 'pointer';
+      return;
+    }
     els.selRange.textContent = `${fmtTime(sel.start)} - ${fmtTime(sel.end)}`;
     els.selDur.textContent = `${(sel.end - sel.start).toFixed(1)} 秒`;
+    els.btnPlay.title = els.audio.paused ? '播放选区（空格）' : '暂停（空格）';
   }
 
   function sanitizeFileName(name) {
@@ -619,6 +624,12 @@
 
   async function play() {
     if (state.trackIndex < 0) return;
+    const sel = state.selection;
+    if (sel && sel.end - sel.start >= 0.1) {
+      if (els.audio.currentTime < sel.start || els.audio.currentTime >= sel.end) {
+        els.audio.currentTime = sel.start;
+      }
+    }
     try {
       await els.audio.play();
     } catch (e) {
@@ -634,7 +645,11 @@
 
   function setPlayState(playing) {
     els.playIcon.innerHTML = playing ? ICON_PAUSE : ICON_PLAY;
-    els.btnPlay.title = playing ? '暂停（空格）' : '播放（空格）';
+    els.btnPlay.title = playing
+      ? '暂停（空格）'
+      : state.selection
+        ? '播放选区（空格）'
+        : '播放（空格）';
   }
 
   function updateNavButtons() {
@@ -676,6 +691,10 @@
     cancelAnimationFrame(state.raf);
     const loop = () => {
       if (els.audio.paused) return;
+      const sel = state.selection;
+      if (sel && sel.end - sel.start >= 0.1 && els.audio.currentTime >= sel.end) {
+        els.audio.currentTime = sel.start;
+      }
       drawWave(currentProgress());
       updateTime();
       state.raf = requestAnimationFrame(loop);
@@ -739,12 +758,30 @@
     const bw = Math.max(1.5, slot * 0.62);
     const mid = h / 2;
     const playedX = progress * w;
+    const hasSel = !!(sel && duration > 0 && sel.end > sel.start);
+    const selStartRatio = hasSel ? sel.start / duration : 0;
+    const selEndRatio = hasSel ? sel.end / duration : 0;
     for (let i = 0; i < n; i++) {
       const ph = Math.max(2, peaks[i] * h * 0.86);
       const x = i * slot + (slot - bw) / 2;
-      g.fillStyle = x + bw / 2 <= playedX ? state.colors.accent : state.colors.wave;
+      let alpha = 1;
+      if (hasSel) {
+        // 有选区时只高亮选区内的波形；选区内已播放部分用实色，未播放部分用浅色
+        const ratio = (i + 0.5) / n;
+        if (ratio < selStartRatio || ratio > selEndRatio) {
+          g.fillStyle = state.colors.wave;
+        } else {
+          g.fillStyle = state.colors.accent;
+          if (x + bw / 2 > playedX) alpha = 0.35;
+        }
+      } else {
+        g.fillStyle = x + bw / 2 <= playedX ? state.colors.accent : state.colors.wave;
+      }
+      g.save();
+      g.globalAlpha = alpha;
       roundRect(x, mid - ph / 2, bw, ph, bw / 2);
       g.fill();
+      g.restore();
     }
 
     if (sel && duration > 0) {
@@ -756,6 +793,22 @@
       g.moveTo(selX2 - 0.5, 0);
       g.lineTo(selX2 - 0.5, h);
       g.stroke();
+    }
+
+    // 有选区时用一根细线指示当前播放位置（只画在选区内）
+    if (hasSel && progress > 0) {
+      const px = progress * w;
+      if (px > selX1 && px < selX2) {
+        g.save();
+        g.strokeStyle = state.colors.accent;
+        g.lineWidth = 2.5;
+        g.lineCap = 'round';
+        g.beginPath();
+        g.moveTo(px, 2);
+        g.lineTo(px, h - 2);
+        g.stroke();
+        g.restore();
+      }
     }
   }
 
@@ -916,6 +969,12 @@
       if (els.audio.paused) drawWave(currentProgress());
     });
     audio.addEventListener('ended', () => {
+      const sel = state.selection;
+      if (sel && sel.end - sel.start >= 0.1) {
+        els.audio.currentTime = sel.start;
+        play();
+        return;
+      }
       if (state.settings.loopOne) {
         els.audio.currentTime = 0;
         play();
@@ -1031,7 +1090,17 @@
       }
     });
     canvas.addEventListener('pointermove', (e) => {
-      if (!state.dragging || !state.pointerStart) return;
+      if (!state.dragging || !state.pointerStart) {
+        const sel = state.selection;
+        if (sel && sel.end - sel.start >= 0.1) {
+          const d = currentDuration();
+          const t = d ? ratioFromX(e.clientX) * d : 0;
+          canvas.style.cursor = d && t >= sel.start && t <= sel.end ? 'pointer' : 'not-allowed';
+        } else {
+          canvas.style.cursor = 'pointer';
+        }
+        return;
+      }
       if (!state.pointerStart.moved && Math.abs(e.clientX - state.pointerStart.x) < 3) return;
       state.pointerStart.moved = true;
       const d = currentDuration();
@@ -1054,10 +1123,28 @@
           state.selection = null;
         }
         updateSelectionUI();
+        if (state.selection && !els.audio.paused) {
+          const sel = state.selection;
+          if (els.audio.currentTime < sel.start || els.audio.currentTime >= sel.end) {
+            els.audio.currentTime = sel.start;
+          }
+        }
         drawWave(currentProgress());
       } else {
-        seekTo(e.clientX);
+        const sel = state.selection;
+        if (sel && sel.end - sel.start >= 0.1) {
+          const duration = currentDuration();
+          const t = duration ? ratioFromX(e.clientX) * duration : 0;
+          if (duration && t >= sel.start && t <= sel.end) seekTo(e.clientX);
+        } else {
+          seekTo(e.clientX);
+        }
       }
+    });
+    canvas.addEventListener('dblclick', () => {
+      if (!state.selection) return;
+      clearSelection();
+      toast('已取消选区');
     });
     canvas.addEventListener('pointercancel', () => {
       state.dragging = false;
